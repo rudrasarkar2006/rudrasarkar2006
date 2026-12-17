@@ -1,0 +1,51 @@
+{
+  "source": "google-sheet-csv",
+  "configured": true,
+  "synced_at": "2026-12-17T10:17:40.612372+00:00",
+  "items": [
+    {
+      "category": "certification",
+      "title": "Certificate of Appreciation",
+      "issuer": "University of South Asia",
+      "date": "06/12/2026",
+      "summary": "For serving as Assistant Brand Ambassador & Promotional Secretary of South Asia Computer Club Executive Committee 2026.",
+      "credential_url": "",
+      "image_url": "assets/certs/16DRdjNokmutplZ5T8riuYu-_yJb7_93v.jpg",
+      "remote_image_url": "https://drive.google.com/thumbnail?id=16DRdjNokmutplZ5T8riuYu-_yJb7_93v&sz=w1600",
+      "file_url": "https://drive.google.com/file/d/16DRdjNokmutplZ5T8riuYu-_yJb7_93v/view"
+    },
+    {
+      "category": "certification",
+      "title": "Intra-University Programming Contest-2026",
+      "issuer": "University of South Asia",
+      "date": "11/04/2026",
+      "summary": "",
+      "credential_url": "",
+      "image_url": "assets/certs/1FjZATc1L73EE6--4ZF-bPpcInXDpyJz2.jpg",
+      "remote_image_url": "https://drive.google.com/thumbnail?id=1FjZATc1L73EE6--4ZF-bPpcInXDpyJz2&sz=w1600",
+      "file_url": "https://drive.google.com/file/d/1FjZATc1L73EE6--4ZF-bPpcInXDpyJz2/view"
+    },
+    {
+      "category": "certification",
+      "title": "Spoken English and Phonetics",
+      "issuer": "Mentors'",
+      "date": "28/01/2024",
+      "summary": "",
+      "credential_url": "",
+      "image_url": "assets/certs/1wCpHGIDAtcxIFhYbw8G13gak-ulAsVrL.png",
+      "remote_image_url": "https://drive.google.com/thumbnail?id=1wCpHGIDAtcxIFhYbw8G13gak-ulAsVrL&sz=w1600",
+      "file_url": "https://drive.google.com/file/d/1wCpHGIDAtcxIFhYbw8G13gak-ulAsVrL/view"
+    },
+    {
+      "category": "certification",
+      "title": "Foundation Grammar and Writing",
+      "issuer": "Mentors'",
+      "date": "01/10/2024",
+      "summary": "",
+      "credential_url": "",
+      "image_url": "assets/certs/1y2ew08doweAEmnp4OETHMo4Xzx3ijb97.png",
+      "remote_image_url": "https://drive.google.com/thumbnail?id=1y2ew08doweAEmnp4OETHMo4Xzx3ijb97&sz=w1600",
+      "file_url": "https://drive.google.com/file/d/1y2ew08doweAEmnp4OETHMo4Xzx3ijb97/view"
+    }
+  ]
+}

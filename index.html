@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rudra Sarkar Surja</title>
+
+  <!-- SEO & Open Graph -->
+  <meta name="description" content="Personal portfolio of Rudra Sarkar Surja, Computer Science and Information Technology undergraduate at University of South Asia. Projects on GitHub, music, movies, and photography.">
+  <meta name="author" content="Rudra Sarkar Surja">
+  <meta property="og:title" content="Rudra Sarkar Surja — Portfolio">
+  <meta property="og:description" content="Computer Science & IT undergraduate based in Dhaka. Explore my projects, digital life, and photography.">
+  <meta property="og:image" content="assets/images/profile.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/images/logo.png?v=2">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css?v=11">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-avatar">
+          <img src="assets/images/logo.png?v=2" alt="Rudra Sarkar Surja">
+        </span>
+        <span>
+          <span class="brand-name">Rudra Sarkar Surja</span>
+          <span class="brand-sub">Passionate about Technology Focused on Impact</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link is-active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="about.html#certifications" class="nav-link">Achievements</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="digital-life.html" class="nav-link">Digital Life</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" data-open-resume class="btn btn-ghost btn-sm">
+          <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+          <span>Resume</span>
+        </button>
+
+        <button id="mobile-menu-btn" type="button" class="mobile-menu-btn"
+                aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>
+      <a href="index.html" class="is-active">Home</a>
+      <a href="about.html">About</a>
+      <a href="about.html#certifications">Achievements</a>
+      <a href="projects.html">Projects</a>
+      <a href="digital-life.html">Digital Life</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ======================================================================
+       HERO: Preserved 118-Frame Scroll-Scrubbed Portrait Sequence
+       ====================================================================== -->
+  <section id="hero" class="hero-track" aria-label="Portrait scroll sequence">
+    <div class="hero-sticky">
+      <canvas id="sequence-canvas" role="img" aria-label="Rudra Sarkar Surja portrait animation"></canvas>
+
+      <noscript>
+        <img src="assets/frames/ezgif-frame-118.jpg" alt="Rudra Sarkar Surja" class="hero-fallback-img">
+      </noscript>
+
+      <div class="hero-scrim-bottom" aria-hidden="true"></div>
+
+      <div id="sequence-loader" class="sequence-loader" aria-live="polite">
+        <div class="loader-track">
+          <div id="loader-bar" class="loader-bar"></div>
+        </div>
+        <span class="mono-label">FRAMES <span id="loader-percent">0%</span></span>
+      </div>
+
+      <div class="hero-rail" aria-hidden="true">
+        <div class="hero-rail-track">
+          <div id="hero-rail-fill" class="hero-rail-fill"></div>
+        </div>
+        <span id="hero-frame-counter" class="mono-label">001 / 118</span>
+      </div>
+
+      <!-- Beat 1 -->
+      <div id="beat-intro" class="hero-beat is-interactive">
+        <div class="container">
+          <div class="hero-beat-inner">
+            <div class="hero-pill">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span class="mono-label" style="color:#e4e4e7;">B.Sc. CSIT • University of South Asia</span>
+            </div>
+
+            <h1 class="heading-xl">
+              Rudra Sarkar<br>
+              <span class="gradient-accent-text">Surja.</span>
+            </h1>
+
+            <p class="hero-lead">
+              Computer Science and IT undergraduate passionate about technology, building on the web, and capturing moments beyond the screen.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beat 2 -->
+      <div id="beat-mid" class="hero-beat">
+        <div class="container">
+          <div class="hero-beat-inner">
+            <span class="mono-label accent-label">01 — Mindset</span>
+            <h2 class="heading-lg">Learning from the ground up.</h2>
+            <p class="hero-lead">
+              Exploring programming fundamentals, hands-on hardware troubleshooting, and how digital tools fit together.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beat 3 -->
+      <div id="beat-reveal" class="hero-beat">
+        <div class="container">
+          <div class="hero-beat-inner">
+            <span class="mono-label accent-label">02 — Welcome</span>
+            <h2 class="heading-lg">Work, interests &amp; life online.</h2>
+            <p class="hero-lead">
+              Explore my GitHub repositories, listening and movie logs, photography pins, and ways to connect.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="projects.html" class="btn btn-primary">
+                <span>View Projects</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="about.html" class="btn btn-ghost">About Me</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="scroll-cue" class="scroll-cue" aria-hidden="true">
+        <span class="mono-label">Scroll</span>
+        <div class="scroll-cue-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Brief Identity & Three Pillars -->
+    <section class="section">
+      <div class="container">
+        <div class="split-grid">
+          <div class="reveal">
+            <span class="mono-label accent-label">01 / Introduction</span>
+            <h2 class="heading-lg">Passionate about technology, focused on impact.</h2>
+            <p class="lead-copy" style="margin-top:1.5rem;">
+              I'm a 20-year-old student pursuing my B.Sc. in Computer Science and Information Technology at the University of South Asia, after completing my SSC and HSC at BPATC School and College.
+            </p>
+            <p class="lead-copy" style="margin-top:1rem;">
+              This site brings together both my technical work and my personal corner of the internet. Code I share on GitHub, music I listen to, films I watch, books I read, and photographs I save.
+            </p>
+
+            <blockquote class="editorial-quote">
+              <p>"Change is the law of the Universe."</p>
+              <footer>— Bhagavad Gita</footer>
+            </blockquote>
+
+            <div style="margin-top:2rem;">
+              <a href="about.html" class="btn-text">
+                <span>Read full bio &amp; education</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <ul class="editorial-list">
+              <li class="editorial-item">
+                <span class="mono-label accent-label">01 • Passionate</span>
+                <h3 class="heading-md" style="margin-top:0.35rem;">Curiosity &amp; Craft</h3>
+                <p style="margin:0.5rem 0 0;color:var(--text-secondary);font-size:0.92rem;">
+                  Exploring new technology trends, coding, DIY electronics, photography, reading self-help and psychology, gaming, and music.
+                </p>
+              </li>
+              <li class="editorial-item">
+                <span class="mono-label accent-label">02 • Professional</span>
+                <h3 class="heading-md" style="margin-top:0.35rem;">Foundations &amp; Mindset</h3>
+                <p style="margin:0.5rem 0 0;color:var(--text-secondary);font-size:0.92rem;">
+                  C and HTML fundamentals, Windows systems, analytical problem-solving, debugging, clear communication, and teamwork.
+                </p>
+              </li>
+              <li class="editorial-item">
+                <span class="mono-label accent-label">03 • Support</span>
+                <h3 class="heading-md" style="margin-top:0.35rem;">Helping Peers</h3>
+                <p style="margin:0.5rem 0 0;color:var(--text-secondary);font-size:0.92rem;">
+                  Device troubleshooting, software setup, debugging assistance, and writing clear step-by-step instructions.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected GitHub Work -->
+    <section class="section section-alt">
+      <div class="container">
+        <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.5rem;margin-bottom:2.5rem;" class="reveal">
+          <div>
+            <span class="mono-label accent-label">02 / Pinned on GitHub</span>
+            <h2 class="heading-lg">Pinned Repositories</h2>
+          </div>
+          <a href="projects.html" class="btn-text">
+            <span>View all repositories</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div id="home-projects-list" class="reveal" style="border-top:1px solid var(--border);">
+          <p class="mono-label" style="padding-block:1.5rem;">Loading GitHub repositories...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Co-Curricular Highlights -->
+    <section id="certifications-preview" class="section">
+      <div class="container">
+        <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.5rem;margin-bottom:2.5rem;" class="reveal">
+          <div>
+            <span class="mono-label accent-label">03 / Certifications &amp; Co-Curricular</span>
+            <h2 class="heading-lg">Achievements, Credentials &amp; Works</h2>
+          </div>
+          <a href="about.html#certifications" class="btn-text">
+            <span>View all on About</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div id="home-activities-preview" class="reveal" style="border-top:1px solid var(--border);">
+          <p class="mono-label" style="padding-block:1.5rem;">Loading credentials &amp; activities...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Digital Life & Pinterest Snapshot -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="split-grid">
+          <div class="reveal">
+            <span class="mono-label accent-label">04 / Digital Life</span>
+            <h2 class="heading-lg">The human behind the screen</h2>
+            <p class="lead-copy" style="margin-top:1rem;">
+              Real-time tracks, watch logs, reading lists, and developer activity gathered in one place.
+            </p>
+
+            <ul class="editorial-list" style="margin-top:2rem;">
+              <li class="editorial-item">
+                <span class="mono-label">Listening (Last.fm)</span>
+                <p id="home-music-status" style="margin:0.35rem 0 0;color:#ffffff;font-size:0.95rem;">Checking Last.fm...</p>
+              </li>
+              <li class="editorial-item">
+                <span class="mono-label">Watching (Trakt)</span>
+                <p id="home-trakt-status" style="margin:0.35rem 0 0;color:#ffffff;font-size:0.95rem;">Checking Trakt...</p>
+              </li>
+              <li class="editorial-item">
+                <span class="mono-label">Reading (Hardcover)</span>
+                <p id="home-books-status" style="margin:0.35rem 0 0;color:#ffffff;font-size:0.95rem;">Checking Hardcover...</p>
+              </li>
+            </ul>
+
+            <div style="margin-top:1.75rem;">
+              <a href="digital-life.html" class="btn-text">
+                <span>Explore Digital Life</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.25rem;">
+              <span class="mono-label">Latest from Pinterest</span>
+              <a href="gallery.html" class="btn-text" style="font-size:0.82rem;">Full Gallery</a>
+            </div>
+            <div id="home-pinterest-preview" class="gallery-grid" style="grid-template-columns:repeat(2,1fr);gap:0.9rem;">
+              <p class="mono-label">Loading pins...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin:0;">© Rudra Sarkar Surja</p>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="about.html#certifications">Achievements</a>
+        <a href="projects.html">Projects</a>
+        <a href="digital-life.html">Digital Life</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="#hero">Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Resume Modal -->
+  <div id="resume-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header no-print">
+        <span id="resume-modal-title" class="mono-label">Curriculum Vitae</span>
+        <button id="resume-close-btn" type="button" class="icon-btn" aria-label="Close resume">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div style="border-bottom:1px solid var(--border);padding-bottom:1rem;margin-bottom:1.25rem;">
+          <h2 class="heading-md">Rudra Sarkar Surja</h2>
+          <p class="mono-label accent-label" style="margin-top:0.3rem;">Computer Science &amp; Information Technology Undergraduate</p>
+          <p style="margin:0.35rem 0 0;font-size:0.82rem;color:var(--text-muted);">Dhaka, Bangladesh • rudrasarkar2006@outlook.com • github.com/rudrasarkar2006</p>
+        </div>
+
+        <div style="margin-bottom:1.25rem;">
+          <h3 class="mono-label" style="margin-bottom:0.6rem;">Education</h3>
+          <p style="margin:0 0 0.45rem;"><strong style="color:#ffffff;">University of South Asia</strong> — B.Sc. in Computer Science &amp; Information Technology (2025 — Present)</p>
+          <p style="margin:0;"><strong style="color:#ffffff;">BPATC School and College</strong> — Higher Secondary (HSC) &amp; Secondary (SSC), Science</p>
+        </div>
+
+        <div>
+          <h3 class="mono-label" style="margin-bottom:0.6rem;">Skills &amp; Support</h3>
+          <ul style="margin:0;padding-left:1.2rem;display:grid;gap:0.35rem;">
+            <li><strong style="color:#ffffff;">Technical:</strong> Basic C &amp; HTML, Windows OS, Microsoft Office</li>
+            <li><strong style="color:#ffffff;">Analytical:</strong> Problem solving, debugging, research, critical thinking</li>
+            <li><strong style="color:#ffffff;">Support:</strong> Device troubleshooting, software setup, system configuration, step-by-step documentation</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="modal-footer no-print">
+        <span class="mono-label">Rudra Sarkar Surja</span>
+        <button id="resume-print-btn" type="button" class="btn btn-primary btn-sm">
+          <i class="fa-solid fa-print" aria-hidden="true"></i>
+          <span>Print / Save PDF</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Accessible Lightbox Modal -->
+  <div id="lightbox" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-inner">
+      <button id="lightbox-close-btn" type="button" class="icon-btn" aria-label="Close image preview" style="align-self:flex-end;margin-bottom:0.75rem;">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <img id="lightbox-img" alt="" class="lightbox-img">
+      <div style="margin-top:0.85rem;display:flex;align-items:center;gap:1rem;">
+        <p id="lightbox-caption" class="mono-label" style="margin:0;"></p>
+        <a id="lightbox-external" href="#" target="_blank" rel="noopener noreferrer" class="btn-text" style="font-size:0.78rem;" hidden>
+          View on Pinterest <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <span class="live-dot" aria-hidden="true"></span>
+    <span id="toast-msg">Done</span>
+  </div>
+
+  <script src="js/main.js?v=3"></script>
+  <script src="js/hero-sequence.js"></script>
+  <script src="data/snapshot.js"></script>
+  <script src="js/integrations.js?v=15"></script>
+</body>
+</html>

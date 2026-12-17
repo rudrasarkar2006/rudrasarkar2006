@@ -1,0 +1,20 @@
+# Local Cloudflare Pages environment variables (.dev.vars - NEVER commit real keys!)
+# Copy this file to `.dev.vars` when testing locally with `npx wrangler pages dev .`
+
+LASTFM_USERNAME=rudrasarkar2006
+LASTFM_API_KEY=your_lastfm_api_key_here
+
+TRAKT_USERNAME=rudrasarkar2006
+TRAKT_CLIENT_ID=your_trakt_client_id_here
+TMDB_API_KEY=optional_tmdb_api_key_for_posters
+
+GITHUB_USERNAME=rudrasarkar2006
+GITHUB_TOKEN=optional_github_readonly_token
+
+PINTEREST_USERNAME=rudrasarkar2006
+
+# Bookshelf via Hardcover GraphQL API (https://hardcover.app/account/api)
+HARDCOVER_API_TOKEN=your_hardcover_personal_access_token_here
+
+# Certifications & Achievements via Published Google Sheet CSV
+ACTIVITIES_SHEET_CSV_URL=your_published_google_sheet_csv_url_here
