@@ -1,7 +1,7 @@
 {
   "source": "github",
   "configured": true,
-  "synced_at": "2026-12-17T10:17:09.228555+00:00",
+  "synced_at": "2026-12-17T14:15:08.418719+00:00",
   "profile": {
     "login": "rudrasarkar2006",
     "name": "Rudra Sarkar Surja",
@@ -14,7 +14,6 @@
   "pinned": [
     {
       "name": "Car-Parking-Management-System",
-      "full_name": "rudrasarkar2006/Car-Parking-Management-System",
       "html_url": "https://github.com/rudrasarkar2006/Car-Parking-Management-System",
       "homepage": "http://localhost/parking_system/login.php",
       "description": "Please read the `README.md` for step-by-step setup instructions and details about the project features. Add the email verification feature by your own as described in the README. Feel free to ask me if you have any questions. After setup, access the project at `http://localhost/parking_system/login.php`. Thank you!",
@@ -28,13 +27,10 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "fork": false,
-      "updated_at": "2026-09-19T17:24:25Z",
       "pushed_at": "2026-09-19T17:24:21Z"
     },
     {
       "name": "HTML-codes-for-HSC",
-      "full_name": "rudrasarkar2006/HTML-codes-for-HSC",
       "html_url": "https://github.com/rudrasarkar2006/HTML-codes-for-HSC",
       "homepage": "",
       "description": "Some basics short codes of html .These are the html codes that I have practiced in my college life. Most of this from my question paper.",
@@ -42,13 +38,10 @@
       "topics": [],
       "stargazers_count": 0,
       "forks_count": 0,
-      "fork": false,
-      "updated_at": "2026-06-26T17:29:28Z",
       "pushed_at": "2026-05-23T10:23:37Z"
     },
     {
       "name": "Combine-HTML-codes",
-      "full_name": "rudrasarkar2006/Combine-HTML-codes",
       "html_url": "https://github.com/rudrasarkar2006/Combine-HTML-codes",
       "homepage": "",
       "description": "Here is the combine codes of HTML that I've done in my college life in 2022.",
@@ -56,13 +49,10 @@
       "topics": [],
       "stargazers_count": 0,
       "forks_count": 0,
-      "fork": false,
-      "updated_at": "2026-08-26T17:45:38Z",
       "pushed_at": "2026-08-26T17:42:30Z"
     },
     {
       "name": "All-C-programming-codes-for-HSC",
-      "full_name": "rudrasarkar2006/All-C-programming-codes-for-HSC",
       "html_url": "https://github.com/rudrasarkar2006/All-C-programming-codes-for-HSC",
       "homepage": "",
       "description": "Here is all the c/c++ code that I have practiced in my college life BPATC School and College. I  have run these codes with Dev c++ ,  so better you use this too if you want to run.  THANK YOU!!!",
@@ -70,13 +60,10 @@
       "topics": [],
       "stargazers_count": 0,
       "forks_count": 0,
-      "fork": false,
-      "updated_at": "2026-08-27T17:49:52Z",
       "pushed_at": "2026-08-27T17:46:17Z"
     },
     {
       "name": "Leap-year-1st-way-c-",
-      "full_name": "rudrasarkar2006/Leap-year-1st-way-c-",
       "html_url": "https://github.com/rudrasarkar2006/Leap-year-1st-way-c-",
       "homepage": "",
       "description": "C programming  code for  HSC students. Best of luck",
@@ -84,13 +71,10 @@
       "topics": [],
       "stargazers_count": 0,
       "forks_count": 0,
-      "fork": false,
-      "updated_at": "2025-08-03T10:50:53Z",
       "pushed_at": "2025-08-03T10:50:50Z"
     },
     {
       "name": "Prime-or-non-prime-number-c-",
-      "full_name": "rudrasarkar2006/Prime-or-non-prime-number-c-",
       "html_url": "https://github.com/rudrasarkar2006/Prime-or-non-prime-number-c-",
       "homepage": "",
       "description": "C programming  code for  HSC students. Best of luck",
@@ -98,8 +82,6 @@
       "topics": [],
       "stargazers_count": 0,
       "forks_count": 0,
-      "fork": false,
-      "updated_at": "2025-08-03T10:55:00Z",
       "pushed_at": "2025-08-03T10:54:57Z"
     }
   ],
@@ -110,13 +92,13 @@
       "html_url": "https://github.com/rudrasarkar2006/rudrasarkar2006",
       "homepage": "",
       "description": "",
-      "language": "HTML",
+      "language": "JavaScript",
       "topics": [],
       "stargazers_count": 0,
       "forks_count": 0,
       "fork": false,
-      "updated_at": "2026-12-09T16:29:53Z",
-      "pushed_at": "2026-12-09T16:31:01Z"
+      "updated_at": "2026-12-17T10:43:03Z",
+      "pushed_at": "2026-12-17T10:42:58Z"
     },
     {
       "name": "RFID-Keypad-Smart-Door-Lock",

@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-17T10:17:09.228555+00:00",
+    "synced_at": "2026-12-17T14:15:08.418719+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -17,7 +17,6 @@ window.__PORTFOLIO_DATA__ = {
     "pinned": [
       {
         "name": "Car-Parking-Management-System",
-        "full_name": "rudrasarkar2006/Car-Parking-Management-System",
         "html_url": "https://github.com/rudrasarkar2006/Car-Parking-Management-System",
         "homepage": "http://localhost/parking_system/login.php",
         "description": "Please read the `README.md` for step-by-step setup instructions and details about the project features. Add the email verification feature by your own as described in the README. Feel free to ask me if you have any questions. After setup, access the project at `http://localhost/parking_system/login.php`. Thank you!",
@@ -31,13 +30,10 @@ window.__PORTFOLIO_DATA__ = {
         ],
         "stargazers_count": 0,
         "forks_count": 0,
-        "fork": false,
-        "updated_at": "2026-09-19T17:24:25Z",
         "pushed_at": "2026-09-19T17:24:21Z"
       },
       {
         "name": "HTML-codes-for-HSC",
-        "full_name": "rudrasarkar2006/HTML-codes-for-HSC",
         "html_url": "https://github.com/rudrasarkar2006/HTML-codes-for-HSC",
         "homepage": "",
         "description": "Some basics short codes of html .These are the html codes that I have practiced in my college life. Most of this from my question paper.",
@@ -45,13 +41,10 @@ window.__PORTFOLIO_DATA__ = {
         "topics": [],
         "stargazers_count": 0,
         "forks_count": 0,
-        "fork": false,
-        "updated_at": "2026-06-26T17:29:28Z",
         "pushed_at": "2026-05-23T10:23:37Z"
       },
       {
         "name": "Combine-HTML-codes",
-        "full_name": "rudrasarkar2006/Combine-HTML-codes",
         "html_url": "https://github.com/rudrasarkar2006/Combine-HTML-codes",
         "homepage": "",
         "description": "Here is the combine codes of HTML that I've done in my college life in 2022.",
@@ -59,13 +52,10 @@ window.__PORTFOLIO_DATA__ = {
         "topics": [],
         "stargazers_count": 0,
         "forks_count": 0,
-        "fork": false,
-        "updated_at": "2026-08-26T17:45:38Z",
         "pushed_at": "2026-08-26T17:42:30Z"
       },
       {
         "name": "All-C-programming-codes-for-HSC",
-        "full_name": "rudrasarkar2006/All-C-programming-codes-for-HSC",
         "html_url": "https://github.com/rudrasarkar2006/All-C-programming-codes-for-HSC",
         "homepage": "",
         "description": "Here is all the c/c++ code that I have practiced in my college life BPATC School and College. I  have run these codes with Dev c++ ,  so better you use this too if you want to run.  THANK YOU!!!",
@@ -73,13 +63,10 @@ window.__PORTFOLIO_DATA__ = {
         "topics": [],
         "stargazers_count": 0,
         "forks_count": 0,
-        "fork": false,
-        "updated_at": "2026-08-27T17:49:52Z",
         "pushed_at": "2026-08-27T17:46:17Z"
       },
       {
         "name": "Leap-year-1st-way-c-",
-        "full_name": "rudrasarkar2006/Leap-year-1st-way-c-",
         "html_url": "https://github.com/rudrasarkar2006/Leap-year-1st-way-c-",
         "homepage": "",
         "description": "C programming  code for  HSC students. Best of luck",
@@ -87,13 +74,10 @@ window.__PORTFOLIO_DATA__ = {
         "topics": [],
         "stargazers_count": 0,
         "forks_count": 0,
-        "fork": false,
-        "updated_at": "2025-08-03T10:50:53Z",
         "pushed_at": "2025-08-03T10:50:50Z"
       },
       {
         "name": "Prime-or-non-prime-number-c-",
-        "full_name": "rudrasarkar2006/Prime-or-non-prime-number-c-",
         "html_url": "https://github.com/rudrasarkar2006/Prime-or-non-prime-number-c-",
         "homepage": "",
         "description": "C programming  code for  HSC students. Best of luck",
@@ -101,8 +85,6 @@ window.__PORTFOLIO_DATA__ = {
         "topics": [],
         "stargazers_count": 0,
         "forks_count": 0,
-        "fork": false,
-        "updated_at": "2025-08-03T10:55:00Z",
         "pushed_at": "2025-08-03T10:54:57Z"
       }
     ],
@@ -113,13 +95,13 @@ window.__PORTFOLIO_DATA__ = {
         "html_url": "https://github.com/rudrasarkar2006/rudrasarkar2006",
         "homepage": "",
         "description": "",
-        "language": "HTML",
+        "language": "JavaScript",
         "topics": [],
         "stargazers_count": 0,
         "forks_count": 0,
         "fork": false,
-        "updated_at": "2026-12-09T16:29:53Z",
-        "pushed_at": "2026-12-09T16:31:01Z"
+        "updated_at": "2026-12-17T10:43:03Z",
+        "pushed_at": "2026-12-17T10:42:58Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -825,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-17T10:17:09.766925+00:00",
+    "synced_at": "2026-12-17T14:15:08.906674+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -1002,11 +984,56 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-17T10:17:12.647186+00:00",
+    "synced_at": "2026-12-17T14:15:11.587147+00:00",
     "stats": {
-      "playcount": 4565
+      "playcount": 4570
     },
     "tracks": [
+      {
+        "name": "Balo Pran Sakhi Re",
+        "artist": "Amar Pal",
+        "album": "Pravati Vol-2",
+        "url": "https://www.last.fm/music/Amar+Pal/_/Balo+Pran+Sakhi+Re",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/ad54fb4f004dd4ded8de45d56bb62ded.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 17 Dec 2026 11:15:00 -0000"
+      },
+      {
+        "name": "Toh Phir Aao (Lounge Version)",
+        "artist": "Mustafa Zahid, Pritam, Sayeed Quadri",
+        "album": "Awarapan (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Mustafa+Zahid,+Pritam,+Sayeed+Quadri/_/Toh+Phir+Aao+(Lounge+Version)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/55/ce/3955ce23-fcb2-b409-e3da-ac3e7de1ea99/196874692820.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 17 Dec 2026 11:08:00 -0000"
+      },
+      {
+        "name": "Ek Pal Ka Jeena",
+        "artist": "Lucky Ali",
+        "album": "Dildaar Anaar",
+        "url": "https://www.last.fm/music/Lucky+Ali/_/Ek+Pal+Ka+Jeena",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/57/a5/e0/57a5e064-f087-e318-582f-27ab8eb71496/192562328149.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 17 Dec 2026 10:46:00 -0000"
+      },
+      {
+        "name": "Tumse milna",
+        "artist": "Udit Narayan",
+        "album": "Tere Naam",
+        "url": "https://www.last.fm/music/Udit+Narayan/_/Tumse+milna",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6f27ff444165b59cf66eab7baf41877a.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 17 Dec 2026 10:35:00 -0000"
+      },
+      {
+        "name": "Zara Sa",
+        "artist": "Pritam",
+        "album": "Jannat (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Zara+Sa",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 17 Dec 2026 10:29:00 -0000"
+      },
       {
         "name": "Hamein Tumse Hua Pyar",
         "artist": "Udit Narayan",
@@ -1033,51 +1060,6 @@ window.__PORTFOLIO_DATA__ = {
         "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/59ea676feb984118acf9913a6e497c6d.jpg",
         "nowplaying": false,
         "played_at": "Thu, 17 Dec 2026 09:32:00 -0000"
-      },
-      {
-        "name": "Dil Kaa Jo Haal Hai",
-        "artist": "Abhijeet Bhattacharya",
-        "album": "Besharam",
-        "url": "https://www.last.fm/music/Abhijeet+Bhattacharya/_/Dil+Kaa+Jo+Haal+Hai",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/14/29/e3/1429e3cc-90f7-bf6d-2a86-699a36df83a0/8903431964076_cover.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 09:27:00 -0000"
-      },
-      {
-        "name": "Jo Bhi Kasmein",
-        "artist": "Alka Yagnik",
-        "album": "RAAZ",
-        "url": "https://www.last.fm/music/Alka+Yagnik/_/Jo+Bhi+Kasmein",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/8ea912a930b35149904e7743e98e0e3f.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 09:21:00 -0000"
-      },
-      {
-        "name": "Dus Bahane",
-        "artist": "Vishal-Shekhar",
-        "album": "Dus",
-        "url": "https://www.last.fm/music/Vishal-Shekhar/_/Dus+Bahane",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/e0269ace3e308c8973b9a4396ea50cc1.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 09:17:00 -0000"
-      },
-      {
-        "name": "Dekhne Walon Ne (From ''Chori Chori Chupke Chupke'')",
-        "artist": "Udit Narayan, Alka Yagnik",
-        "album": "Trending On Social 2023",
-        "url": "https://www.last.fm/music/Udit+Narayan,+Alka+Yagnik/_/Dekhne+Walon+Ne+(From+%27%27Chori+Chori+Chupke+Chupke%27%27)",
-        "image": "",
-        "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 08:58:00 -0000"
-      },
-      {
-        "name": "Sanam Re",
-        "artist": "Mithoon",
-        "album": "Sanam Re",
-        "url": "https://www.last.fm/music/Mithoon/_/Sanam+Re",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/27877389747d72caf9a8c5707bb8ddb3.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 08:53:00 -0000"
       }
     ],
     "top_artists": []
@@ -1088,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-17T10:17:38.394236+00:00",
+    "synced_at": "2026-12-17T14:15:14.585147+00:00",
     "stats": {
       "movies_watched": 38,
       "shows_watched": 5,
@@ -1771,7 +1753,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-17T10:17:16.379326+00:00",
+    "synced_at": "2026-12-17T14:15:14.337109+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1807,7 +1789,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-17T10:17:39.576373+00:00",
+    "synced_at": "2026-12-17T14:15:15.082830+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1990,7 +1972,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-17T10:17:40.612372+00:00",
+    "synced_at": "2026-12-17T14:15:16.271219+00:00",
     "items": [
       {
         "category": "certification",
