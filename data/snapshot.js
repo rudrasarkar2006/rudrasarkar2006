@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-17T14:15:08.418719+00:00",
+    "synced_at": "2026-12-17T17:51:30.725767+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-17T10:42:58Z"
+        "pushed_at": "2026-12-17T14:15:17Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-17T14:15:08.906674+00:00",
+    "synced_at": "2026-12-17T17:51:31.248743+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,11 +984,47 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-17T14:15:11.587147+00:00",
+    "synced_at": "2026-12-17T17:51:33.409630+00:00",
     "stats": {
-      "playcount": 4570
+      "playcount": 4575
     },
     "tracks": [
+      {
+        "name": "Aashiqui (The Love Theme)",
+        "artist": "Mithoon",
+        "album": "Aashiqui 2",
+        "url": "https://www.last.fm/music/Mithoon/_/Aashiqui+(The+Love+Theme)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/175393a882d058d4fe7a7e2cc57a0779.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 17 Dec 2026 14:47:00 -0000"
+      },
+      {
+        "name": "Milne Hai Mujhse Aayi",
+        "artist": "Arijit Singh",
+        "album": "Aashiqui 2",
+        "url": "https://www.last.fm/music/Arijit+Singh/_/Milne+Hai+Mujhse+Aayi",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/175393a882d058d4fe7a7e2cc57a0779.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 17 Dec 2026 14:42:00 -0000"
+      },
+      {
+        "name": "Sunn Raha Hai (Female Version)",
+        "artist": "Shreya Ghoshal",
+        "album": "Aashiqui 2",
+        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Sunn+Raha+Hai+(Female+Version)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/175393a882d058d4fe7a7e2cc57a0779.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 17 Dec 2026 14:36:00 -0000"
+      },
+      {
+        "name": "Aasan Nahin Yahan",
+        "artist": "Arijit Singh",
+        "album": "Aashiqui 2",
+        "url": "https://www.last.fm/music/Arijit+Singh/_/Aasan+Nahin+Yahan",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/175393a882d058d4fe7a7e2cc57a0779.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 17 Dec 2026 14:33:00 -0000"
+      },
       {
         "name": "Balo Pran Sakhi Re",
         "artist": "Amar Pal",
@@ -1024,42 +1060,6 @@ window.__PORTFOLIO_DATA__ = {
         "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6f27ff444165b59cf66eab7baf41877a.jpg",
         "nowplaying": false,
         "played_at": "Thu, 17 Dec 2026 10:35:00 -0000"
-      },
-      {
-        "name": "Zara Sa",
-        "artist": "Pritam",
-        "album": "Jannat (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam/_/Zara+Sa",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 10:29:00 -0000"
-      },
-      {
-        "name": "Hamein Tumse Hua Pyar",
-        "artist": "Udit Narayan",
-        "album": "Ab Tumhare Hawale Watan Sathiyo",
-        "url": "https://www.last.fm/music/Udit+Narayan/_/Hamein+Tumse+Hua+Pyar",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c7/a8/a0/c7a8a0fa-49a3-6ef6-8ab6-13c4305f1f6c/8903431041784_cover.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 09:44:00 -0000"
-      },
-      {
-        "name": "Khudaya Khair",
-        "artist": "Akriti Kakkar",
-        "album": "Billu",
-        "url": "https://www.last.fm/music/Akriti+Kakkar/_/Khudaya+Khair",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/96/c7/e5/96c7e577-6109-903a-9dcc-974332428105/8902894628907_cover.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 09:37:00 -0000"
-      },
-      {
-        "name": "Pee Loon",
-        "artist": "Pritam",
-        "album": "Once Upon A Time In Mumbaai",
-        "url": "https://www.last.fm/music/Pritam/_/Pee+Loon",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/59ea676feb984118acf9913a6e497c6d.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 09:32:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-17T14:15:14.585147+00:00",
+    "synced_at": "2026-12-17T17:51:36.231650+00:00",
     "stats": {
       "movies_watched": 38,
       "shows_watched": 5,
@@ -1753,7 +1753,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-17T14:15:14.337109+00:00",
+    "synced_at": "2026-12-17T17:51:35.980934+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1789,7 +1789,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-17T14:15:15.082830+00:00",
+    "synced_at": "2026-12-17T17:51:36.769638+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1972,7 +1972,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-17T14:15:16.271219+00:00",
+    "synced_at": "2026-12-17T17:51:37.821716+00:00",
     "items": [
       {
         "category": "certification",
