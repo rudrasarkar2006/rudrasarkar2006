@@ -1,7 +1,7 @@
 {
   "source": "github",
   "configured": true,
-  "synced_at": "2026-12-18T12:26:05.199293+00:00",
+  "synced_at": "2026-12-18T21:49:43.697555+00:00",
   "profile": {
     "login": "rudrasarkar2006",
     "name": "Rudra Sarkar Surja",
@@ -98,7 +98,7 @@
       "forks_count": 0,
       "fork": false,
       "updated_at": "2026-12-17T10:43:03Z",
-      "pushed_at": "2026-12-18T04:57:23Z"
+      "pushed_at": "2026-12-18T12:26:15Z"
     },
     {
       "name": "RFID-Keypad-Smart-Door-Lock",
@@ -728,6 +728,20 @@
   ],
   "events": [
     {
+      "type": "IssuesEvent",
+      "repo": "EchoMusicApp/Echo-Music",
+      "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+      "summary": "Issues",
+      "created_at": "2026-12-18T19:29:02Z"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "rudrasarkar2006/rudrasarkar2006",
+      "repo_url": "https://github.com/rudrasarkar2006/rudrasarkar2006",
+      "summary": "Created branch",
+      "created_at": "2026-12-17T10:42:59Z"
+    },
+    {
       "type": "WatchEvent",
       "repo": "TeamBitChord/BitChord-PC",
       "repo_url": "https://github.com/TeamBitChord/BitChord-PC",
@@ -782,20 +796,6 @@
       "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
       "summary": "Issues",
       "created_at": "2026-12-03T18:26:59Z"
-    },
-    {
-      "type": "IssuesEvent",
-      "repo": "EchoMusicApp/Echo-Music",
-      "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
-      "summary": "Issues",
-      "created_at": "2026-12-03T18:26:58Z"
-    },
-    {
-      "type": "IssuesEvent",
-      "repo": "EchoMusicApp/Echo-Music",
-      "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
-      "summary": "Issues",
-      "created_at": "2026-12-03T11:45:57Z"
     }
   ]
 }
