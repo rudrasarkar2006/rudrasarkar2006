@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-18T04:57:16.546728+00:00",
+    "synced_at": "2026-12-18T12:26:05.199293+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-17T21:56:58Z"
+        "pushed_at": "2026-12-18T04:57:23Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-18T04:57:17.118448+00:00",
+    "synced_at": "2026-12-18T12:26:06.176141+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -991,82 +991,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-18T04:57:19.168128+00:00",
+    "synced_at": "2026-12-18T12:26:09.560162+00:00",
     "stats": {
-      "playcount": 4575
+      "playcount": 4584
     },
     "tracks": [
       {
-        "name": "Aashiqui (The Love Theme)",
-        "artist": "Mithoon",
-        "album": "Aashiqui 2",
-        "url": "https://www.last.fm/music/Mithoon/_/Aashiqui+(The+Love+Theme)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/175393a882d058d4fe7a7e2cc57a0779.jpg",
+        "name": "Tha Kar Ke",
+        "artist": "Anveshaa, Aakariti, Pritam, Neeraj Shridhar",
+        "album": "Golmaal Returns",
+        "url": "https://www.last.fm/music/Anveshaa,+Aakariti,+Pritam,+Neeraj+Shridhar/_/Tha+Kar+Ke",
+        "image": "",
         "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 14:47:00 -0000"
+        "played_at": "Fri, 18 Dec 2026 12:07:00 -0000"
       },
       {
-        "name": "Milne Hai Mujhse Aayi",
-        "artist": "Arijit Singh",
-        "album": "Aashiqui 2",
-        "url": "https://www.last.fm/music/Arijit+Singh/_/Milne+Hai+Mujhse+Aayi",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/175393a882d058d4fe7a7e2cc57a0779.jpg",
+        "name": "Kya Mujhe Pyar Hai",
+        "artist": "K.K.",
+        "album": "Woh Lamhe",
+        "url": "https://www.last.fm/music/K.K./_/Kya+Mujhe+Pyar+Hai",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/95/d1/27/95d127c3-e7a0-335c-5e0e-abc9cff260d8/8903431881571_cover.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 14:42:00 -0000"
+        "played_at": "Fri, 18 Dec 2026 06:07:00 -0000"
       },
       {
-        "name": "Sunn Raha Hai (Female Version)",
-        "artist": "Shreya Ghoshal",
-        "album": "Aashiqui 2",
-        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Sunn+Raha+Hai+(Female+Version)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/175393a882d058d4fe7a7e2cc57a0779.jpg",
+        "name": "Allah Maaf Kare",
+        "artist": "Pritam",
+        "album": "Desi Boyz",
+        "url": "https://www.last.fm/music/Pritam/_/Allah+Maaf+Kare",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/0a12bfa5404945cd95c6d808aee67ad4.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 14:36:00 -0000"
+        "played_at": "Fri, 18 Dec 2026 06:04:00 -0000"
       },
       {
-        "name": "Aasan Nahin Yahan",
-        "artist": "Arijit Singh",
-        "album": "Aashiqui 2",
-        "url": "https://www.last.fm/music/Arijit+Singh/_/Aasan+Nahin+Yahan",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/175393a882d058d4fe7a7e2cc57a0779.jpg",
+        "name": "Judai",
+        "artist": "Pritam",
+        "album": "Jannat (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Judai",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 14:33:00 -0000"
+        "played_at": "Fri, 18 Dec 2026 05:58:00 -0000"
       },
       {
-        "name": "Balo Pran Sakhi Re",
-        "artist": "Amar Pal",
-        "album": "Pravati Vol-2",
-        "url": "https://www.last.fm/music/Amar+Pal/_/Balo+Pran+Sakhi+Re",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/ad54fb4f004dd4ded8de45d56bb62ded.jpg",
+        "name": "Samjhawan",
+        "artist": "Jawad Ahmed",
+        "album": "Samjhawan",
+        "url": "https://www.last.fm/music/+noredirect/Jawad+Ahmed/_/Samjhawan",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/a5/a4/24a5a4bf-5854-abf3-a834-845c0fef65c6/886444676540.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 11:15:00 -0000"
+        "played_at": "Fri, 18 Dec 2026 05:55:00 -0000"
       },
       {
-        "name": "Toh Phir Aao (Lounge Version)",
-        "artist": "Mustafa Zahid, Pritam, Sayeed Quadri",
-        "album": "Awarapan (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Mustafa+Zahid,+Pritam,+Sayeed+Quadri/_/Toh+Phir+Aao+(Lounge+Version)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/55/ce/3955ce23-fcb2-b409-e3da-ac3e7de1ea99/196874692820.jpg/300x300bb.jpg",
+        "name": "Mat Aazma Re (From \"Murder 3\")",
+        "artist": "Pritam",
+        "album": "Yours Truly Pritam",
+        "url": "https://www.last.fm/music/Pritam/_/Mat+Aazma+Re+(From+%22Murder+3%22)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/1d7badd28016ddc607b319eae87ce6c1.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 11:08:00 -0000"
+        "played_at": "Fri, 18 Dec 2026 05:52:00 -0000"
       },
       {
-        "name": "Ek Pal Ka Jeena",
-        "artist": "Lucky Ali",
-        "album": "Dildaar Anaar",
-        "url": "https://www.last.fm/music/Lucky+Ali/_/Ek+Pal+Ka+Jeena",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/57/a5/e0/57a5e064-f087-e318-582f-27ab8eb71496/192562328149.jpg/300x300bb.jpg",
+        "name": "Tujh Mein Rab Dikhta Hai",
+        "artist": "Roop Kumar Rathod",
+        "album": "Rab Ne Bana Di Jodi - Tujh Mein Rab Dikhta Hai",
+        "url": "https://www.last.fm/music/Roop+Kumar+Rathod/_/Tujh+Mein+Rab+Dikhta+Hai",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/7a/8b/e57a8bb7-8513-3bf9-8268-cc3062ae00df/849486008052_cover.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 10:46:00 -0000"
+        "played_at": "Fri, 18 Dec 2026 05:48:00 -0000"
       },
       {
-        "name": "Tumse milna",
-        "artist": "Udit Narayan",
-        "album": "Tere Naam",
-        "url": "https://www.last.fm/music/Udit+Narayan/_/Tumse+milna",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6f27ff444165b59cf66eab7baf41877a.jpg",
+        "name": "Teri Ore",
+        "artist": "Rahat Fateh Ali Khan, Shreya Ghoshal",
+        "album": "Acche Din, Acche Gaane",
+        "url": "https://www.last.fm/music/+noredirect/Rahat+Fateh+Ali+Khan,+Shreya+Ghoshal/_/Teri+Ore",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/f5/72/41f572a8-c21d-fbfa-8765-1d89d3ce48aa/191773507848.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 17 Dec 2026 10:35:00 -0000"
+        "played_at": "Fri, 18 Dec 2026 05:42:00 -0000"
       }
     ],
     "top_artists": []
@@ -1077,7 +1077,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-18T04:57:21.386204+00:00",
+    "synced_at": "2026-12-18T12:26:11.911044+00:00",
     "stats": {
       "movies_watched": 38,
       "shows_watched": 5,
@@ -1760,7 +1760,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-18T04:57:21.245896+00:00",
+    "synced_at": "2026-12-18T12:26:11.530146+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1796,7 +1796,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-18T04:57:21.821071+00:00",
+    "synced_at": "2026-12-18T12:26:12.229652+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1979,7 +1979,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-18T04:57:22.726896+00:00",
+    "synced_at": "2026-12-18T12:26:12.918146+00:00",
     "items": [
       {
         "category": "certification",
