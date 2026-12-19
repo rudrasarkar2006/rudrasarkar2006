@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-19T11:48:42.362186+00:00",
+    "synced_at": "2026-12-19T16:52:57.924591+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-19T04:50:18Z"
+        "pushed_at": "2026-12-19T11:48:50Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-19T11:48:42.863828+00:00",
+    "synced_at": "2026-12-19T16:53:01.057111+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -991,11 +991,20 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-19T11:48:46.022797+00:00",
+    "synced_at": "2026-12-19T16:53:04.938861+00:00",
     "stats": {
-      "playcount": 4626
+      "playcount": 4627
     },
     "tracks": [
+      {
+        "name": "Bhalobasa Dao Bhalobasa Nao",
+        "artist": "Habib Wahid",
+        "album": "Chhuye Dile Mon (Original Motion Pictur Soundtrack)",
+        "url": "https://www.last.fm/music/Habib+Wahid/_/Bhalobasa+Dao+Bhalobasa+Nao",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/05/59/cc/0559cc2f-0cd7-00b8-8d27-8863e25fa8c0/889176236983.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 19 Dec 2026 15:50:00 -0000"
+      },
       {
         "name": "Shunno (From “MEMORIES ARE FOREVER”)",
         "artist": "Tanveer Evan",
@@ -1058,15 +1067,6 @@ window.__PORTFOLIO_DATA__ = {
         "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/48e509b9c6baf00d19b777142efade88.jpg",
         "nowplaying": false,
         "played_at": "Sat, 19 Dec 2026 10:46:00 -0000"
-      },
-      {
-        "name": "Toh Phir Aao (Lounge Version)",
-        "artist": "Mustafa Zahid, Pritam, Sayeed Quadri",
-        "album": "Awarapan (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Mustafa+Zahid,+Pritam,+Sayeed+Quadri/_/Toh+Phir+Aao+(Lounge+Version)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/55/ce/3955ce23-fcb2-b409-e3da-ac3e7de1ea99/196874692820.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Sat, 19 Dec 2026 10:40:00 -0000"
       }
     ],
     "top_artists": []
@@ -1077,7 +1077,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-19T11:48:48.198740+00:00",
+    "synced_at": "2026-12-19T16:53:07.568309+00:00",
     "stats": {
       "movies_watched": 38,
       "shows_watched": 5,
@@ -1760,7 +1760,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-19T11:48:48.003433+00:00",
+    "synced_at": "2026-12-19T16:53:07.257121+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1796,7 +1796,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-19T11:48:48.635796+00:00",
+    "synced_at": "2026-12-19T16:53:07.979935+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1979,7 +1979,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-19T11:48:49.602801+00:00",
+    "synced_at": "2026-12-19T16:53:09.151372+00:00",
     "items": [
       {
         "category": "certification",
