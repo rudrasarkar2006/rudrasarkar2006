@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-19T16:52:57.924591+00:00",
+    "synced_at": "2026-12-19T21:07:24.958630+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-19T11:48:50Z"
+        "pushed_at": "2026-12-19T16:53:09Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -731,6 +731,13 @@ window.__PORTFOLIO_DATA__ = {
     ],
     "events": [
       {
+        "type": "WatchEvent",
+        "repo": "UjjalMallik/UMtify",
+        "repo_url": "https://github.com/UjjalMallik/UMtify",
+        "summary": "Starred repository",
+        "created_at": "2026-12-19T18:07:44Z"
+      },
+      {
         "type": "IssuesEvent",
         "repo": "EchoMusicApp/Echo-Music",
         "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
@@ -792,13 +799,6 @@ window.__PORTFOLIO_DATA__ = {
         "repo_url": "https://github.com/kushagrasinghx/BitChord",
         "summary": "Issues",
         "created_at": "2026-12-04T04:24:17Z"
-      },
-      {
-        "type": "IssuesEvent",
-        "repo": "EchoMusicApp/Echo-Music",
-        "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
-        "summary": "Issues",
-        "created_at": "2026-12-03T18:26:59Z"
       }
     ]
   },
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-19T16:53:01.057111+00:00",
+    "synced_at": "2026-12-19T21:07:25.308825+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -991,74 +991,11 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-19T16:53:04.938861+00:00",
+    "synced_at": "2026-12-19T21:07:28.687951+00:00",
     "stats": {
-      "playcount": 4627
+      "playcount": 4638
     },
     "tracks": [
-      {
-        "name": "Bhalobasa Dao Bhalobasa Nao",
-        "artist": "Habib Wahid",
-        "album": "Chhuye Dile Mon (Original Motion Pictur Soundtrack)",
-        "url": "https://www.last.fm/music/Habib+Wahid/_/Bhalobasa+Dao+Bhalobasa+Nao",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/05/59/cc/0559cc2f-0cd7-00b8-8d27-8863e25fa8c0/889176236983.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Sat, 19 Dec 2026 15:50:00 -0000"
-      },
-      {
-        "name": "Shunno (From “MEMORIES ARE FOREVER”)",
-        "artist": "Tanveer Evan",
-        "album": "Shunno (From “MEMORIES ARE FOREVER”)",
-        "url": "https://www.last.fm/music/Tanveer+Evan/_/Shunno+(From+%E2%80%9CMEMORIES+ARE+FOREVER%E2%80%9D)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/02/ee/bb02ee08-d63c-f7a7-2a91-406fbd4ac9b3/48851c68-99ca-4b7a-93e2-cbf54779d77b.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Sat, 19 Dec 2026 11:10:00 -0000"
-      },
-      {
-        "name": "Tu Jaane Na",
-        "artist": "Pritam, Atif Aslam",
-        "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam,+Atif+Aslam/_/Tu+Jaane+Na",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/fb/d8/43fbd870-9a3b-ccd9-8866-2a2c6dc48287/8901854003792.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Sat, 19 Dec 2026 11:05:00 -0000"
-      },
-      {
-        "name": "Jane Mon",
-        "artist": "Jeet Ganguly, Prasen",
-        "album": "Paglu",
-        "url": "https://www.last.fm/music/Jeet+Ganguly,+Prasen/_/Jane+Mon",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/d2/66/b7d266d7-9a2c-8104-e29a-f57efb6ee32a/1941570504309.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Sat, 19 Dec 2026 11:01:00 -0000"
-      },
-      {
-        "name": "TERI YAADON MEIN",
-        "artist": "JALEES SHERWANI, SAJID-WAJID, K.K. | Suchitra, Shreya Ghoshal",
-        "album": "THE KILLER",
-        "url": "https://www.last.fm/music/JALEES+SHERWANI,+SAJID-WAJID,+K.K.+%7C+Suchitra,+Shreya+Ghoshal/_/TERI+YAADON+MEIN",
-        "image": "",
-        "nowplaying": false,
-        "played_at": "Sat, 19 Dec 2026 10:55:00 -0000"
-      },
-      {
-        "name": "Stanga",
-        "artist": "Sagi Abitbul, Guy Haliva",
-        "album": "Stanga",
-        "url": "https://www.last.fm/music/Sagi+Abitbul,+Guy+Haliva/_/Stanga",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/31/27/57/312757fe-d831-e4ab-3c51-ef4648b05bf2/0617465844959.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Sat, 19 Dec 2026 10:53:00 -0000"
-      },
-      {
-        "name": "Sunn Raha Hai",
-        "artist": "Ankit Tiwari",
-        "album": "Aashiqui 2",
-        "url": "https://www.last.fm/music/Ankit+Tiwari/_/Sunn+Raha+Hai",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/0a5f814d79853b592bbb6283a8a5ebc5.jpg",
-        "nowplaying": false,
-        "played_at": "Sat, 19 Dec 2026 10:47:00 -0000"
-      },
       {
         "name": "Tu Aake Dekhle",
         "artist": "King",
@@ -1066,7 +1003,70 @@ window.__PORTFOLIO_DATA__ = {
         "url": "https://www.last.fm/music/King/_/Tu+Aake+Dekhle",
         "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/48e509b9c6baf00d19b777142efade88.jpg",
         "nowplaying": false,
-        "played_at": "Sat, 19 Dec 2026 10:46:00 -0000"
+        "played_at": "Sat, 19 Dec 2026 20:29:00 -0000"
+      },
+      {
+        "name": "KALYANI (Remix) (feat. Shreya Ghoshal)",
+        "artist": "ARJN",
+        "album": "",
+        "url": "https://www.last.fm/music/ARJN/_/KALYANI+(Remix)+(feat.+Shreya+Ghoshal)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/bc/f7/5f/bcf75faa-5d89-c842-5a05-5bb004cc0776/26UMGIM90901.crop.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 19 Dec 2026 20:25:00 -0000"
+      },
+      {
+        "name": "Sheesha",
+        "artist": "Mitta Ror",
+        "album": "",
+        "url": "https://www.last.fm/music/Mitta+Ror/_/Sheesha",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/21/5b/65215b1d-1609-70ce-a01e-15bf41ef593b/859794030034.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 19 Dec 2026 20:22:00 -0000"
+      },
+      {
+        "name": "Eshechi Toke Niye",
+        "artist": "Mohit Chauhan",
+        "album": "Paglu",
+        "url": "https://www.last.fm/music/Mohit+Chauhan/_/Eshechi+Toke+Niye",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/6a/03/a46a03af-ee54-0939-c9cf-94ac49cbc152/1941570504361.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 19 Dec 2026 20:18:00 -0000"
+      },
+      {
+        "name": "reha",
+        "artist": "Vanshh",
+        "album": "sabr",
+        "url": "https://www.last.fm/music/Vanshh/_/reha",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/48/a9/e648a9df-f3ae-31d6-a624-105068057b1e/8721093156987.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 19 Dec 2026 19:58:00 -0000"
+      },
+      {
+        "name": "Tujh Mein Rab Dikhta Hai - Ii",
+        "artist": "Shreya Ghoshal",
+        "album": "Rab Ne Bana Di Jodi - Tujh Mein Rab Dikhta Hai - II",
+        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Tujh+Mein+Rab+Dikhta+Hai+-+Ii",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/7a/8b/e57a8bb7-8513-3bf9-8268-cc3062ae00df/849486008052_cover.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 19 Dec 2026 19:57:00 -0000"
+      },
+      {
+        "name": "Alfaaz",
+        "artist": "Hamza malik",
+        "album": "Alfaaz",
+        "url": "https://www.last.fm/music/Hamza+malik/_/Alfaaz",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/aab7aeba24f0c308951d5f771e293771.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 19 Dec 2026 19:52:00 -0000"
+      },
+      {
+        "name": "Let Her Go x Husn - Version 2 (Gravero Mashup) | Anuv Jain",
+        "artist": "Gravero",
+        "album": "",
+        "url": "https://www.last.fm/music/Gravero/_/Let+Her+Go+x+Husn+-+Version+2+(Gravero+Mashup)+%7C+Anuv+Jain",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/82/52/1f8252d9-d3f1-3deb-2989-58155494ede4/067003148856.png/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 19 Dec 2026 19:48:00 -0000"
       }
     ],
     "top_artists": []
@@ -1077,7 +1077,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-19T16:53:07.568309+00:00",
+    "synced_at": "2026-12-19T21:07:31.195318+00:00",
     "stats": {
       "movies_watched": 38,
       "shows_watched": 5,
@@ -1760,7 +1760,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-19T16:53:07.257121+00:00",
+    "synced_at": "2026-12-19T21:07:30.965952+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1796,7 +1796,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-19T16:53:07.979935+00:00",
+    "synced_at": "2026-12-19T21:07:31.615036+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1979,7 +1979,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-19T16:53:09.151372+00:00",
+    "synced_at": "2026-12-19T21:07:32.791668+00:00",
     "items": [
       {
         "category": "certification",
