@@ -3,82 +3,82 @@
   "configured": true,
   "username": "rudrasarkar2006",
   "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-  "synced_at": "2026-12-20T11:55:40.237881+00:00",
+  "synced_at": "2026-12-20T17:08:10.227510+00:00",
   "stats": {
-    "playcount": 4675
+    "playcount": 4691
   },
   "tracks": [
     {
-      "name": "Ek Pal Ka Jeena",
-      "artist": "Lucky Ali",
-      "album": "Dildaar Anaar",
-      "url": "https://www.last.fm/music/Lucky+Ali/_/Ek+Pal+Ka+Jeena",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/57/a5/e0/57a5e064-f087-e318-582f-27ab8eb71496/192562328149.jpg/300x300bb.jpg",
-      "nowplaying": false,
-      "played_at": "Sun, 20 Dec 2026 11:14:00 -0000"
+      "name": "Toh Phir Aao (Emrose Flip) - Mustafa Zahid | Awarapan 2 | Emotional Recreation | Emrose Percussion",
+      "artist": "Emrose PERCUSSION",
+      "album": "",
+      "url": "https://www.last.fm/music/Emrose+PERCUSSION/_/Toh+Phir+Aao+(Emrose+Flip)+-+Mustafa+Zahid+%7C+Awarapan+2+%7C+Emotional+Recreation+%7C+Emrose+Percussion",
+      "image": "",
+      "nowplaying": true,
+      "played_at": ""
     },
     {
-      "name": "Kaisay Jiyein",
-      "artist": "Mustafa Zahid",
-      "album": "Kaisay Jiyein",
-      "url": "https://www.last.fm/music/Mustafa+Zahid/_/Kaisay+Jiyein",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7f5c5c6f6c2e4f5df7d10acbba7e476f.jpg",
+      "name": "Baaton Ko Teri (From \"All Is Well\")",
+      "artist": "Arijit Singh",
+      "album": "Arijit Singh Broken Strings",
+      "url": "https://www.last.fm/music/Arijit+Singh/_/Baaton+Ko+Teri+(From+%22All+Is+Well%22)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/9800666b90662017d5d02b7d39bf22ed.jpg",
       "nowplaying": false,
-      "played_at": "Sun, 20 Dec 2026 11:09:00 -0000"
+      "played_at": "Sun, 20 Dec 2026 17:04:00 -0000"
     },
     {
-      "name": "Kaisey Jiyun",
-      "artist": "The Local train",
-      "album": "Aalas Ka Pedh",
-      "url": "https://www.last.fm/music/The+Local+train/_/Kaisey+Jiyun",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cef649ca67f9ec1fa02eeb3518cab9c9.gif",
+      "name": "Sajde (From \"Lost;Found\")",
+      "artist": "Faheem Abdullah",
+      "album": "Sajde (From \"Lost;Found\")",
+      "url": "https://www.last.fm/music/Faheem+Abdullah/_/Sajde+(From+%22Lost;Found%22)",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/00/7c/93007c27-b10d-7c66-83a0-78730ba99959/cover.jpg/300x300bb.jpg",
       "nowplaying": false,
-      "played_at": "Sun, 20 Dec 2026 11:06:00 -0000"
+      "played_at": "Sun, 20 Dec 2026 16:59:00 -0000"
     },
     {
-      "name": "Mann Mera",
-      "artist": "Gajendra Verma",
-      "album": "Table No. 21 (Original Motion Picture Soundtrack)",
-      "url": "https://www.last.fm/music/Gajendra+Verma/_/Mann+Mera",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5530069c89005e81874c11ed498c8769.jpg",
+      "name": "Dil Ibadat Kar Raha Hai",
+      "artist": "Amar Saini",
+      "album": "Dil Ibadat Kar Raha Hai",
+      "url": "https://www.last.fm/music/Amar+Saini/_/Dil+Ibadat+Kar+Raha+Hai",
+      "image": "",
       "nowplaying": false,
-      "played_at": "Sun, 20 Dec 2026 11:03:00 -0000"
+      "played_at": "Sun, 20 Dec 2026 16:55:00 -0000"
     },
     {
-      "name": "Tere Bin",
-      "artist": "Mithoon",
-      "album": "Bas Ek Pal (Original Motion Picture Soundtrack)",
-      "url": "https://www.last.fm/music/Mithoon/_/Tere+Bin",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/2d8a975688b9ec3d789afb90199aff3e.jpg",
+      "name": "Teri Yaadein Mulakatein",
+      "artist": "Parwan Khan",
+      "album": "Teri Yaadein Mulakatein",
+      "url": "https://www.last.fm/music/Parwan+Khan/_/Teri+Yaadein+Mulakatein",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/7d/b0/eb7db002-068e-b040-ea90-e5fd44d1dda8/8189.jpg/300x300bb.jpg",
       "nowplaying": false,
-      "played_at": "Sun, 20 Dec 2026 10:50:00 -0000"
+      "played_at": "Sun, 20 Dec 2026 16:50:00 -0000"
     },
     {
-      "name": "Kodom",
-      "artist": "Blue Jeans",
-      "album": "Bondhu",
-      "url": "https://www.last.fm/music/Blue+Jeans/_/Kodom",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6d58d36b223f9cd315b45a0e578ae239.png",
+      "name": "Mere Dil Ne (Samjhawan - Trending Version)",
+      "artist": "Jawad Ahmed",
+      "album": "Mere Dil Ne (Samjhawan - Trending Version)",
+      "url": "https://www.last.fm/music/Jawad+Ahmed/_/Mere+Dil+Ne+(Samjhawan+-+Trending+Version)",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/a5/a4/24a5a4bf-5854-abf3-a834-845c0fef65c6/886444676540.jpg/300x300bb.jpg",
       "nowplaying": false,
-      "played_at": "Sun, 20 Dec 2026 10:48:00 -0000"
+      "played_at": "Sun, 20 Dec 2026 16:49:00 -0000"
     },
     {
-      "name": "Alvida (Reprise)",
+      "name": "Mat Aazma Re-Murder 3",
+      "artist": "K.K.",
+      "album": "",
+      "url": "https://www.last.fm/music/K.K./_/Mat+Aazma+Re-Murder+3",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e5/11/75/e5117540-dc69-56c9-b227-c50639770f59/886443824157.jpg/300x300bb.jpg",
+      "nowplaying": false,
+      "played_at": "Sun, 20 Dec 2026 16:45:00 -0000"
+    },
+    {
+      "name": "Judai (From \"Jannat\")",
       "artist": "Pritam",
-      "album": "Life In A Metro (Original Motion Picture Soundtrack)",
-      "url": "https://www.last.fm/music/Pritam/_/Alvida+(Reprise)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/f61ce0ccc8e30f3df63c9ece2ebf2102.jpg",
+      "album": "Yours Truly Pritam",
+      "url": "https://www.last.fm/music/Pritam/_/Judai+(From+%22Jannat%22)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/1d7badd28016ddc607b319eae87ce6c1.jpg",
       "nowplaying": false,
-      "played_at": "Sun, 20 Dec 2026 10:43:00 -0000"
-    },
-    {
-      "name": "Asbar Kale",
-      "artist": "James",
-      "album": "Moner Sathe Juddho (Original Motion Picture Soundtrack)",
-      "url": "https://www.last.fm/music/James/_/Asbar+Kale",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6d/3c/db/6d3cdb51-845b-07b3-fced-a67e0e8c5770/cover.jpg/300x300bb.jpg",
-      "nowplaying": false,
-      "played_at": "Sun, 20 Dec 2026 10:39:00 -0000"
+      "played_at": "Sun, 20 Dec 2026 16:40:00 -0000"
     }
   ],
   "top_artists": []
