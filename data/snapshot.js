@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-20T17:08:06.371340+00:00",
+    "synced_at": "2026-12-20T21:24:00.560892+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-20T11:55:45Z"
+        "pushed_at": "2026-12-20T17:08:15Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -732,6 +732,13 @@ window.__PORTFOLIO_DATA__ = {
     "events": [
       {
         "type": "WatchEvent",
+        "repo": "shadesofdeath/ShadeTube",
+        "repo_url": "https://github.com/shadesofdeath/ShadeTube",
+        "summary": "Starred repository",
+        "created_at": "2026-12-20T18:21:58Z"
+      },
+      {
+        "type": "WatchEvent",
         "repo": "UjjalMallik/UMtify",
         "repo_url": "https://github.com/UjjalMallik/UMtify",
         "summary": "Starred repository",
@@ -792,13 +799,6 @@ window.__PORTFOLIO_DATA__ = {
         "repo_url": "https://github.com/kushagrasinghx/BitChord",
         "summary": "IssueComment",
         "created_at": "2026-12-04T16:50:59Z"
-      },
-      {
-        "type": "IssuesEvent",
-        "repo": "kushagrasinghx/BitChord",
-        "repo_url": "https://github.com/kushagrasinghx/BitChord",
-        "summary": "Issues",
-        "created_at": "2026-12-04T04:24:17Z"
       }
     ]
   },
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-20T17:08:06.687727+00:00",
+    "synced_at": "2026-12-20T21:24:00.877544+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-20T17:08:10.227510+00:00",
+    "synced_at": "2026-12-20T21:24:03.754002+00:00",
     "stats": {
-      "playcount": 4691
+      "playcount": 4702
     },
     "tracks": [
       {
-        "name": "Toh Phir Aao (Emrose Flip) - Mustafa Zahid | Awarapan 2 | Emotional Recreation | Emrose Percussion",
-        "artist": "Emrose PERCUSSION",
-        "album": "",
-        "url": "https://www.last.fm/music/Emrose+PERCUSSION/_/Toh+Phir+Aao+(Emrose+Flip)+-+Mustafa+Zahid+%7C+Awarapan+2+%7C+Emotional+Recreation+%7C+Emrose+Percussion",
-        "image": "",
-        "nowplaying": true,
-        "played_at": ""
-      },
-      {
-        "name": "Baaton Ko Teri (From \"All Is Well\")",
-        "artist": "Arijit Singh",
-        "album": "Arijit Singh Broken Strings",
-        "url": "https://www.last.fm/music/Arijit+Singh/_/Baaton+Ko+Teri+(From+%22All+Is+Well%22)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/9800666b90662017d5d02b7d39bf22ed.jpg",
+        "name": "Ek Pal Ka Jeena",
+        "artist": "Lucky Ali",
+        "album": "Dildaar Anaar",
+        "url": "https://www.last.fm/music/Lucky+Ali/_/Ek+Pal+Ka+Jeena",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/57/a5/e0/57a5e064-f087-e318-582f-27ab8eb71496/192562328149.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 17:04:00 -0000"
+        "played_at": "Sun, 20 Dec 2026 18:47:00 -0000"
       },
       {
-        "name": "Sajde (From \"Lost;Found\")",
-        "artist": "Faheem Abdullah",
-        "album": "Sajde (From \"Lost;Found\")",
-        "url": "https://www.last.fm/music/Faheem+Abdullah/_/Sajde+(From+%22Lost;Found%22)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/00/7c/93007c27-b10d-7c66-83a0-78730ba99959/cover.jpg/300x300bb.jpg",
+        "name": "Ye Mera Dil",
+        "artist": "Sunidhi Chauhan",
+        "album": "Don",
+        "url": "https://www.last.fm/music/Sunidhi+Chauhan/_/Ye+Mera+Dil",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/43dc28f1ed9aaacecaded1a44f52d915.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 16:59:00 -0000"
+        "played_at": "Sun, 20 Dec 2026 18:45:00 -0000"
       },
       {
-        "name": "Dil Ibadat Kar Raha Hai",
-        "artist": "Amar Saini",
-        "album": "Dil Ibadat Kar Raha Hai",
-        "url": "https://www.last.fm/music/Amar+Saini/_/Dil+Ibadat+Kar+Raha+Hai",
-        "image": "",
+        "name": "Aashiq Banaya Aapne",
+        "artist": "Himesh Reshammiya",
+        "album": "Aashiq Banaya Aapne",
+        "url": "https://www.last.fm/music/Himesh+Reshammiya/_/Aashiq+Banaya+Aapne",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/8cf887f7428d3cc0ead7dbeac4d4a5e5.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 16:55:00 -0000"
+        "played_at": "Sun, 20 Dec 2026 18:40:00 -0000"
       },
       {
-        "name": "Teri Yaadein Mulakatein",
-        "artist": "Parwan Khan",
-        "album": "Teri Yaadein Mulakatein",
-        "url": "https://www.last.fm/music/Parwan+Khan/_/Teri+Yaadein+Mulakatein",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/7d/b0/eb7db002-068e-b040-ea90-e5fd44d1dda8/8189.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 16:50:00 -0000"
-      },
-      {
-        "name": "Mere Dil Ne (Samjhawan - Trending Version)",
-        "artist": "Jawad Ahmed",
-        "album": "Mere Dil Ne (Samjhawan - Trending Version)",
-        "url": "https://www.last.fm/music/Jawad+Ahmed/_/Mere+Dil+Ne+(Samjhawan+-+Trending+Version)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/a5/a4/24a5a4bf-5854-abf3-a834-845c0fef65c6/886444676540.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 16:49:00 -0000"
-      },
-      {
-        "name": "Mat Aazma Re-Murder 3",
-        "artist": "K.K.",
-        "album": "",
-        "url": "https://www.last.fm/music/K.K./_/Mat+Aazma+Re-Murder+3",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e5/11/75/e5117540-dc69-56c9-b227-c50639770f59/886443824157.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 16:45:00 -0000"
-      },
-      {
-        "name": "Judai (From \"Jannat\")",
+        "name": "Kiss Me Baby",
         "artist": "Pritam",
-        "album": "Yours Truly Pritam",
-        "url": "https://www.last.fm/music/Pritam/_/Judai+(From+%22Jannat%22)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/1d7badd28016ddc607b319eae87ce6c1.jpg",
+        "album": "Garam Masala (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Kiss+Me+Baby",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3bb08f45f9bccbe72c25a40cddb1246f.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 16:40:00 -0000"
+        "played_at": "Sun, 20 Dec 2026 18:36:00 -0000"
+      },
+      {
+        "name": "Mujhe Tumse Mohabbat Hai",
+        "artist": "Shreya Ghoshal",
+        "album": "Tumsa Nahin Dekha - A Love Story",
+        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Mujhe+Tumse+Mohabbat+Hai",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f4/22/3b/f4223bf4-bf8a-0e72-800b-37c869a53783/191773226695.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sun, 20 Dec 2026 18:32:00 -0000"
+      },
+      {
+        "name": "Fakira",
+        "artist": "Vishal-Shekhar",
+        "album": "Baatein Dil Ki",
+        "url": "https://www.last.fm/music/Vishal-Shekhar/_/Fakira",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b2/9f/45/b29f4582-a1a2-ec02-ee7d-21bef3346547/8718857677529.png/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sun, 20 Dec 2026 17:27:00 -0000"
+      },
+      {
+        "name": "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
+        "artist": "Vishal Mishra",
+        "album": "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
+        "url": "https://www.last.fm/music/Vishal+Mishra/_/Janiye+2.0+(From+%22Chor+Nikal+Ke+Bhaga+2%22)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/77/ec/64/77ec64e9-585e-2c87-cd40-169cefc1d64f/26UM1IM58934.rgb.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sun, 20 Dec 2026 17:25:00 -0000"
+      },
+      {
+        "name": "Apna Bana Le (From \"Bhediya\")",
+        "artist": "Arijit Singh",
+        "album": "Apna Bana Le",
+        "url": "https://www.last.fm/music/Arijit+Singh/_/Apna+Bana+Le+(From+%22Bhediya%22)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/08fffa24703a6966e3549f24dacc034f.jpg",
+        "nowplaying": false,
+        "played_at": "Sun, 20 Dec 2026 17:21:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-20T17:08:12.945143+00:00",
+    "synced_at": "2026-12-20T21:24:06.812412+00:00",
     "stats": {
       "movies_watched": 38,
       "shows_watched": 5,
@@ -1753,7 +1753,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-20T17:08:12.675399+00:00",
+    "synced_at": "2026-12-20T21:24:06.585444+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1789,7 +1789,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-20T17:08:13.436992+00:00",
+    "synced_at": "2026-12-20T21:24:07.816728+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1972,7 +1972,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-20T17:08:14.063362+00:00",
+    "synced_at": "2026-12-20T21:24:09.031750+00:00",
     "items": [
       {
         "category": "certification",
