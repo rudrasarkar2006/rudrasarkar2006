@@ -1,14 +1,14 @@
 {
   "source": "github",
   "configured": true,
-  "synced_at": "2026-12-21T05:07:32.473402+00:00",
+  "synced_at": "2026-12-21T14:51:19.602919+00:00",
   "profile": {
     "login": "rudrasarkar2006",
     "name": "Rudra Sarkar Surja",
     "bio": "Passionate about technology, focused on impact. (Tech Enthusiast)",
     "public_repos": 45,
     "followers": 1,
-    "following": 7,
+    "following": 8,
     "html_url": "https://github.com/rudrasarkar2006"
   },
   "pinned": [
@@ -98,7 +98,7 @@
       "forks_count": 0,
       "fork": false,
       "updated_at": "2026-12-17T10:43:03Z",
-      "pushed_at": "2026-12-20T21:24:09Z"
+      "pushed_at": "2026-12-21T05:07:40Z"
     },
     {
       "name": "RFID-Keypad-Smart-Door-Lock",
@@ -728,6 +728,20 @@
   ],
   "events": [
     {
+      "type": "IssuesEvent",
+      "repo": "grapedjuice/ytm-rs",
+      "repo_url": "https://github.com/grapedjuice/ytm-rs",
+      "summary": "Issues",
+      "created_at": "2026-12-21T09:30:03Z"
+    },
+    {
+      "type": "IssuesEvent",
+      "repo": "grapedjuice/ytm-rs",
+      "repo_url": "https://github.com/grapedjuice/ytm-rs",
+      "summary": "Issues",
+      "created_at": "2026-12-21T09:30:02Z"
+    },
+    {
       "type": "WatchEvent",
       "repo": "shadesofdeath/ShadeTube",
       "repo_url": "https://github.com/shadesofdeath/ShadeTube",
@@ -782,20 +796,6 @@
       "repo_url": "https://github.com/gadgetcue/Rustle",
       "summary": "Starred repository",
       "created_at": "2026-12-11T15:33:58Z"
-    },
-    {
-      "type": "WatchEvent",
-      "repo": "realidkroo/Mochy-Music",
-      "repo_url": "https://github.com/realidkroo/Mochy-Music",
-      "summary": "Starred repository",
-      "created_at": "2026-12-06T17:46:01Z"
-    },
-    {
-      "type": "IssueCommentEvent",
-      "repo": "kushagrasinghx/BitChord",
-      "repo_url": "https://github.com/kushagrasinghx/BitChord",
-      "summary": "IssueComment",
-      "created_at": "2026-12-04T16:50:59Z"
     }
   ]
 }

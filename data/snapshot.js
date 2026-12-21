@@ -4,14 +4,14 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-21T05:07:32.473402+00:00",
+    "synced_at": "2026-12-21T14:51:19.602919+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
       "bio": "Passionate about technology, focused on impact. (Tech Enthusiast)",
       "public_repos": 45,
       "followers": 1,
-      "following": 7,
+      "following": 8,
       "html_url": "https://github.com/rudrasarkar2006"
     },
     "pinned": [
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-20T21:24:09Z"
+        "pushed_at": "2026-12-21T05:07:40Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -731,6 +731,20 @@ window.__PORTFOLIO_DATA__ = {
     ],
     "events": [
       {
+        "type": "IssuesEvent",
+        "repo": "grapedjuice/ytm-rs",
+        "repo_url": "https://github.com/grapedjuice/ytm-rs",
+        "summary": "Issues",
+        "created_at": "2026-12-21T09:30:03Z"
+      },
+      {
+        "type": "IssuesEvent",
+        "repo": "grapedjuice/ytm-rs",
+        "repo_url": "https://github.com/grapedjuice/ytm-rs",
+        "summary": "Issues",
+        "created_at": "2026-12-21T09:30:02Z"
+      },
+      {
         "type": "WatchEvent",
         "repo": "shadesofdeath/ShadeTube",
         "repo_url": "https://github.com/shadesofdeath/ShadeTube",
@@ -785,20 +799,6 @@ window.__PORTFOLIO_DATA__ = {
         "repo_url": "https://github.com/gadgetcue/Rustle",
         "summary": "Starred repository",
         "created_at": "2026-12-11T15:33:58Z"
-      },
-      {
-        "type": "WatchEvent",
-        "repo": "realidkroo/Mochy-Music",
-        "repo_url": "https://github.com/realidkroo/Mochy-Music",
-        "summary": "Starred repository",
-        "created_at": "2026-12-06T17:46:01Z"
-      },
-      {
-        "type": "IssueCommentEvent",
-        "repo": "kushagrasinghx/BitChord",
-        "repo_url": "https://github.com/kushagrasinghx/BitChord",
-        "summary": "IssueComment",
-        "created_at": "2026-12-04T16:50:59Z"
       }
     ]
   },
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-21T05:07:32.821142+00:00",
+    "synced_at": "2026-12-21T14:51:19.996466+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-21T05:07:35.389935+00:00",
+    "synced_at": "2026-12-21T14:51:22.292016+00:00",
     "stats": {
-      "playcount": 4702
+      "playcount": 4751
     },
     "tracks": [
       {
-        "name": "Ek Pal Ka Jeena",
-        "artist": "Lucky Ali",
-        "album": "Dildaar Anaar",
-        "url": "https://www.last.fm/music/Lucky+Ali/_/Ek+Pal+Ka+Jeena",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/57/a5/e0/57a5e064-f087-e318-582f-27ab8eb71496/192562328149.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 18:47:00 -0000"
-      },
-      {
-        "name": "Ye Mera Dil",
-        "artist": "Sunidhi Chauhan",
-        "album": "Don",
-        "url": "https://www.last.fm/music/Sunidhi+Chauhan/_/Ye+Mera+Dil",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/43dc28f1ed9aaacecaded1a44f52d915.jpg",
-        "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 18:45:00 -0000"
-      },
-      {
-        "name": "Aashiq Banaya Aapne",
-        "artist": "Himesh Reshammiya",
-        "album": "Aashiq Banaya Aapne",
-        "url": "https://www.last.fm/music/Himesh+Reshammiya/_/Aashiq+Banaya+Aapne",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/8cf887f7428d3cc0ead7dbeac4d4a5e5.jpg",
-        "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 18:40:00 -0000"
-      },
-      {
-        "name": "Kiss Me Baby",
-        "artist": "Pritam",
-        "album": "Garam Masala (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam/_/Kiss+Me+Baby",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3bb08f45f9bccbe72c25a40cddb1246f.jpg",
-        "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 18:36:00 -0000"
-      },
-      {
-        "name": "Mujhe Tumse Mohabbat Hai",
+        "name": "Sunn Raha Hai",
         "artist": "Shreya Ghoshal",
-        "album": "Tumsa Nahin Dekha - A Love Story",
-        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Mujhe+Tumse+Mohabbat+Hai",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f4/22/3b/f4223bf4-bf8a-0e72-800b-37c869a53783/191773226695.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 18:32:00 -0000"
+        "album": "Aashiqui 2",
+        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Sunn+Raha+Hai",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cacaa532d5e1df35d6191a025a1c6392.jpg",
+        "nowplaying": true,
+        "played_at": ""
       },
       {
-        "name": "Fakira",
-        "artist": "Vishal-Shekhar",
-        "album": "Baatein Dil Ki",
-        "url": "https://www.last.fm/music/Vishal-Shekhar/_/Fakira",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b2/9f/45/b29f4582-a1a2-ec02-ee7d-21bef3346547/8718857677529.png/300x300bb.jpg",
+        "name": "Saiyaara Reprise - Female",
+        "artist": "Shreya Ghoshal",
+        "album": "Saiyaara",
+        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Saiyaara+Reprise+-+Female",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/0674f17a60631965b3072a736d5428d5.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 17:27:00 -0000"
+        "played_at": "Mon, 21 Dec 2026 14:47:00 -0000"
       },
       {
-        "name": "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
-        "artist": "Vishal Mishra",
-        "album": "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
-        "url": "https://www.last.fm/music/Vishal+Mishra/_/Janiye+2.0+(From+%22Chor+Nikal+Ke+Bhaga+2%22)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/77/ec/64/77ec64e9-585e-2c87-cd40-169cefc1d64f/26UM1IM58934.rgb.jpg/300x300bb.jpg",
+        "name": "Mon Hariye Beghorey (Original)",
+        "artist": "Mohit Chauhan",
+        "album": "Shedin Dekha Hoyechilo (Original Motion Picture Soundtrack) (ORIGINAL)",
+        "url": "https://www.last.fm/music/Mohit+Chauhan/_/Mon+Hariye+Beghorey+(Original)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8f/3b/9b/8f3b9b1a-bb25-92bb-4cd6-ec4163f66bd1/840123901811.png/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 17:25:00 -0000"
+        "played_at": "Mon, 21 Dec 2026 14:22:00 -0000"
       },
       {
-        "name": "Apna Bana Le (From \"Bhediya\")",
-        "artist": "Arijit Singh",
-        "album": "Apna Bana Le",
-        "url": "https://www.last.fm/music/Arijit+Singh/_/Apna+Bana+Le+(From+%22Bhediya%22)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/08fffa24703a6966e3549f24dacc034f.jpg",
+        "name": "Mon Hariye Beghorey (Original)",
+        "artist": "Mohit Chauhan",
+        "album": "Shedin Dekha Hoyechilo (Original Motion Picture Soundtrack) (ORIGINAL)",
+        "url": "https://www.last.fm/music/Mohit+Chauhan/_/Mon+Hariye+Beghorey+(Original)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8f/3b/9b/8f3b9b1a-bb25-92bb-4cd6-ec4163f66bd1/840123901811.png/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 20 Dec 2026 17:21:00 -0000"
+        "played_at": "Mon, 21 Dec 2026 11:41:00 -0000"
+      },
+      {
+        "name": "Tera Chehra",
+        "artist": "Adnan Sami",
+        "album": "Tera Chehra",
+        "url": "https://www.last.fm/music/Adnan+Sami/_/Tera+Chehra",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/42b0417598824ff7e10c629db234c382.jpg",
+        "nowplaying": false,
+        "played_at": "Mon, 21 Dec 2026 11:15:00 -0000"
+      },
+      {
+        "name": "Toh Phir Aao (Lounge Version)",
+        "artist": "Pritam",
+        "album": "Awarapan (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Toh+Phir+Aao+(Lounge+Version)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/495a689746ea924ecb19e18e88871e2d.jpg",
+        "nowplaying": false,
+        "played_at": "Mon, 21 Dec 2026 11:10:00 -0000"
+      },
+      {
+        "name": "Hamqadam",
+        "artist": "Shrey Singhal",
+        "album": "Rhythm Solutions",
+        "url": "https://www.last.fm/music/Shrey+Singhal/_/Hamqadam",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/68/fe/c3/68fec3bd-e5e8-3ca6-7c89-cfc576d078ad/887158714245.png/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Mon, 21 Dec 2026 11:05:00 -0000"
+      },
+      {
+        "name": "Maya",
+        "artist": "Helal",
+        "album": "Maya",
+        "url": "https://www.last.fm/music/Helal/_/Maya",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/efb4b14032c0bd85918351ee5c108185.jpg",
+        "nowplaying": false,
+        "played_at": "Mon, 21 Dec 2026 11:02:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-21T05:07:37.825808+00:00",
+    "synced_at": "2026-12-21T14:51:25.526949+00:00",
     "stats": {
       "movies_watched": 38,
       "shows_watched": 5,
@@ -1753,7 +1753,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-21T05:07:37.691291+00:00",
+    "synced_at": "2026-12-21T14:51:25.350291+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1789,7 +1789,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-21T05:07:38.203132+00:00",
+    "synced_at": "2026-12-21T14:51:25.962900+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1972,7 +1972,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-21T05:07:39.316314+00:00",
+    "synced_at": "2026-12-21T14:51:26.897439+00:00",
     "items": [
       {
         "category": "certification",
