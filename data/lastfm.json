@@ -3,82 +3,82 @@
   "configured": true,
   "username": "rudrasarkar2006",
   "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-  "synced_at": "2026-12-22T00:20:48.923346+00:00",
+  "synced_at": "2026-12-22T13:49:48.500621+00:00",
   "stats": {
-    "playcount": 4768
+    "playcount": 4794
   },
   "tracks": [
     {
-      "name": "Hale Dil",
-      "artist": "Harshit Saxena",
+      "name": "Patola",
+      "artist": "Guru Randhawa",
+      "album": "Patola",
+      "url": "https://www.last.fm/music/Guru+Randhawa/_/Patola",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/1cdb09111f19a04a2d148f43b50e9268.jpg",
+      "nowplaying": false,
+      "played_at": "Tue, 22 Dec 2026 11:13:00 -0000"
+    },
+    {
+      "name": "KALYANI (Remix) (feat. Shreya Ghoshal)",
+      "artist": "ARJN",
       "album": "",
-      "url": "https://www.last.fm/music/Harshit+Saxena/_/Hale+Dil",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/cc/4b/bbcc4bd9-b705-8cff-d637-6379ac87b9a6/8902894695916_cover.jpg/300x300bb.jpg",
+      "url": "https://www.last.fm/music/ARJN/_/KALYANI+(Remix)+(feat.+Shreya+Ghoshal)",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/bc/f7/5f/bcf75faa-5d89-c842-5a05-5bb004cc0776/26UMGIM90901.crop.jpg/300x300bb.jpg",
       "nowplaying": false,
-      "played_at": "Mon, 21 Dec 2026 18:53:00 -0000"
+      "played_at": "Tue, 22 Dec 2026 11:09:00 -0000"
     },
     {
-      "name": "O Poran Bondhuya | ও পরান বন্ধুয়া | Shohag | Bangla Song",
-      "artist": "CD ZONE MUSIC",
-      "album": "",
-      "url": "https://www.last.fm/music/CD+ZONE+MUSIC/_/O+Poran+Bondhuya+%7C+%E0%A6%93+%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A8+%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE+%7C+Shohag+%7C+Bangla+Song",
-      "image": "",
+      "name": "Oviman (From \" Best friend 3\")",
+      "artist": "Tanveer Evan",
+      "album": "Oviman (From \" Best friend 3\")",
+      "url": "https://www.last.fm/music/Tanveer+Evan/_/Oviman+(From+%22+Best+friend+3%22)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/71314301839bd7d3fdcddc179dbc7200.jpg",
       "nowplaying": false,
-      "played_at": "Mon, 21 Dec 2026 18:47:00 -0000"
+      "played_at": "Tue, 22 Dec 2026 11:03:00 -0000"
     },
     {
-      "name": "Lal Shari poriya konna। লাল শাড়ি পরিয়া কন্যা। Shohag।official Music Video। Bangla New song।",
-      "artist": "Bipon official",
-      "album": "",
-      "url": "https://www.last.fm/music/Bipon+official/_/Lal+Shari+poriya+konna%E0%A5%A4+%E0%A6%B2%E0%A6%BE%E0%A6%B2+%E0%A6%B6%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF+%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE+%E0%A6%95%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A5%A4+Shohag%E0%A5%A4official+Music+Video%E0%A5%A4+Bangla+New+song%E0%A5%A4",
-      "image": "",
+      "name": "Bhalo Lage Na",
+      "artist": "Hridoy Khan",
+      "album": "Bhalo Lage Na",
+      "url": "https://www.last.fm/music/Hridoy+Khan/_/Bhalo+Lage+Na",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/241c4dee00ff0848007cc13e63b74f53.jpg",
       "nowplaying": false,
-      "played_at": "Mon, 21 Dec 2026 18:44:00 -0000"
+      "played_at": "Tue, 22 Dec 2026 10:55:00 -0000"
     },
     {
-      "name": "Ei Bhalo Ei Kharap",
-      "artist": "Monali Thakur , Arijit Singh",
-      "album": "Golpo Holeo Shotti (Original Motion Picture Soundtrack)",
-      "url": "https://www.last.fm/music/Monali+Thakur+,+Arijit+Singh/_/Ei+Bhalo+Ei+Kharap",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/1f/8f/eb1f8f62-e55c-5202-467d-c6330e2e5a38/840123901989.png/300x300bb.jpg",
+      "name": "Avijog",
+      "artist": "Tanveer Evan",
+      "album": "Avijog",
+      "url": "https://www.last.fm/music/Tanveer+Evan/_/Avijog",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/09843d85d6bffd95b1d024be36f0a2e7.jpg",
       "nowplaying": false,
-      "played_at": "Mon, 21 Dec 2026 15:53:00 -0000"
+      "played_at": "Tue, 22 Dec 2026 10:52:00 -0000"
     },
     {
-      "name": "Hoye Jetey Paari",
-      "artist": "Arijit Singh",
-      "album": "Hits of Arijit Singh",
-      "url": "https://www.last.fm/music/Arijit+Singh/_/Hoye+Jetey+Paari",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/faf13095090ce04ade9e246915a7f0f3.jpg",
+      "name": "Baarish Mein Phir",
+      "artist": "Saahel",
+      "album": "Baarish Mein Phir",
+      "url": "https://www.last.fm/music/Saahel/_/Baarish+Mein+Phir",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7044a8d9f0196977826db0930de40204.jpg",
       "nowplaying": false,
-      "played_at": "Mon, 21 Dec 2026 15:46:00 -0000"
+      "played_at": "Tue, 22 Dec 2026 10:50:00 -0000"
     },
     {
-      "name": "Pyaar Ka Bukhar (Original)",
-      "artist": "Suraj Jagan , Savvy",
-      "album": "Challenge 2 (Original Motion Picture Soundtrack) (ORIGINAL)",
-      "url": "https://www.last.fm/music/Suraj+Jagan+,+Savvy/_/Pyaar+Ka+Bukhar+(Original)",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/88/50/b5885077-2749-74ae-0477-31a60c6c5374/840123901354.png/300x300bb.jpg",
+      "name": "Shunno (From “MEMORIES ARE FOREVER”)",
+      "artist": "Tanveer Evan",
+      "album": "Shunno (From “MEMORIES ARE FOREVER”)",
+      "url": "https://www.last.fm/music/Tanveer+Evan/_/Shunno+(From+%E2%80%9CMEMORIES+ARE+FOREVER%E2%80%9D)",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/02/ee/bb02ee08-d63c-f7a7-2a91-406fbd4ac9b3/48851c68-99ca-4b7a-93e2-cbf54779d77b.jpg/300x300bb.jpg",
       "nowplaying": false,
-      "played_at": "Mon, 21 Dec 2026 15:43:00 -0000"
+      "played_at": "Tue, 22 Dec 2026 10:46:00 -0000"
     },
     {
-      "name": "Bhalobeshe Kono Bhool",
-      "artist": "Arindom , Shalmali Kholgade",
-      "album": "Bindaas (Original Motion Picture Soundtrack) (ORIGINAL)",
-      "url": "https://www.last.fm/music/Arindom+,+Shalmali+Kholgade/_/Bhalobeshe+Kono+Bhool",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/00/99/c000993e-a540-2ddb-f71f-9244b0858b9e/840123901934.png/300x300bb.jpg",
+      "name": "Royaa Main",
+      "artist": "Tanveer Evan",
+      "album": "Royaa Main",
+      "url": "https://www.last.fm/music/Tanveer+Evan/_/Royaa+Main",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/58/d2/5458d249-d451-5d45-f469-2e25afe579bf/55cd377a-c12f-4c2c-bfef-438438692b36.jpg/300x300bb.jpg",
       "nowplaying": false,
-      "played_at": "Mon, 21 Dec 2026 15:38:00 -0000"
-    },
-    {
-      "name": "Sawan Aaya Hai",
-      "artist": "Arijit Singh",
-      "album": "Greatest Hits",
-      "url": "https://www.last.fm/music/Arijit+Singh/_/Sawan+Aaya+Hai",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/07/f1/72/07f1723c-aa5b-1e20-581d-e2008a93c879/8903431668158_cover.jpg/300x300bb.jpg",
-      "nowplaying": false,
-      "played_at": "Mon, 21 Dec 2026 15:24:00 -0000"
+      "played_at": "Tue, 22 Dec 2026 10:43:00 -0000"
     }
   ],
   "top_artists": []
