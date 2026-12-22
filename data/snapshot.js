@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-21T14:51:19.602919+00:00",
+    "synced_at": "2026-12-22T00:20:45.452297+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-21T05:07:40Z"
+        "pushed_at": "2026-12-21T14:51:28Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-21T14:51:19.996466+00:00",
+    "synced_at": "2026-12-22T00:20:45.845867+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-21T14:51:22.292016+00:00",
+    "synced_at": "2026-12-22T00:20:48.923346+00:00",
     "stats": {
-      "playcount": 4751
+      "playcount": 4768
     },
     "tracks": [
       {
-        "name": "Sunn Raha Hai",
-        "artist": "Shreya Ghoshal",
-        "album": "Aashiqui 2",
-        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Sunn+Raha+Hai",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cacaa532d5e1df35d6191a025a1c6392.jpg",
-        "nowplaying": true,
-        "played_at": ""
+        "name": "Hale Dil",
+        "artist": "Harshit Saxena",
+        "album": "",
+        "url": "https://www.last.fm/music/Harshit+Saxena/_/Hale+Dil",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/cc/4b/bbcc4bd9-b705-8cff-d637-6379ac87b9a6/8902894695916_cover.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Mon, 21 Dec 2026 18:53:00 -0000"
       },
       {
-        "name": "Saiyaara Reprise - Female",
-        "artist": "Shreya Ghoshal",
-        "album": "Saiyaara",
-        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Saiyaara+Reprise+-+Female",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/0674f17a60631965b3072a736d5428d5.jpg",
+        "name": "O Poran Bondhuya | ও পরান বন্ধুয়া | Shohag | Bangla Song",
+        "artist": "CD ZONE MUSIC",
+        "album": "",
+        "url": "https://www.last.fm/music/CD+ZONE+MUSIC/_/O+Poran+Bondhuya+%7C+%E0%A6%93+%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A8+%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE+%7C+Shohag+%7C+Bangla+Song",
+        "image": "",
         "nowplaying": false,
-        "played_at": "Mon, 21 Dec 2026 14:47:00 -0000"
+        "played_at": "Mon, 21 Dec 2026 18:47:00 -0000"
       },
       {
-        "name": "Mon Hariye Beghorey (Original)",
-        "artist": "Mohit Chauhan",
-        "album": "Shedin Dekha Hoyechilo (Original Motion Picture Soundtrack) (ORIGINAL)",
-        "url": "https://www.last.fm/music/Mohit+Chauhan/_/Mon+Hariye+Beghorey+(Original)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8f/3b/9b/8f3b9b1a-bb25-92bb-4cd6-ec4163f66bd1/840123901811.png/300x300bb.jpg",
+        "name": "Lal Shari poriya konna। লাল শাড়ি পরিয়া কন্যা। Shohag।official Music Video। Bangla New song।",
+        "artist": "Bipon official",
+        "album": "",
+        "url": "https://www.last.fm/music/Bipon+official/_/Lal+Shari+poriya+konna%E0%A5%A4+%E0%A6%B2%E0%A6%BE%E0%A6%B2+%E0%A6%B6%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF+%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE+%E0%A6%95%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A5%A4+Shohag%E0%A5%A4official+Music+Video%E0%A5%A4+Bangla+New+song%E0%A5%A4",
+        "image": "",
         "nowplaying": false,
-        "played_at": "Mon, 21 Dec 2026 14:22:00 -0000"
+        "played_at": "Mon, 21 Dec 2026 18:44:00 -0000"
       },
       {
-        "name": "Mon Hariye Beghorey (Original)",
-        "artist": "Mohit Chauhan",
-        "album": "Shedin Dekha Hoyechilo (Original Motion Picture Soundtrack) (ORIGINAL)",
-        "url": "https://www.last.fm/music/Mohit+Chauhan/_/Mon+Hariye+Beghorey+(Original)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8f/3b/9b/8f3b9b1a-bb25-92bb-4cd6-ec4163f66bd1/840123901811.png/300x300bb.jpg",
+        "name": "Ei Bhalo Ei Kharap",
+        "artist": "Monali Thakur , Arijit Singh",
+        "album": "Golpo Holeo Shotti (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Monali+Thakur+,+Arijit+Singh/_/Ei+Bhalo+Ei+Kharap",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/1f/8f/eb1f8f62-e55c-5202-467d-c6330e2e5a38/840123901989.png/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Mon, 21 Dec 2026 11:41:00 -0000"
+        "played_at": "Mon, 21 Dec 2026 15:53:00 -0000"
       },
       {
-        "name": "Tera Chehra",
-        "artist": "Adnan Sami",
-        "album": "Tera Chehra",
-        "url": "https://www.last.fm/music/Adnan+Sami/_/Tera+Chehra",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/42b0417598824ff7e10c629db234c382.jpg",
+        "name": "Hoye Jetey Paari",
+        "artist": "Arijit Singh",
+        "album": "Hits of Arijit Singh",
+        "url": "https://www.last.fm/music/Arijit+Singh/_/Hoye+Jetey+Paari",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/faf13095090ce04ade9e246915a7f0f3.jpg",
         "nowplaying": false,
-        "played_at": "Mon, 21 Dec 2026 11:15:00 -0000"
+        "played_at": "Mon, 21 Dec 2026 15:46:00 -0000"
       },
       {
-        "name": "Toh Phir Aao (Lounge Version)",
-        "artist": "Pritam",
-        "album": "Awarapan (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam/_/Toh+Phir+Aao+(Lounge+Version)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/495a689746ea924ecb19e18e88871e2d.jpg",
+        "name": "Pyaar Ka Bukhar (Original)",
+        "artist": "Suraj Jagan , Savvy",
+        "album": "Challenge 2 (Original Motion Picture Soundtrack) (ORIGINAL)",
+        "url": "https://www.last.fm/music/Suraj+Jagan+,+Savvy/_/Pyaar+Ka+Bukhar+(Original)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/88/50/b5885077-2749-74ae-0477-31a60c6c5374/840123901354.png/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Mon, 21 Dec 2026 11:10:00 -0000"
+        "played_at": "Mon, 21 Dec 2026 15:43:00 -0000"
       },
       {
-        "name": "Hamqadam",
-        "artist": "Shrey Singhal",
-        "album": "Rhythm Solutions",
-        "url": "https://www.last.fm/music/Shrey+Singhal/_/Hamqadam",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/68/fe/c3/68fec3bd-e5e8-3ca6-7c89-cfc576d078ad/887158714245.png/300x300bb.jpg",
+        "name": "Bhalobeshe Kono Bhool",
+        "artist": "Arindom , Shalmali Kholgade",
+        "album": "Bindaas (Original Motion Picture Soundtrack) (ORIGINAL)",
+        "url": "https://www.last.fm/music/Arindom+,+Shalmali+Kholgade/_/Bhalobeshe+Kono+Bhool",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/00/99/c000993e-a540-2ddb-f71f-9244b0858b9e/840123901934.png/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Mon, 21 Dec 2026 11:05:00 -0000"
+        "played_at": "Mon, 21 Dec 2026 15:38:00 -0000"
       },
       {
-        "name": "Maya",
-        "artist": "Helal",
-        "album": "Maya",
-        "url": "https://www.last.fm/music/Helal/_/Maya",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/efb4b14032c0bd85918351ee5c108185.jpg",
+        "name": "Sawan Aaya Hai",
+        "artist": "Arijit Singh",
+        "album": "Greatest Hits",
+        "url": "https://www.last.fm/music/Arijit+Singh/_/Sawan+Aaya+Hai",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/07/f1/72/07f1723c-aa5b-1e20-581d-e2008a93c879/8903431668158_cover.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Mon, 21 Dec 2026 11:02:00 -0000"
+        "played_at": "Mon, 21 Dec 2026 15:24:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-21T14:51:25.526949+00:00",
+    "synced_at": "2026-12-22T00:20:51.607803+00:00",
     "stats": {
       "movies_watched": 38,
       "shows_watched": 5,
@@ -1753,7 +1753,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-21T14:51:25.350291+00:00",
+    "synced_at": "2026-12-22T00:20:51.464988+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1789,7 +1789,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-21T14:51:25.962900+00:00",
+    "synced_at": "2026-12-22T00:20:51.970578+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1972,7 +1972,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-21T14:51:26.897439+00:00",
+    "synced_at": "2026-12-22T00:20:52.833624+00:00",
     "items": [
       {
         "category": "certification",
