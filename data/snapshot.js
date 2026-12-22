@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-22T13:49:45.255136+00:00",
+    "synced_at": "2026-12-22T22:54:56.094823+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-22T00:20:53Z"
+        "pushed_at": "2026-12-22T13:49:53Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-22T13:49:45.553409+00:00",
+    "synced_at": "2026-12-22T22:54:56.707498+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-22T13:49:48.500621+00:00",
+    "synced_at": "2026-12-22T22:55:00.187446+00:00",
     "stats": {
-      "playcount": 4794
+      "playcount": 4805
     },
     "tracks": [
       {
-        "name": "Patola",
-        "artist": "Guru Randhawa",
-        "album": "Patola",
-        "url": "https://www.last.fm/music/Guru+Randhawa/_/Patola",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/1cdb09111f19a04a2d148f43b50e9268.jpg",
+        "name": "Sadeness",
+        "artist": "Enigma",
+        "album": "Love Sensuality Devotion: The Greatest Hits",
+        "url": "https://www.last.fm/music/Enigma/_/Sadeness",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/ebb1ea33510c4daabe84c2acffdd82b7.png",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 11:13:00 -0000"
+        "played_at": "Tue, 22 Dec 2026 19:16:00 -0000"
       },
       {
-        "name": "KALYANI (Remix) (feat. Shreya Ghoshal)",
-        "artist": "ARJN",
-        "album": "",
-        "url": "https://www.last.fm/music/ARJN/_/KALYANI+(Remix)+(feat.+Shreya+Ghoshal)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/bc/f7/5f/bcf75faa-5d89-c842-5a05-5bb004cc0776/26UMGIM90901.crop.jpg/300x300bb.jpg",
+        "name": "Yeh Meri Zindagi (feat. Roxen)",
+        "artist": "Mustafa Zahid",
+        "album": "Yeh Meri Zindagi",
+        "url": "https://www.last.fm/music/Mustafa+Zahid/_/Yeh+Meri+Zindagi+(feat.+Roxen)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 11:09:00 -0000"
+        "played_at": "Tue, 22 Dec 2026 19:13:00 -0000"
       },
       {
-        "name": "Oviman (From \" Best friend 3\")",
-        "artist": "Tanveer Evan",
-        "album": "Oviman (From \" Best friend 3\")",
-        "url": "https://www.last.fm/music/Tanveer+Evan/_/Oviman+(From+%22+Best+friend+3%22)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/71314301839bd7d3fdcddc179dbc7200.jpg",
+        "name": "goth (slowed + reverb)",
+        "artist": "Sidewalks and Skeletons",
+        "album": "Goth (Slowed + Reverb)",
+        "url": "https://www.last.fm/music/Sidewalks+and+Skeletons/_/goth+(slowed+%252B+reverb)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/a34a5419f1e66175c7de63b7ba23689b.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 11:03:00 -0000"
+        "played_at": "Tue, 22 Dec 2026 17:35:00 -0000"
       },
       {
-        "name": "Bhalo Lage Na",
-        "artist": "Hridoy Khan",
-        "album": "Bhalo Lage Na",
-        "url": "https://www.last.fm/music/Hridoy+Khan/_/Bhalo+Lage+Na",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/241c4dee00ff0848007cc13e63b74f53.jpg",
+        "name": "Eshechi Toke Niye",
+        "artist": "Mohit Chauhan",
+        "album": "Paglu",
+        "url": "https://www.last.fm/music/Mohit+Chauhan/_/Eshechi+Toke+Niye",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/6a/03/a46a03af-ee54-0939-c9cf-94ac49cbc152/1941570504361.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 10:55:00 -0000"
+        "played_at": "Tue, 22 Dec 2026 17:31:00 -0000"
       },
       {
-        "name": "Avijog",
-        "artist": "Tanveer Evan",
-        "album": "Avijog",
-        "url": "https://www.last.fm/music/Tanveer+Evan/_/Avijog",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/09843d85d6bffd95b1d024be36f0a2e7.jpg",
+        "name": "Milne Hai Mujhse Aayi",
+        "artist": "Arijit Singh",
+        "album": "Aashiqui 2",
+        "url": "https://www.last.fm/music/Arijit+Singh/_/Milne+Hai+Mujhse+Aayi",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/23b690a01e7711b0f67d23199f17561b.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 10:52:00 -0000"
+        "played_at": "Tue, 22 Dec 2026 17:27:00 -0000"
       },
       {
-        "name": "Baarish Mein Phir",
-        "artist": "Saahel",
-        "album": "Baarish Mein Phir",
-        "url": "https://www.last.fm/music/Saahel/_/Baarish+Mein+Phir",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7044a8d9f0196977826db0930de40204.jpg",
+        "name": "Hamqadam",
+        "artist": "Shrey Singhal",
+        "album": "Rhythm Solutions",
+        "url": "https://www.last.fm/music/Shrey+Singhal/_/Hamqadam",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/68/fe/c3/68fec3bd-e5e8-3ca6-7c89-cfc576d078ad/887158714245.png/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 10:50:00 -0000"
+        "played_at": "Tue, 22 Dec 2026 17:24:00 -0000"
       },
       {
-        "name": "Shunno (From “MEMORIES ARE FOREVER”)",
-        "artist": "Tanveer Evan",
-        "album": "Shunno (From “MEMORIES ARE FOREVER”)",
-        "url": "https://www.last.fm/music/Tanveer+Evan/_/Shunno+(From+%E2%80%9CMEMORIES+ARE+FOREVER%E2%80%9D)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/02/ee/bb02ee08-d63c-f7a7-2a91-406fbd4ac9b3/48851c68-99ca-4b7a-93e2-cbf54779d77b.jpg/300x300bb.jpg",
+        "name": "Ishq (From \"Lost;Found\")",
+        "artist": "Faheem Abdullah",
+        "album": "Ishq (From \"Lost;Found\")",
+        "url": "https://www.last.fm/music/Faheem+Abdullah/_/Ishq+(From+%22Lost;Found%22)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/30f73b1eb7f058c8fee95703ba607763.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 10:46:00 -0000"
+        "played_at": "Tue, 22 Dec 2026 17:21:00 -0000"
       },
       {
-        "name": "Royaa Main",
-        "artist": "Tanveer Evan",
-        "album": "Royaa Main",
-        "url": "https://www.last.fm/music/Tanveer+Evan/_/Royaa+Main",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/58/d2/5458d249-d451-5d45-f469-2e25afe579bf/55cd377a-c12f-4c2c-bfef-438438692b36.jpg/300x300bb.jpg",
+        "name": "Dholna",
+        "artist": "Lata Mangeshkar",
+        "album": "Dil To Pagal Hai",
+        "url": "https://www.last.fm/music/Lata+Mangeshkar/_/Dholna",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/27791dd22dfc4543f091dfd2297f5be0.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 10:43:00 -0000"
+        "played_at": "Tue, 22 Dec 2026 17:16:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-22T13:49:51.169780+00:00",
+    "synced_at": "2026-12-22T22:55:04.022208+00:00",
     "stats": {
       "movies_watched": 38,
       "shows_watched": 5,
@@ -1753,7 +1753,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-22T13:49:50.893406+00:00",
+    "synced_at": "2026-12-22T22:55:03.583177+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1789,7 +1789,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-22T13:49:51.419674+00:00",
+    "synced_at": "2026-12-22T22:55:04.710230+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1972,7 +1972,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-22T13:49:52.452105+00:00",
+    "synced_at": "2026-12-22T22:55:05.733721+00:00",
     "items": [
       {
         "category": "certification",
