@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-23T05:43:50.427547+00:00",
+    "synced_at": "2026-12-23T13:31:28.120150+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-22T22:55:06Z"
+        "pushed_at": "2026-12-23T05:43:58Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -731,6 +731,13 @@ window.__PORTFOLIO_DATA__ = {
     ],
     "events": [
       {
+        "type": "IssueCommentEvent",
+        "repo": "grapedjuice/ytm-rs",
+        "repo_url": "https://github.com/grapedjuice/ytm-rs",
+        "summary": "IssueComment",
+        "created_at": "2026-12-23T06:44:25Z"
+      },
+      {
         "type": "IssuesEvent",
         "repo": "grapedjuice/ytm-rs",
         "repo_url": "https://github.com/grapedjuice/ytm-rs",
@@ -792,13 +799,6 @@ window.__PORTFOLIO_DATA__ = {
         "repo_url": "https://github.com/kushagrasinghx/BitChord",
         "summary": "IssueComment",
         "created_at": "2026-12-12T15:28:50Z"
-      },
-      {
-        "type": "WatchEvent",
-        "repo": "gadgetcue/Rustle",
-        "repo_url": "https://github.com/gadgetcue/Rustle",
-        "summary": "Starred repository",
-        "created_at": "2026-12-11T15:33:58Z"
       }
     ]
   },
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-23T05:43:50.777958+00:00",
+    "synced_at": "2026-12-23T13:31:28.431156+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-23T05:43:53.527480+00:00",
+    "synced_at": "2026-12-23T13:31:31.399419+00:00",
     "stats": {
-      "playcount": 4805
+      "playcount": 4827
     },
     "tracks": [
       {
-        "name": "Sadeness",
-        "artist": "Enigma",
-        "album": "Love Sensuality Devotion: The Greatest Hits",
-        "url": "https://www.last.fm/music/Enigma/_/Sadeness",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/ebb1ea33510c4daabe84c2acffdd82b7.png",
+        "name": "Pakka Ghughu Maal",
+        "artist": "Shadaab Hashmi",
+        "album": "Ami Sudhu Cheyechi Tomay",
+        "url": "https://www.last.fm/music/Shadaab+Hashmi/_/Pakka+Ghughu+Maal",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/8c8e4b9aa9facd9bef2e57183c451445.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 19:16:00 -0000"
+        "played_at": "Wed, 23 Dec 2026 11:01:00 -0000"
       },
       {
-        "name": "Yeh Meri Zindagi (feat. Roxen)",
-        "artist": "Mustafa Zahid",
-        "album": "Yeh Meri Zindagi",
-        "url": "https://www.last.fm/music/Mustafa+Zahid/_/Yeh+Meri+Zindagi+(feat.+Roxen)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/300x300bb.jpg",
+        "name": "Khokababu Title",
+        "artist": "Rishi Chanda",
+        "album": "Khokababu",
+        "url": "https://www.last.fm/music/Rishi+Chanda/_/Khokababu+Title",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/bc/b0/bbbcb09d-dbec-a472-531a-68edefed5ef1/840046400224_cover.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 19:13:00 -0000"
+        "played_at": "Wed, 23 Dec 2026 10:56:00 -0000"
       },
       {
-        "name": "goth (slowed + reverb)",
-        "artist": "Sidewalks and Skeletons",
-        "album": "Goth (Slowed + Reverb)",
-        "url": "https://www.last.fm/music/Sidewalks+and+Skeletons/_/goth+(slowed+%252B+reverb)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/a34a5419f1e66175c7de63b7ba23689b.jpg",
+        "name": "Habudubu Habudubu",
+        "artist": "Zubeen Garg",
+        "album": "Paglu-2",
+        "url": "https://www.last.fm/music/Zubeen+Garg/_/Habudubu+Habudubu",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/68/46/92684649-6ae2-a7ca-b3a8-6e0683a48289/1941570504378.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 17:35:00 -0000"
+        "played_at": "Wed, 23 Dec 2026 10:53:00 -0000"
       },
       {
-        "name": "Eshechi Toke Niye",
-        "artist": "Mohit Chauhan",
-        "album": "Paglu",
-        "url": "https://www.last.fm/music/Mohit+Chauhan/_/Eshechi+Toke+Niye",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/6a/03/a46a03af-ee54-0939-c9cf-94ac49cbc152/1941570504361.jpg/300x300bb.jpg",
+        "name": "Na Na Na Na",
+        "artist": "J Star",
+        "album": "Na Na Na Na",
+        "url": "https://www.last.fm/music/J+Star/_/Na+Na+Na+Na",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/75bd34ea26aa2348c469d1b3a0bea76b.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 17:31:00 -0000"
+        "played_at": "Wed, 23 Dec 2026 10:51:00 -0000"
       },
       {
-        "name": "Milne Hai Mujhse Aayi",
-        "artist": "Arijit Singh",
-        "album": "Aashiqui 2",
-        "url": "https://www.last.fm/music/Arijit+Singh/_/Milne+Hai+Mujhse+Aayi",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/23b690a01e7711b0f67d23199f17561b.jpg",
+        "name": "O Madhu",
+        "artist": "Benny Dayal",
+        "album": "Rangbaaz",
+        "url": "https://www.last.fm/music/Benny+Dayal/_/O+Madhu",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/02/03/5602036f-772c-7932-40a8-b993f52861cc/1941570504347.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 17:27:00 -0000"
+        "played_at": "Wed, 23 Dec 2026 10:48:00 -0000"
       },
       {
-        "name": "Hamqadam",
-        "artist": "Shrey Singhal",
-        "album": "Rhythm Solutions",
-        "url": "https://www.last.fm/music/Shrey+Singhal/_/Hamqadam",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/68/fe/c3/68fec3bd-e5e8-3ca6-7c89-cfc576d078ad/887158714245.png/300x300bb.jpg",
+        "name": "Pyar Ka Jhatka",
+        "artist": "Mika, Mamta Sharma",
+        "album": "Khokababu",
+        "url": "https://www.last.fm/music/Mika,+Mamta+Sharma/_/Pyar+Ka+Jhatka",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/bc/b0/bbbcb09d-dbec-a472-531a-68edefed5ef1/840046400224_cover.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 17:24:00 -0000"
+        "played_at": "Wed, 23 Dec 2026 10:46:00 -0000"
       },
       {
-        "name": "Ishq (From \"Lost;Found\")",
-        "artist": "Faheem Abdullah",
-        "album": "Ishq (From \"Lost;Found\")",
-        "url": "https://www.last.fm/music/Faheem+Abdullah/_/Ishq+(From+%22Lost;Found%22)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/30f73b1eb7f058c8fee95703ba607763.jpg",
+        "name": "Dhichkiyaon (Original)",
+        "artist": "Satrujit, Ujjani",
+        "album": "Jamai 420 (Original Motion Picture Soundtrack) (ORIGINAL)",
+        "url": "https://www.last.fm/music/Satrujit,+Ujjani/_/Dhichkiyaon+(Original)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/20/b2/8e/20b28ee0-7d1f-c87f-510b-667a138e1eb5/840123900524.png/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 17:21:00 -0000"
+        "played_at": "Wed, 23 Dec 2026 10:43:00 -0000"
       },
       {
-        "name": "Dholna",
-        "artist": "Lata Mangeshkar",
-        "album": "Dil To Pagal Hai",
-        "url": "https://www.last.fm/music/Lata+Mangeshkar/_/Dholna",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/27791dd22dfc4543f091dfd2297f5be0.jpg",
+        "name": "Khoka Babu (Original)",
+        "artist": "Samidh Mukerjee",
+        "album": "Shedin Dekha Hoyechilo (Original Motion Picture Soundtrack) (ORIGINAL)",
+        "url": "https://www.last.fm/music/Samidh+Mukerjee/_/Khoka+Babu+(Original)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8f/3b/9b/8f3b9b1a-bb25-92bb-4cd6-ec4163f66bd1/840123901811.png/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 22 Dec 2026 17:16:00 -0000"
+        "played_at": "Wed, 23 Dec 2026 10:39:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-23T05:43:56.043726+00:00",
+    "synced_at": "2026-12-23T13:31:34.142757+00:00",
     "stats": {
       "movies_watched": 38,
       "shows_watched": 5,
@@ -1753,7 +1753,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-23T05:43:55.893469+00:00",
+    "synced_at": "2026-12-23T13:31:33.837715+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1789,7 +1789,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-23T05:43:56.393067+00:00",
+    "synced_at": "2026-12-23T13:31:34.328936+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1972,7 +1972,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-23T05:43:57.277203+00:00",
+    "synced_at": "2026-12-23T13:31:34.931969+00:00",
     "items": [
       {
         "category": "certification",
