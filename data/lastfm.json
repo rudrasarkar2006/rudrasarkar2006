@@ -3,82 +3,82 @@
   "configured": true,
   "username": "rudrasarkar2006",
   "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-  "synced_at": "2026-12-24T13:38:46.760067+00:00",
+  "synced_at": "2026-12-24T22:42:09.484493+00:00",
   "stats": {
-    "playcount": 4857
+    "playcount": 4904
   },
   "tracks": [
     {
-      "name": "Humein Itna Pyaar - Slow Version",
-      "artist": "Jal",
-      "album": "Boondh",
-      "url": "https://www.last.fm/music/Jal/_/Humein+Itna+Pyaar+-+Slow+Version",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/48ed00cac7997efecf2a590a591335d1.jpg",
+      "name": "Tu Jaane Na",
+      "artist": "Pritam, Atif Aslam",
+      "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
+      "url": "https://www.last.fm/music/Pritam,+Atif+Aslam/_/Tu+Jaane+Na",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/fb/d8/43fbd870-9a3b-ccd9-8866-2a2c6dc48287/8901854003792.jpg/300x300bb.jpg",
       "nowplaying": false,
-      "played_at": "Thu, 24 Dec 2026 13:07:00 -0000"
+      "played_at": "Thu, 24 Dec 2026 18:35:00 -0000"
     },
     {
-      "name": "Aa Bhi Jaa Sanam",
-      "artist": "Atif Aslam",
-      "album": "Prince (Original Motion Picture Soundtrack)",
-      "url": "https://www.last.fm/music/Atif+Aslam/_/Aa+Bhi+Jaa+Sanam",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/2810ee168ea8c12b0595042e6fada3d3.jpg",
+      "name": "Teri Meri - Reprise",
+      "artist": "Shreya Ghoshal",
+      "album": "Bodyguard",
+      "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Teri+Meri+-+Reprise",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/56889cf2f284409692e5d4ecab805303.jpg",
       "nowplaying": false,
-      "played_at": "Thu, 24 Dec 2026 13:04:00 -0000"
+      "played_at": "Thu, 24 Dec 2026 18:31:00 -0000"
     },
     {
-      "name": "Aye Khuda",
-      "artist": "Mithoon",
-      "album": "Murder 2",
-      "url": "https://www.last.fm/music/Mithoon/_/Aye+Khuda",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/cc/4b/bbcc4bd9-b705-8cff-d637-6379ac87b9a6/8902894695916_cover.jpg/300x300bb.jpg",
+      "name": "Jiyein Kyun",
+      "artist": "Pritam",
+      "album": "Dum Maaro Dum",
+      "url": "https://www.last.fm/music/Pritam/_/Jiyein+Kyun",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6567bde3f8734e6da950ad2c7cf55785.jpg",
       "nowplaying": false,
-      "played_at": "Thu, 24 Dec 2026 12:57:00 -0000"
+      "played_at": "Thu, 24 Dec 2026 18:25:00 -0000"
     },
     {
-      "name": "Kaisay Jiyein",
-      "artist": "Mustafa Zahid",
-      "album": "Kaisay Jiyein",
-      "url": "https://www.last.fm/music/Mustafa+Zahid/_/Kaisay+Jiyein",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7f5c5c6f6c2e4f5df7d10acbba7e476f.jpg",
+      "name": "Bandey",
+      "artist": "The Local train",
+      "album": "Aalas Ka Pedh",
+      "url": "https://www.last.fm/music/The+Local+train/_/Bandey",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cef649ca67f9ec1fa02eeb3518cab9c9.gif",
       "nowplaying": false,
-      "played_at": "Thu, 24 Dec 2026 12:53:00 -0000"
+      "played_at": "Thu, 24 Dec 2026 18:21:00 -0000"
     },
     {
-      "name": "Ishq Tera Mera Rishta",
-      "artist": "Abuxar, ARXXN",
-      "album": "Ishq Tera Mera Rishta",
-      "url": "https://www.last.fm/music/Abuxar,+ARXXN/_/Ishq+Tera+Mera+Rishta",
-      "image": "",
+      "name": "Kaisey Jiyun",
+      "artist": "The Local train",
+      "album": "Aalas Ka Pedh",
+      "url": "https://www.last.fm/music/The+Local+train/_/Kaisey+Jiyun",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cef649ca67f9ec1fa02eeb3518cab9c9.gif",
       "nowplaying": false,
-      "played_at": "Thu, 24 Dec 2026 12:00:00 -0000"
+      "played_at": "Thu, 24 Dec 2026 18:17:00 -0000"
     },
     {
-      "name": "Teri Meri Kahaani",
-      "artist": "Arijit Singh, Palak Muchhal",
-      "album": "Gabbar Is Back (Original Motion Picture Soundtrack)",
-      "url": "https://www.last.fm/music/+noredirect/Arijit+Singh,+Palak+Muchhal/_/Teri+Meri+Kahaani",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/1e/87/fa1e87ef-7a5f-3761-50cd-6f9f3a4d3c8d/840780180611.png/300x300bb.jpg",
+      "name": "LUA NA PRAÇA (Ultra Slowed)",
+      "artist": "dj samir",
+      "album": "LUA NA PRAÇA",
+      "url": "https://www.last.fm/music/dj+samir/_/LUA+NA+PRA%C3%87A+(Ultra+Slowed)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5ff814d51b1883c9fe292a408903a233.jpg",
       "nowplaying": false,
-      "played_at": "Thu, 24 Dec 2026 11:50:00 -0000"
+      "played_at": "Thu, 24 Dec 2026 18:01:00 -0000"
     },
     {
-      "name": "Teri Meri Kahaani",
-      "artist": "Arijit Singh, Palak Muchhal",
-      "album": "Gabbar Is Back (Original Motion Picture Soundtrack)",
-      "url": "https://www.last.fm/music/+noredirect/Arijit+Singh,+Palak+Muchhal/_/Teri+Meri+Kahaani",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/1e/87/fa1e87ef-7a5f-3761-50cd-6f9f3a4d3c8d/840780180611.png/300x300bb.jpg",
+      "name": "Funk Da Montanha (Super Slowed)",
+      "artist": "chipbagov",
+      "album": "Funk Da Montanha",
+      "url": "https://www.last.fm/music/chipbagov/_/Funk+Da+Montanha+(Super+Slowed)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5d7e8a628a2838e28f5dfa6b5ca64af6.jpg",
       "nowplaying": false,
-      "played_at": "Thu, 24 Dec 2026 11:45:00 -0000"
+      "played_at": "Thu, 24 Dec 2026 18:00:00 -0000"
     },
     {
-      "name": "Na kar Deewana",
-      "artist": "Mustafa Zahid, Roxen",
-      "album": "Bhuj Hai Gaya",
-      "url": "https://www.last.fm/music/Mustafa+Zahid,+Roxen/_/Na+kar+Deewana",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/00/0f/62000f1c-0d8d-0412-d1e0-f52cb151e1f7/artwork.jpg/300x300bb.jpg",
+      "name": "Dark Red (Funk Slowed)",
+      "artist": "ZMAJOR",
+      "album": "Dark Red (Funk)",
+      "url": "https://www.last.fm/music/ZMAJOR/_/Dark+Red+(Funk+Slowed)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/9d26a84aa956c3398c8c9f5ca8a9e4cc.jpg",
       "nowplaying": false,
-      "played_at": "Thu, 24 Dec 2026 11:43:00 -0000"
+      "played_at": "Thu, 24 Dec 2026 17:58:00 -0000"
     }
   ],
   "top_artists": []

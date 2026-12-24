@@ -4,9 +4,9 @@
   "username": "rudrasarkar2006",
   "profile_url": "https://trakt.tv/users/rudrasarkar2006",
   "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-  "synced_at": "2026-12-24T13:38:49.535807+00:00",
+  "synced_at": "2026-12-24T22:42:12.168481+00:00",
   "stats": {
-    "movies_watched": 38,
+    "movies_watched": 37,
     "shows_watched": 5,
     "rated_count": 29,
     "avg_rating": 8.3,
@@ -14,6 +14,19 @@
     "minutes": 0
   },
   "movies": [
+    {
+      "type": "movie",
+      "title": "The Avengers",
+      "year": "2012",
+      "subtitle": "2012",
+      "rating": 9,
+      "rated_at": "2026-12-24T14:37:54.000Z",
+      "watched_at": "2026-12-24T14:37:00.000Z",
+      "activity_at": "2026-12-24T14:37:54.000Z",
+      "plays": 1,
+      "url": "https://trakt.tv/movies/the-avengers-2012",
+      "poster": "https://media.trakt.tv/movies/14701/medium/poster.webp"
+    },
     {
       "type": "movie",
       "title": "Sanam Re",
@@ -341,19 +354,6 @@
     },
     {
       "type": "movie",
-      "title": "Krrish 3",
-      "year": "2013",
-      "subtitle": "2013",
-      "rating": 9,
-      "rated_at": "2026-09-08T13:18:40.000Z",
-      "watched_at": "",
-      "activity_at": "2026-09-08T13:18:40.000Z",
-      "plays": 0,
-      "url": "https://trakt.tv/movies/krrish-3-2013",
-      "poster": "https://media.trakt.tv/movies/127222/medium/poster.webp"
-    },
-    {
-      "type": "movie",
       "title": "Laila Majnu",
       "year": "2018",
       "subtitle": "2018",
@@ -494,19 +494,6 @@
       "plays": 1,
       "url": "https://trakt.tv/movies/avatar-the-way-of-water-2022",
       "poster": "https://media.trakt.tv/movies/56580/medium/poster.webp"
-    },
-    {
-      "type": "movie",
-      "title": "96",
-      "year": "2018",
-      "subtitle": "2018",
-      "rating": null,
-      "rated_at": "",
-      "watched_at": "2019-01-08T10:41:00.000Z",
-      "activity_at": "2019-01-08T10:41:00.000Z",
-      "plays": 1,
-      "url": "https://trakt.tv/movies/96-2018",
-      "poster": "https://media.trakt.tv/movies/287358/medium/poster.webp"
     }
   ],
   "shows": [
@@ -577,6 +564,19 @@
     }
   ],
   "history": [
+    {
+      "type": "movie",
+      "title": "The Avengers",
+      "year": "2012",
+      "subtitle": "2012",
+      "rating": 9,
+      "rated_at": "2026-12-24T14:37:54.000Z",
+      "watched_at": "2026-12-24T14:37:00.000Z",
+      "activity_at": "2026-12-24T14:37:54.000Z",
+      "plays": 1,
+      "url": "https://trakt.tv/movies/the-avengers-2012",
+      "poster": "https://media.trakt.tv/movies/14701/medium/poster.webp"
+    },
     {
       "type": "movie",
       "title": "Sanam Re",
@@ -667,19 +667,6 @@
       "plays": 0,
       "url": "https://trakt.tv/movies/kaho-naa-pyaar-hai-2000",
       "poster": "https://media.trakt.tv/movies/10388/medium/poster.webp"
-    },
-    {
-      "type": "movie",
-      "title": "Adipurush",
-      "year": "2023",
-      "subtitle": "2023",
-      "rating": 6,
-      "rated_at": "2026-10-16T17:38:48.000Z",
-      "watched_at": "",
-      "activity_at": "2026-10-16T17:38:48.000Z",
-      "plays": 0,
-      "url": "https://trakt.tv/movies/adipurush-2023",
-      "poster": "https://media.trakt.tv/movies/575995/medium/poster.webp"
     }
   ]
 }

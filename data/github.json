@@ -1,7 +1,7 @@
 {
   "source": "github",
   "configured": true,
-  "synced_at": "2026-12-24T13:38:43.764471+00:00",
+  "synced_at": "2026-12-24T22:42:07.175126+00:00",
   "profile": {
     "login": "rudrasarkar2006",
     "name": "Rudra Sarkar Surja",
@@ -98,7 +98,7 @@
       "forks_count": 0,
       "fork": false,
       "updated_at": "2026-12-17T10:43:03Z",
-      "pushed_at": "2026-12-24T05:47:08Z"
+      "pushed_at": "2026-12-24T13:38:51Z"
     },
     {
       "name": "RFID-Keypad-Smart-Door-Lock",
@@ -728,11 +728,32 @@
   ],
   "events": [
     {
+      "type": "IssueCommentEvent",
+      "repo": "EchoMusicApp/Echo-Music",
+      "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+      "summary": "IssueComment",
+      "created_at": "2026-12-24T15:21:15Z"
+    },
+    {
+      "type": "IssueCommentEvent",
+      "repo": "EchoMusicApp/Echo-Music",
+      "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+      "summary": "IssueComment",
+      "created_at": "2026-12-24T15:20:42Z"
+    },
+    {
       "type": "IssuesEvent",
       "repo": "EchoMusicApp/Echo-Music",
       "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
       "summary": "Issues",
-      "created_at": "2026-12-24T12:04:12Z"
+      "created_at": "2026-12-24T15:16:28Z"
+    },
+    {
+      "type": "IssuesEvent",
+      "repo": "EchoMusicApp/Echo-Music",
+      "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+      "summary": "Issues",
+      "created_at": "2026-12-24T15:16:28Z"
     },
     {
       "type": "IssuesEvent",
@@ -743,8 +764,15 @@
     },
     {
       "type": "IssuesEvent",
-      "repo": "kushagrasinghx/BitChord",
-      "repo_url": "https://github.com/kushagrasinghx/BitChord",
+      "repo": "EchoMusicApp/Echo-Music",
+      "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+      "summary": "Issues",
+      "created_at": "2026-12-24T12:04:12Z"
+    },
+    {
+      "type": "IssuesEvent",
+      "repo": "TeamBitChord/BitChord",
+      "repo_url": "https://github.com/TeamBitChord/BitChord",
       "summary": "Issues",
       "created_at": "2026-12-24T11:59:55Z"
     },
@@ -768,34 +796,6 @@
       "repo_url": "https://github.com/impin2rex/Laya",
       "summary": "Starred repository",
       "created_at": "2026-12-23T15:34:06Z"
-    },
-    {
-      "type": "IssueCommentEvent",
-      "repo": "grapedjuice/ytm-rs",
-      "repo_url": "https://github.com/grapedjuice/ytm-rs",
-      "summary": "IssueComment",
-      "created_at": "2026-12-23T06:44:25Z"
-    },
-    {
-      "type": "IssuesEvent",
-      "repo": "grapedjuice/ytm-rs",
-      "repo_url": "https://github.com/grapedjuice/ytm-rs",
-      "summary": "Issues",
-      "created_at": "2026-12-21T09:30:03Z"
-    },
-    {
-      "type": "IssuesEvent",
-      "repo": "grapedjuice/ytm-rs",
-      "repo_url": "https://github.com/grapedjuice/ytm-rs",
-      "summary": "Issues",
-      "created_at": "2026-12-21T09:30:02Z"
-    },
-    {
-      "type": "WatchEvent",
-      "repo": "shadesofdeath/ShadeTube",
-      "repo_url": "https://github.com/shadesofdeath/ShadeTube",
-      "summary": "Starred repository",
-      "created_at": "2026-12-20T18:21:58Z"
     }
   ]
 }

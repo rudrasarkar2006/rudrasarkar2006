@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-24T13:38:43.764471+00:00",
+    "synced_at": "2026-12-24T22:42:07.175126+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-24T05:47:08Z"
+        "pushed_at": "2026-12-24T13:38:51Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -731,11 +731,32 @@ window.__PORTFOLIO_DATA__ = {
     ],
     "events": [
       {
+        "type": "IssueCommentEvent",
+        "repo": "EchoMusicApp/Echo-Music",
+        "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+        "summary": "IssueComment",
+        "created_at": "2026-12-24T15:21:15Z"
+      },
+      {
+        "type": "IssueCommentEvent",
+        "repo": "EchoMusicApp/Echo-Music",
+        "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+        "summary": "IssueComment",
+        "created_at": "2026-12-24T15:20:42Z"
+      },
+      {
         "type": "IssuesEvent",
         "repo": "EchoMusicApp/Echo-Music",
         "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
         "summary": "Issues",
-        "created_at": "2026-12-24T12:04:12Z"
+        "created_at": "2026-12-24T15:16:28Z"
+      },
+      {
+        "type": "IssuesEvent",
+        "repo": "EchoMusicApp/Echo-Music",
+        "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+        "summary": "Issues",
+        "created_at": "2026-12-24T15:16:28Z"
       },
       {
         "type": "IssuesEvent",
@@ -746,8 +767,15 @@ window.__PORTFOLIO_DATA__ = {
       },
       {
         "type": "IssuesEvent",
-        "repo": "kushagrasinghx/BitChord",
-        "repo_url": "https://github.com/kushagrasinghx/BitChord",
+        "repo": "EchoMusicApp/Echo-Music",
+        "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+        "summary": "Issues",
+        "created_at": "2026-12-24T12:04:12Z"
+      },
+      {
+        "type": "IssuesEvent",
+        "repo": "TeamBitChord/BitChord",
+        "repo_url": "https://github.com/TeamBitChord/BitChord",
         "summary": "Issues",
         "created_at": "2026-12-24T11:59:55Z"
       },
@@ -771,34 +799,6 @@ window.__PORTFOLIO_DATA__ = {
         "repo_url": "https://github.com/impin2rex/Laya",
         "summary": "Starred repository",
         "created_at": "2026-12-23T15:34:06Z"
-      },
-      {
-        "type": "IssueCommentEvent",
-        "repo": "grapedjuice/ytm-rs",
-        "repo_url": "https://github.com/grapedjuice/ytm-rs",
-        "summary": "IssueComment",
-        "created_at": "2026-12-23T06:44:25Z"
-      },
-      {
-        "type": "IssuesEvent",
-        "repo": "grapedjuice/ytm-rs",
-        "repo_url": "https://github.com/grapedjuice/ytm-rs",
-        "summary": "Issues",
-        "created_at": "2026-12-21T09:30:03Z"
-      },
-      {
-        "type": "IssuesEvent",
-        "repo": "grapedjuice/ytm-rs",
-        "repo_url": "https://github.com/grapedjuice/ytm-rs",
-        "summary": "Issues",
-        "created_at": "2026-12-21T09:30:02Z"
-      },
-      {
-        "type": "WatchEvent",
-        "repo": "shadesofdeath/ShadeTube",
-        "repo_url": "https://github.com/shadesofdeath/ShadeTube",
-        "summary": "Starred repository",
-        "created_at": "2026-12-20T18:21:58Z"
       }
     ]
   },
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-24T13:38:44.069624+00:00",
+    "synced_at": "2026-12-24T22:42:07.500665+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-24T13:38:46.760067+00:00",
+    "synced_at": "2026-12-24T22:42:09.484493+00:00",
     "stats": {
-      "playcount": 4857
+      "playcount": 4904
     },
     "tracks": [
       {
-        "name": "Humein Itna Pyaar - Slow Version",
-        "artist": "Jal",
-        "album": "Boondh",
-        "url": "https://www.last.fm/music/Jal/_/Humein+Itna+Pyaar+-+Slow+Version",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/48ed00cac7997efecf2a590a591335d1.jpg",
+        "name": "Tu Jaane Na",
+        "artist": "Pritam, Atif Aslam",
+        "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam,+Atif+Aslam/_/Tu+Jaane+Na",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/fb/d8/43fbd870-9a3b-ccd9-8866-2a2c6dc48287/8901854003792.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 13:07:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 18:35:00 -0000"
       },
       {
-        "name": "Aa Bhi Jaa Sanam",
-        "artist": "Atif Aslam",
-        "album": "Prince (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Atif+Aslam/_/Aa+Bhi+Jaa+Sanam",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/2810ee168ea8c12b0595042e6fada3d3.jpg",
+        "name": "Teri Meri - Reprise",
+        "artist": "Shreya Ghoshal",
+        "album": "Bodyguard",
+        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Teri+Meri+-+Reprise",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/56889cf2f284409692e5d4ecab805303.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 13:04:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 18:31:00 -0000"
       },
       {
-        "name": "Aye Khuda",
-        "artist": "Mithoon",
-        "album": "Murder 2",
-        "url": "https://www.last.fm/music/Mithoon/_/Aye+Khuda",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/cc/4b/bbcc4bd9-b705-8cff-d637-6379ac87b9a6/8902894695916_cover.jpg/300x300bb.jpg",
+        "name": "Jiyein Kyun",
+        "artist": "Pritam",
+        "album": "Dum Maaro Dum",
+        "url": "https://www.last.fm/music/Pritam/_/Jiyein+Kyun",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6567bde3f8734e6da950ad2c7cf55785.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 12:57:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 18:25:00 -0000"
       },
       {
-        "name": "Kaisay Jiyein",
-        "artist": "Mustafa Zahid",
-        "album": "Kaisay Jiyein",
-        "url": "https://www.last.fm/music/Mustafa+Zahid/_/Kaisay+Jiyein",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7f5c5c6f6c2e4f5df7d10acbba7e476f.jpg",
+        "name": "Bandey",
+        "artist": "The Local train",
+        "album": "Aalas Ka Pedh",
+        "url": "https://www.last.fm/music/The+Local+train/_/Bandey",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cef649ca67f9ec1fa02eeb3518cab9c9.gif",
         "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 12:53:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 18:21:00 -0000"
       },
       {
-        "name": "Ishq Tera Mera Rishta",
-        "artist": "Abuxar, ARXXN",
-        "album": "Ishq Tera Mera Rishta",
-        "url": "https://www.last.fm/music/Abuxar,+ARXXN/_/Ishq+Tera+Mera+Rishta",
-        "image": "",
+        "name": "Kaisey Jiyun",
+        "artist": "The Local train",
+        "album": "Aalas Ka Pedh",
+        "url": "https://www.last.fm/music/The+Local+train/_/Kaisey+Jiyun",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cef649ca67f9ec1fa02eeb3518cab9c9.gif",
         "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 12:00:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 18:17:00 -0000"
       },
       {
-        "name": "Teri Meri Kahaani",
-        "artist": "Arijit Singh, Palak Muchhal",
-        "album": "Gabbar Is Back (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/+noredirect/Arijit+Singh,+Palak+Muchhal/_/Teri+Meri+Kahaani",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/1e/87/fa1e87ef-7a5f-3761-50cd-6f9f3a4d3c8d/840780180611.png/300x300bb.jpg",
+        "name": "LUA NA PRAÇA (Ultra Slowed)",
+        "artist": "dj samir",
+        "album": "LUA NA PRAÇA",
+        "url": "https://www.last.fm/music/dj+samir/_/LUA+NA+PRA%C3%87A+(Ultra+Slowed)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5ff814d51b1883c9fe292a408903a233.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 11:50:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 18:01:00 -0000"
       },
       {
-        "name": "Teri Meri Kahaani",
-        "artist": "Arijit Singh, Palak Muchhal",
-        "album": "Gabbar Is Back (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/+noredirect/Arijit+Singh,+Palak+Muchhal/_/Teri+Meri+Kahaani",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/1e/87/fa1e87ef-7a5f-3761-50cd-6f9f3a4d3c8d/840780180611.png/300x300bb.jpg",
+        "name": "Funk Da Montanha (Super Slowed)",
+        "artist": "chipbagov",
+        "album": "Funk Da Montanha",
+        "url": "https://www.last.fm/music/chipbagov/_/Funk+Da+Montanha+(Super+Slowed)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5d7e8a628a2838e28f5dfa6b5ca64af6.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 11:45:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 18:00:00 -0000"
       },
       {
-        "name": "Na kar Deewana",
-        "artist": "Mustafa Zahid, Roxen",
-        "album": "Bhuj Hai Gaya",
-        "url": "https://www.last.fm/music/Mustafa+Zahid,+Roxen/_/Na+kar+Deewana",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/00/0f/62000f1c-0d8d-0412-d1e0-f52cb151e1f7/artwork.jpg/300x300bb.jpg",
+        "name": "Dark Red (Funk Slowed)",
+        "artist": "ZMAJOR",
+        "album": "Dark Red (Funk)",
+        "url": "https://www.last.fm/music/ZMAJOR/_/Dark+Red+(Funk+Slowed)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/9d26a84aa956c3398c8c9f5ca8a9e4cc.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 11:43:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 17:58:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,9 +1070,9 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-24T13:38:49.535807+00:00",
+    "synced_at": "2026-12-24T22:42:12.168481+00:00",
     "stats": {
-      "movies_watched": 38,
+      "movies_watched": 37,
       "shows_watched": 5,
       "rated_count": 29,
       "avg_rating": 8.3,
@@ -1080,6 +1080,19 @@ window.__PORTFOLIO_DATA__ = {
       "minutes": 0
     },
     "movies": [
+      {
+        "type": "movie",
+        "title": "The Avengers",
+        "year": "2012",
+        "subtitle": "2012",
+        "rating": 9,
+        "rated_at": "2026-12-24T14:37:54.000Z",
+        "watched_at": "2026-12-24T14:37:00.000Z",
+        "activity_at": "2026-12-24T14:37:54.000Z",
+        "plays": 1,
+        "url": "https://trakt.tv/movies/the-avengers-2012",
+        "poster": "https://media.trakt.tv/movies/14701/medium/poster.webp"
+      },
       {
         "type": "movie",
         "title": "Sanam Re",
@@ -1407,19 +1420,6 @@ window.__PORTFOLIO_DATA__ = {
       },
       {
         "type": "movie",
-        "title": "Krrish 3",
-        "year": "2013",
-        "subtitle": "2013",
-        "rating": 9,
-        "rated_at": "2026-09-08T13:18:40.000Z",
-        "watched_at": "",
-        "activity_at": "2026-09-08T13:18:40.000Z",
-        "plays": 0,
-        "url": "https://trakt.tv/movies/krrish-3-2013",
-        "poster": "https://media.trakt.tv/movies/127222/medium/poster.webp"
-      },
-      {
-        "type": "movie",
         "title": "Laila Majnu",
         "year": "2018",
         "subtitle": "2018",
@@ -1560,19 +1560,6 @@ window.__PORTFOLIO_DATA__ = {
         "plays": 1,
         "url": "https://trakt.tv/movies/avatar-the-way-of-water-2022",
         "poster": "https://media.trakt.tv/movies/56580/medium/poster.webp"
-      },
-      {
-        "type": "movie",
-        "title": "96",
-        "year": "2018",
-        "subtitle": "2018",
-        "rating": null,
-        "rated_at": "",
-        "watched_at": "2019-01-08T10:41:00.000Z",
-        "activity_at": "2019-01-08T10:41:00.000Z",
-        "plays": 1,
-        "url": "https://trakt.tv/movies/96-2018",
-        "poster": "https://media.trakt.tv/movies/287358/medium/poster.webp"
       }
     ],
     "shows": [
@@ -1643,6 +1630,19 @@ window.__PORTFOLIO_DATA__ = {
       }
     ],
     "history": [
+      {
+        "type": "movie",
+        "title": "The Avengers",
+        "year": "2012",
+        "subtitle": "2012",
+        "rating": 9,
+        "rated_at": "2026-12-24T14:37:54.000Z",
+        "watched_at": "2026-12-24T14:37:00.000Z",
+        "activity_at": "2026-12-24T14:37:54.000Z",
+        "plays": 1,
+        "url": "https://trakt.tv/movies/the-avengers-2012",
+        "poster": "https://media.trakt.tv/movies/14701/medium/poster.webp"
+      },
       {
         "type": "movie",
         "title": "Sanam Re",
@@ -1733,19 +1733,6 @@ window.__PORTFOLIO_DATA__ = {
         "plays": 0,
         "url": "https://trakt.tv/movies/kaho-naa-pyaar-hai-2000",
         "poster": "https://media.trakt.tv/movies/10388/medium/poster.webp"
-      },
-      {
-        "type": "movie",
-        "title": "Adipurush",
-        "year": "2023",
-        "subtitle": "2023",
-        "rating": 6,
-        "rated_at": "2026-10-16T17:38:48.000Z",
-        "watched_at": "",
-        "activity_at": "2026-10-16T17:38:48.000Z",
-        "plays": 0,
-        "url": "https://trakt.tv/movies/adipurush-2023",
-        "poster": "https://media.trakt.tv/movies/575995/medium/poster.webp"
       }
     ]
   },
@@ -1753,7 +1740,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-24T13:38:49.187323+00:00",
+    "synced_at": "2026-12-24T22:42:12.014057+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1789,7 +1776,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-24T13:38:49.977838+00:00",
+    "synced_at": "2026-12-24T22:42:12.937222+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1972,7 +1959,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-24T13:38:50.705712+00:00",
+    "synced_at": "2026-12-24T22:42:13.902505+00:00",
     "items": [
       {
         "category": "certification",
