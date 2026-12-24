@@ -1,7 +1,7 @@
 {
   "source": "github",
   "configured": true,
-  "synced_at": "2026-12-24T05:47:00.186703+00:00",
+  "synced_at": "2026-12-24T13:38:43.764471+00:00",
   "profile": {
     "login": "rudrasarkar2006",
     "name": "Rudra Sarkar Surja",
@@ -98,7 +98,7 @@
       "forks_count": 0,
       "fork": false,
       "updated_at": "2026-12-17T10:43:03Z",
-      "pushed_at": "2026-12-23T22:46:36Z"
+      "pushed_at": "2026-12-24T05:47:08Z"
     },
     {
       "name": "RFID-Keypad-Smart-Door-Lock",
@@ -728,6 +728,41 @@
   ],
   "events": [
     {
+      "type": "IssuesEvent",
+      "repo": "EchoMusicApp/Echo-Music",
+      "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+      "summary": "Issues",
+      "created_at": "2026-12-24T12:04:12Z"
+    },
+    {
+      "type": "IssuesEvent",
+      "repo": "EchoMusicApp/Echo-Music",
+      "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+      "summary": "Issues",
+      "created_at": "2026-12-24T12:04:12Z"
+    },
+    {
+      "type": "IssuesEvent",
+      "repo": "kushagrasinghx/BitChord",
+      "repo_url": "https://github.com/kushagrasinghx/BitChord",
+      "summary": "Issues",
+      "created_at": "2026-12-24T11:59:55Z"
+    },
+    {
+      "type": "IssuesEvent",
+      "repo": "EchoMusicApp/Echo-Music",
+      "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+      "summary": "Issues",
+      "created_at": "2026-12-24T08:58:05Z"
+    },
+    {
+      "type": "IssuesEvent",
+      "repo": "EchoMusicApp/Echo-Music",
+      "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+      "summary": "Issues",
+      "created_at": "2026-12-24T08:58:03Z"
+    },
+    {
       "type": "WatchEvent",
       "repo": "impin2rex/Laya",
       "repo_url": "https://github.com/impin2rex/Laya",
@@ -761,41 +796,6 @@
       "repo_url": "https://github.com/shadesofdeath/ShadeTube",
       "summary": "Starred repository",
       "created_at": "2026-12-20T18:21:58Z"
-    },
-    {
-      "type": "WatchEvent",
-      "repo": "UjjalMallik/UMtify",
-      "repo_url": "https://github.com/UjjalMallik/UMtify",
-      "summary": "Starred repository",
-      "created_at": "2026-12-19T18:07:44Z"
-    },
-    {
-      "type": "IssuesEvent",
-      "repo": "EchoMusicApp/Echo-Music",
-      "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
-      "summary": "Issues",
-      "created_at": "2026-12-18T19:29:02Z"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "rudrasarkar2006/rudrasarkar2006",
-      "repo_url": "https://github.com/rudrasarkar2006/rudrasarkar2006",
-      "summary": "Created branch",
-      "created_at": "2026-12-17T10:42:59Z"
-    },
-    {
-      "type": "WatchEvent",
-      "repo": "TeamBitChord/BitChord-PC",
-      "repo_url": "https://github.com/TeamBitChord/BitChord-PC",
-      "summary": "Starred repository",
-      "created_at": "2026-12-17T05:05:00Z"
-    },
-    {
-      "type": "WatchEvent",
-      "repo": "nukeop/nuclear",
-      "repo_url": "https://github.com/nukeop/nuclear",
-      "summary": "Starred repository",
-      "created_at": "2026-12-16T14:44:51Z"
     }
   ]
 }

@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-24T05:47:00.186703+00:00",
+    "synced_at": "2026-12-24T13:38:43.764471+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-23T22:46:36Z"
+        "pushed_at": "2026-12-24T05:47:08Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -731,6 +731,41 @@ window.__PORTFOLIO_DATA__ = {
     ],
     "events": [
       {
+        "type": "IssuesEvent",
+        "repo": "EchoMusicApp/Echo-Music",
+        "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+        "summary": "Issues",
+        "created_at": "2026-12-24T12:04:12Z"
+      },
+      {
+        "type": "IssuesEvent",
+        "repo": "EchoMusicApp/Echo-Music",
+        "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+        "summary": "Issues",
+        "created_at": "2026-12-24T12:04:12Z"
+      },
+      {
+        "type": "IssuesEvent",
+        "repo": "kushagrasinghx/BitChord",
+        "repo_url": "https://github.com/kushagrasinghx/BitChord",
+        "summary": "Issues",
+        "created_at": "2026-12-24T11:59:55Z"
+      },
+      {
+        "type": "IssuesEvent",
+        "repo": "EchoMusicApp/Echo-Music",
+        "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+        "summary": "Issues",
+        "created_at": "2026-12-24T08:58:05Z"
+      },
+      {
+        "type": "IssuesEvent",
+        "repo": "EchoMusicApp/Echo-Music",
+        "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
+        "summary": "Issues",
+        "created_at": "2026-12-24T08:58:03Z"
+      },
+      {
         "type": "WatchEvent",
         "repo": "impin2rex/Laya",
         "repo_url": "https://github.com/impin2rex/Laya",
@@ -764,41 +799,6 @@ window.__PORTFOLIO_DATA__ = {
         "repo_url": "https://github.com/shadesofdeath/ShadeTube",
         "summary": "Starred repository",
         "created_at": "2026-12-20T18:21:58Z"
-      },
-      {
-        "type": "WatchEvent",
-        "repo": "UjjalMallik/UMtify",
-        "repo_url": "https://github.com/UjjalMallik/UMtify",
-        "summary": "Starred repository",
-        "created_at": "2026-12-19T18:07:44Z"
-      },
-      {
-        "type": "IssuesEvent",
-        "repo": "EchoMusicApp/Echo-Music",
-        "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
-        "summary": "Issues",
-        "created_at": "2026-12-18T19:29:02Z"
-      },
-      {
-        "type": "CreateEvent",
-        "repo": "rudrasarkar2006/rudrasarkar2006",
-        "repo_url": "https://github.com/rudrasarkar2006/rudrasarkar2006",
-        "summary": "Created branch",
-        "created_at": "2026-12-17T10:42:59Z"
-      },
-      {
-        "type": "WatchEvent",
-        "repo": "TeamBitChord/BitChord-PC",
-        "repo_url": "https://github.com/TeamBitChord/BitChord-PC",
-        "summary": "Starred repository",
-        "created_at": "2026-12-17T05:05:00Z"
-      },
-      {
-        "type": "WatchEvent",
-        "repo": "nukeop/nuclear",
-        "repo_url": "https://github.com/nukeop/nuclear",
-        "summary": "Starred repository",
-        "created_at": "2026-12-16T14:44:51Z"
       }
     ]
   },
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-24T05:47:00.593390+00:00",
+    "synced_at": "2026-12-24T13:38:44.069624+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-24T05:47:03.504443+00:00",
+    "synced_at": "2026-12-24T13:38:46.760067+00:00",
     "stats": {
-      "playcount": 4840
+      "playcount": 4857
     },
     "tracks": [
       {
-        "name": "Maine Royaan",
-        "artist": "Tanveer Evan",
-        "album": "Maine Royaan",
-        "url": "https://www.last.fm/music/Tanveer+Evan/_/Maine+Royaan",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/f870319aab68ac3d3bbfa5a300788f02.jpg",
+        "name": "Humein Itna Pyaar - Slow Version",
+        "artist": "Jal",
+        "album": "Boondh",
+        "url": "https://www.last.fm/music/Jal/_/Humein+Itna+Pyaar+-+Slow+Version",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/48ed00cac7997efecf2a590a591335d1.jpg",
         "nowplaying": false,
-        "played_at": "Wed, 23 Dec 2026 19:18:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 13:07:00 -0000"
       },
       {
-        "name": "MONTAGEM PEGADORA (Slowed)",
-        "artist": "Rubikdice",
-        "album": "MONTAGEM PEGADORA",
-        "url": "https://www.last.fm/music/Rubikdice/_/MONTAGEM+PEGADORA+(Slowed)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/ed541c20beffe3bed6ea4f7fcab55172.png",
+        "name": "Aa Bhi Jaa Sanam",
+        "artist": "Atif Aslam",
+        "album": "Prince (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Atif+Aslam/_/Aa+Bhi+Jaa+Sanam",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/2810ee168ea8c12b0595042e6fada3d3.jpg",
         "nowplaying": false,
-        "played_at": "Wed, 23 Dec 2026 17:50:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 13:04:00 -0000"
       },
       {
-        "name": "MONTAGEM ELDER (EDIT VERSION)",
-        "artist": "dj samir",
-        "album": "MONTAGEM ELDER",
-        "url": "https://www.last.fm/music/dj+samir/_/MONTAGEM+ELDER+(EDIT+VERSION)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/f2/40/abf24018-7bab-0036-bbed-30f693828742/820200957412.jpg/300x300bb.jpg",
+        "name": "Aye Khuda",
+        "artist": "Mithoon",
+        "album": "Murder 2",
+        "url": "https://www.last.fm/music/Mithoon/_/Aye+Khuda",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/cc/4b/bbcc4bd9-b705-8cff-d637-6379ac87b9a6/8902894695916_cover.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Wed, 23 Dec 2026 17:48:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 12:57:00 -0000"
       },
       {
-        "name": "MONTAGEM ZORA",
-        "artist": "WUYS",
-        "album": "MONTAGEM ZORA",
-        "url": "https://www.last.fm/music/WUYS/_/MONTAGEM+ZORA",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/91f6db7f3165dc54af3dd66d6409b75e.jpg",
+        "name": "Kaisay Jiyein",
+        "artist": "Mustafa Zahid",
+        "album": "Kaisay Jiyein",
+        "url": "https://www.last.fm/music/Mustafa+Zahid/_/Kaisay+Jiyein",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7f5c5c6f6c2e4f5df7d10acbba7e476f.jpg",
         "nowplaying": false,
-        "played_at": "Wed, 23 Dec 2026 17:45:00 -0000"
-      },
-      {
-        "name": "FUNK POWER (Ultra Slowed)",
-        "artist": "yatashi",
-        "album": "FUNK POWER",
-        "url": "https://www.last.fm/music/yatashi/_/FUNK+POWER+(Ultra+Slowed)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/ae/96/24ae964e-5807-71a5-eba3-2488c20c7353/cover.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Wed, 23 Dec 2026 17:43:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 12:53:00 -0000"
       },
       {
         "name": "Ishq Tera Mera Rishta",
-        "artist": "Abuxar",
+        "artist": "Abuxar, ARXXN",
         "album": "Ishq Tera Mera Rishta",
-        "url": "https://www.last.fm/music/Abuxar/_/Ishq+Tera+Mera+Rishta",
+        "url": "https://www.last.fm/music/Abuxar,+ARXXN/_/Ishq+Tera+Mera+Rishta",
         "image": "",
         "nowplaying": false,
-        "played_at": "Wed, 23 Dec 2026 17:21:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 12:00:00 -0000"
       },
       {
-        "name": "Mon Hariye Beghorey (Original)",
-        "artist": "Mohit Chauhan",
-        "album": "Shedin Dekha Hoyechilo (Original Motion Picture Soundtrack) (ORIGINAL)",
-        "url": "https://www.last.fm/music/Mohit+Chauhan/_/Mon+Hariye+Beghorey+(Original)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8f/3b/9b/8f3b9b1a-bb25-92bb-4cd6-ec4163f66bd1/840123901811.png/300x300bb.jpg",
+        "name": "Teri Meri Kahaani",
+        "artist": "Arijit Singh, Palak Muchhal",
+        "album": "Gabbar Is Back (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/+noredirect/Arijit+Singh,+Palak+Muchhal/_/Teri+Meri+Kahaani",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/1e/87/fa1e87ef-7a5f-3761-50cd-6f9f3a4d3c8d/840780180611.png/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Wed, 23 Dec 2026 17:17:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 11:50:00 -0000"
       },
       {
-        "name": "O Poran Bondhuya | ও পরান বন্ধুয়া | Shohag | Bangla Song",
-        "artist": "CD ZONE MUSIC",
-        "album": "",
-        "url": "https://www.last.fm/music/CD+ZONE+MUSIC/_/O+Poran+Bondhuya+%7C+%E0%A6%93+%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%A8+%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE+%7C+Shohag+%7C+Bangla+Song",
-        "image": "",
+        "name": "Teri Meri Kahaani",
+        "artist": "Arijit Singh, Palak Muchhal",
+        "album": "Gabbar Is Back (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/+noredirect/Arijit+Singh,+Palak+Muchhal/_/Teri+Meri+Kahaani",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/1e/87/fa1e87ef-7a5f-3761-50cd-6f9f3a4d3c8d/840780180611.png/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Wed, 23 Dec 2026 17:12:00 -0000"
+        "played_at": "Thu, 24 Dec 2026 11:45:00 -0000"
+      },
+      {
+        "name": "Na kar Deewana",
+        "artist": "Mustafa Zahid, Roxen",
+        "album": "Bhuj Hai Gaya",
+        "url": "https://www.last.fm/music/Mustafa+Zahid,+Roxen/_/Na+kar+Deewana",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/00/0f/62000f1c-0d8d-0412-d1e0-f52cb151e1f7/artwork.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 24 Dec 2026 11:43:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-24T05:47:06.217067+00:00",
+    "synced_at": "2026-12-24T13:38:49.535807+00:00",
     "stats": {
       "movies_watched": 38,
       "shows_watched": 5,
@@ -1753,7 +1753,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-24T05:47:05.833437+00:00",
+    "synced_at": "2026-12-24T13:38:49.187323+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1789,7 +1789,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-24T05:47:06.684207+00:00",
+    "synced_at": "2026-12-24T13:38:49.977838+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1972,7 +1972,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-24T05:47:07.557084+00:00",
+    "synced_at": "2026-12-24T13:38:50.705712+00:00",
     "items": [
       {
         "category": "certification",
