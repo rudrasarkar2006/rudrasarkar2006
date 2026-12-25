@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-25T05:37:54.708887+00:00",
+    "synced_at": "2026-12-25T13:29:02.103741+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-24T22:42:14Z"
+        "pushed_at": "2026-12-25T05:38:00Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-25T05:37:54.936242+00:00",
+    "synced_at": "2026-12-25T13:29:02.444090+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,64 +984,64 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-25T05:37:56.482977+00:00",
+    "synced_at": "2026-12-25T13:29:05.022809+00:00",
     "stats": {
-      "playcount": 4907
+      "playcount": 4914
     },
     "tracks": [
       {
-        "name": "Mujhe Tumse Mohabbat Hai - Remix",
-        "artist": "Shreya Ghoshal",
-        "album": "Tumsa Nahin Dekha A Love Story",
-        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Mujhe+Tumse+Mohabbat+Hai+-+Remix",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3e480c6ebe340fbab4856e5a27124a91.jpg",
+        "name": "Tera Mera Rishta - New Version (From \"Awarapan 2\")",
+        "artist": "Mithoon",
+        "album": "Awarapan 2 (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Mithoon/_/Tera+Mera+Rishta+-+New+Version+(From+%22Awarapan+2%22)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/d8ec387beb0d62280c7ae977481b7d10.png",
         "nowplaying": false,
-        "played_at": "Fri, 25 Dec 2026 05:31:00 -0000"
+        "played_at": "Fri, 25 Dec 2026 07:45:00 -0000"
       },
       {
-        "name": "Lahore (From \"Lahore\")",
-        "artist": "Guru Randhawa",
-        "album": "High Rated Gabru - Guru Randhawa",
-        "url": "https://www.last.fm/music/Guru+Randhawa/_/Lahore+(From+%22Lahore%22)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7ccea8e0ec172913b9ee066db9ca8cf6.jpg",
+        "name": "reha",
+        "artist": "Vanshh",
+        "album": "sabr",
+        "url": "https://www.last.fm/music/Vanshh/_/reha",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/08/fb/ef08fba7-55b8-ec9c-5803-26d495f9e665/8721093156987.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Fri, 25 Dec 2026 05:28:00 -0000"
+        "played_at": "Fri, 25 Dec 2026 07:40:00 -0000"
       },
       {
-        "name": "Tu Jaane Na",
-        "artist": "Pritam, Atif Aslam",
-        "album": "Ajab Prem Ki Ghazab Kahani (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam,+Atif+Aslam/_/Tu+Jaane+Na",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/fb/d8/43fbd870-9a3b-ccd9-8866-2a2c6dc48287/8901854003792.jpg/300x300bb.jpg",
+        "name": "Ishq Tera Mera Rishta",
+        "artist": "Abuxar",
+        "album": "Ishq Tera Mera Rishta",
+        "url": "https://www.last.fm/music/Abuxar/_/Ishq+Tera+Mera+Rishta",
+        "image": "",
         "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 18:35:00 -0000"
+        "played_at": "Fri, 25 Dec 2026 06:06:00 -0000"
       },
       {
-        "name": "Teri Meri - Reprise",
-        "artist": "Shreya Ghoshal",
-        "album": "Bodyguard",
-        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Teri+Meri+-+Reprise",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/56889cf2f284409692e5d4ecab805303.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 18:31:00 -0000"
-      },
-      {
-        "name": "Jiyein Kyun",
+        "name": "Teri Jhuki Nazar (Film Version)",
         "artist": "Pritam",
-        "album": "Dum Maaro Dum",
-        "url": "https://www.last.fm/music/Pritam/_/Jiyein+Kyun",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6567bde3f8734e6da950ad2c7cf55785.jpg",
+        "album": "Murder 3 (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Teri+Jhuki+Nazar+(Film+Version)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/fea4a5a40b984e9dce00b17ba000d9dc.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 18:25:00 -0000"
+        "played_at": "Fri, 25 Dec 2026 06:03:00 -0000"
       },
       {
-        "name": "Bandey",
-        "artist": "The Local train",
-        "album": "Aalas Ka Pedh",
-        "url": "https://www.last.fm/music/The+Local+train/_/Bandey",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cef649ca67f9ec1fa02eeb3518cab9c9.gif",
+        "name": "Bawra",
+        "artist": "Naalayak",
+        "album": "Naalayak EP",
+        "url": "https://www.last.fm/music/Naalayak/_/Bawra",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/e6462cfadc6ae6e66cb01c9f3b1d93d6.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 18:21:00 -0000"
+        "played_at": "Fri, 25 Dec 2026 06:00:00 -0000"
+      },
+      {
+        "name": "Alvida",
+        "artist": "Pritam",
+        "album": "Life In A Metro (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Alvida",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/f61ce0ccc8e30f3df63c9ece2ebf2102.jpg",
+        "nowplaying": false,
+        "played_at": "Fri, 25 Dec 2026 05:55:00 -0000"
       },
       {
         "name": "Kaisey Jiyun",
@@ -1050,16 +1050,16 @@ window.__PORTFOLIO_DATA__ = {
         "url": "https://www.last.fm/music/The+Local+train/_/Kaisey+Jiyun",
         "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cef649ca67f9ec1fa02eeb3518cab9c9.gif",
         "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 18:17:00 -0000"
+        "played_at": "Fri, 25 Dec 2026 05:51:00 -0000"
       },
       {
-        "name": "LUA NA PRAÇA (Ultra Slowed)",
-        "artist": "dj samir",
-        "album": "LUA NA PRAÇA",
-        "url": "https://www.last.fm/music/dj+samir/_/LUA+NA+PRA%C3%87A+(Ultra+Slowed)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5ff814d51b1883c9fe292a408903a233.jpg",
+        "name": "Mujhe Tumse Mohabbat Hai - Remix",
+        "artist": "Shreya Ghoshal",
+        "album": "Tumsa Nahin Dekha A Love Story",
+        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Mujhe+Tumse+Mohabbat+Hai+-+Remix",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3e480c6ebe340fbab4856e5a27124a91.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 18:01:00 -0000"
+        "played_at": "Fri, 25 Dec 2026 05:31:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-25T05:37:58.660516+00:00",
+    "synced_at": "2026-12-25T13:29:07.504237+00:00",
     "stats": {
       "movies_watched": 37,
       "shows_watched": 5,
@@ -1740,7 +1740,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-25T05:37:58.549887+00:00",
+    "synced_at": "2026-12-25T13:29:07.261762+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1776,7 +1776,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-25T05:37:58.977137+00:00",
+    "synced_at": "2026-12-25T13:29:07.896448+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1959,7 +1959,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-25T05:37:59.954263+00:00",
+    "synced_at": "2026-12-25T13:29:08.555384+00:00",
     "items": [
       {
         "category": "certification",
