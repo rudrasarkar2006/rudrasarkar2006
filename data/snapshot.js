@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-24T22:42:07.175126+00:00",
+    "synced_at": "2026-12-25T05:37:54.708887+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-24T13:38:51Z"
+        "pushed_at": "2026-12-24T22:42:14Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-24T22:42:07.500665+00:00",
+    "synced_at": "2026-12-25T05:37:54.936242+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,11 +984,29 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-24T22:42:09.484493+00:00",
+    "synced_at": "2026-12-25T05:37:56.482977+00:00",
     "stats": {
-      "playcount": 4904
+      "playcount": 4907
     },
     "tracks": [
+      {
+        "name": "Mujhe Tumse Mohabbat Hai - Remix",
+        "artist": "Shreya Ghoshal",
+        "album": "Tumsa Nahin Dekha A Love Story",
+        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Mujhe+Tumse+Mohabbat+Hai+-+Remix",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3e480c6ebe340fbab4856e5a27124a91.jpg",
+        "nowplaying": false,
+        "played_at": "Fri, 25 Dec 2026 05:31:00 -0000"
+      },
+      {
+        "name": "Lahore (From \"Lahore\")",
+        "artist": "Guru Randhawa",
+        "album": "High Rated Gabru - Guru Randhawa",
+        "url": "https://www.last.fm/music/Guru+Randhawa/_/Lahore+(From+%22Lahore%22)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7ccea8e0ec172913b9ee066db9ca8cf6.jpg",
+        "nowplaying": false,
+        "played_at": "Fri, 25 Dec 2026 05:28:00 -0000"
+      },
       {
         "name": "Tu Jaane Na",
         "artist": "Pritam, Atif Aslam",
@@ -1042,24 +1060,6 @@ window.__PORTFOLIO_DATA__ = {
         "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5ff814d51b1883c9fe292a408903a233.jpg",
         "nowplaying": false,
         "played_at": "Thu, 24 Dec 2026 18:01:00 -0000"
-      },
-      {
-        "name": "Funk Da Montanha (Super Slowed)",
-        "artist": "chipbagov",
-        "album": "Funk Da Montanha",
-        "url": "https://www.last.fm/music/chipbagov/_/Funk+Da+Montanha+(Super+Slowed)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5d7e8a628a2838e28f5dfa6b5ca64af6.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 18:00:00 -0000"
-      },
-      {
-        "name": "Dark Red (Funk Slowed)",
-        "artist": "ZMAJOR",
-        "album": "Dark Red (Funk)",
-        "url": "https://www.last.fm/music/ZMAJOR/_/Dark+Red+(Funk+Slowed)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/9d26a84aa956c3398c8c9f5ca8a9e4cc.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 24 Dec 2026 17:58:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-24T22:42:12.168481+00:00",
+    "synced_at": "2026-12-25T05:37:58.660516+00:00",
     "stats": {
       "movies_watched": 37,
       "shows_watched": 5,
@@ -1740,7 +1740,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-24T22:42:12.014057+00:00",
+    "synced_at": "2026-12-25T05:37:58.549887+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1776,7 +1776,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-24T22:42:12.937222+00:00",
+    "synced_at": "2026-12-25T05:37:58.977137+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1959,7 +1959,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-24T22:42:13.902505+00:00",
+    "synced_at": "2026-12-25T05:37:59.954263+00:00",
     "items": [
       {
         "category": "certification",

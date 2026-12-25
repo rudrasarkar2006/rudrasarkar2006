@@ -3,11 +3,29 @@
   "configured": true,
   "username": "rudrasarkar2006",
   "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-  "synced_at": "2026-12-24T22:42:09.484493+00:00",
+  "synced_at": "2026-12-25T05:37:56.482977+00:00",
   "stats": {
-    "playcount": 4904
+    "playcount": 4907
   },
   "tracks": [
+    {
+      "name": "Mujhe Tumse Mohabbat Hai - Remix",
+      "artist": "Shreya Ghoshal",
+      "album": "Tumsa Nahin Dekha A Love Story",
+      "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Mujhe+Tumse+Mohabbat+Hai+-+Remix",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3e480c6ebe340fbab4856e5a27124a91.jpg",
+      "nowplaying": false,
+      "played_at": "Fri, 25 Dec 2026 05:31:00 -0000"
+    },
+    {
+      "name": "Lahore (From \"Lahore\")",
+      "artist": "Guru Randhawa",
+      "album": "High Rated Gabru - Guru Randhawa",
+      "url": "https://www.last.fm/music/Guru+Randhawa/_/Lahore+(From+%22Lahore%22)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7ccea8e0ec172913b9ee066db9ca8cf6.jpg",
+      "nowplaying": false,
+      "played_at": "Fri, 25 Dec 2026 05:28:00 -0000"
+    },
     {
       "name": "Tu Jaane Na",
       "artist": "Pritam, Atif Aslam",
@@ -61,24 +79,6 @@
       "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5ff814d51b1883c9fe292a408903a233.jpg",
       "nowplaying": false,
       "played_at": "Thu, 24 Dec 2026 18:01:00 -0000"
-    },
-    {
-      "name": "Funk Da Montanha (Super Slowed)",
-      "artist": "chipbagov",
-      "album": "Funk Da Montanha",
-      "url": "https://www.last.fm/music/chipbagov/_/Funk+Da+Montanha+(Super+Slowed)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5d7e8a628a2838e28f5dfa6b5ca64af6.jpg",
-      "nowplaying": false,
-      "played_at": "Thu, 24 Dec 2026 18:00:00 -0000"
-    },
-    {
-      "name": "Dark Red (Funk Slowed)",
-      "artist": "ZMAJOR",
-      "album": "Dark Red (Funk)",
-      "url": "https://www.last.fm/music/ZMAJOR/_/Dark+Red+(Funk+Slowed)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/9d26a84aa956c3398c8c9f5ca8a9e4cc.jpg",
-      "nowplaying": false,
-      "played_at": "Thu, 24 Dec 2026 17:58:00 -0000"
     }
   ],
   "top_artists": []
