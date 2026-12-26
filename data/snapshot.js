@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-26T05:32:48.092118+00:00",
+    "synced_at": "2026-12-26T12:47:53.037760+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-25T22:41:50Z"
+        "pushed_at": "2026-12-26T05:32:55Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -732,6 +732,13 @@ window.__PORTFOLIO_DATA__ = {
     "events": [
       {
         "type": "IssueCommentEvent",
+        "repo": "grapedjuice/ytm-rs",
+        "repo_url": "https://github.com/grapedjuice/ytm-rs",
+        "summary": "IssueComment",
+        "created_at": "2026-12-26T08:45:08Z"
+      },
+      {
+        "type": "IssueCommentEvent",
         "repo": "EchoMusicApp/Echo-Music",
         "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
         "summary": "IssueComment",
@@ -792,13 +799,6 @@ window.__PORTFOLIO_DATA__ = {
         "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
         "summary": "Issues",
         "created_at": "2026-12-24T08:58:03Z"
-      },
-      {
-        "type": "WatchEvent",
-        "repo": "impin2rex/Laya",
-        "repo_url": "https://github.com/impin2rex/Laya",
-        "summary": "Starred repository",
-        "created_at": "2026-12-23T15:34:06Z"
       }
     ]
   },
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-26T05:32:48.431873+00:00",
+    "synced_at": "2026-12-26T12:47:53.353987+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-26T05:32:50.932310+00:00",
+    "synced_at": "2026-12-26T12:47:56.095787+00:00",
     "stats": {
-      "playcount": 4914
+      "playcount": 4923
     },
     "tracks": [
       {
-        "name": "Tera Mera Rishta - New Version (From \"Awarapan 2\")",
-        "artist": "Mithoon",
-        "album": "Awarapan 2 (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Mithoon/_/Tera+Mera+Rishta+-+New+Version+(From+%22Awarapan+2%22)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/d8ec387beb0d62280c7ae977481b7d10.png",
+        "name": "Tennu Le",
+        "artist": "Omer Inayat",
+        "album": "Jai Veeru",
+        "url": "https://www.last.fm/music/Omer+Inayat/_/Tennu+Le",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/a67efae8b1b7f5e7988e3bdf1c7acf8b.jpg",
         "nowplaying": false,
-        "played_at": "Fri, 25 Dec 2026 07:45:00 -0000"
+        "played_at": "Sat, 26 Dec 2026 10:52:00 -0000"
       },
       {
-        "name": "reha",
-        "artist": "Vanshh",
-        "album": "sabr",
-        "url": "https://www.last.fm/music/Vanshh/_/reha",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/08/fb/ef08fba7-55b8-ec9c-5803-26d495f9e665/8721093156987.jpg/300x300bb.jpg",
+        "name": "Bakhuda Tumhi Ho (Remix)",
+        "artist": "Pritam Chakraborty",
+        "album": "Kismat Konnection (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam+Chakraborty/_/Bakhuda+Tumhi+Ho+(Remix)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/c8/e4/03c8e4d9-d521-09b2-610f-1ea075e5cae2/8901854001989.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Fri, 25 Dec 2026 07:40:00 -0000"
+        "played_at": "Sat, 26 Dec 2026 10:46:00 -0000"
       },
       {
-        "name": "Ishq Tera Mera Rishta",
-        "artist": "Abuxar",
-        "album": "Ishq Tera Mera Rishta",
-        "url": "https://www.last.fm/music/Abuxar/_/Ishq+Tera+Mera+Rishta",
-        "image": "",
-        "nowplaying": false,
-        "played_at": "Fri, 25 Dec 2026 06:06:00 -0000"
-      },
-      {
-        "name": "Teri Jhuki Nazar (Film Version)",
+        "name": "Tujhe Sochta Hoon",
         "artist": "Pritam",
-        "album": "Murder 3 (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam/_/Teri+Jhuki+Nazar+(Film+Version)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/fea4a5a40b984e9dce00b17ba000d9dc.jpg",
+        "album": "Jannat 2 (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Tujhe+Sochta+Hoon",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/33b682d4467f44e392525907bb30decc.jpg",
         "nowplaying": false,
-        "played_at": "Fri, 25 Dec 2026 06:03:00 -0000"
+        "played_at": "Sat, 26 Dec 2026 10:42:00 -0000"
       },
       {
-        "name": "Bawra",
-        "artist": "Naalayak",
-        "album": "Naalayak EP",
-        "url": "https://www.last.fm/music/Naalayak/_/Bawra",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/e6462cfadc6ae6e66cb01c9f3b1d93d6.jpg",
-        "nowplaying": false,
-        "played_at": "Fri, 25 Dec 2026 06:00:00 -0000"
-      },
-      {
-        "name": "Alvida",
+        "name": "Mahiya",
         "artist": "Pritam",
-        "album": "Life In A Metro (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam/_/Alvida",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/f61ce0ccc8e30f3df63c9ece2ebf2102.jpg",
+        "album": "Awarapan (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Mahiya",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/495a689746ea924ecb19e18e88871e2d.jpg",
         "nowplaying": false,
-        "played_at": "Fri, 25 Dec 2026 05:55:00 -0000"
+        "played_at": "Sat, 26 Dec 2026 10:40:00 -0000"
       },
       {
-        "name": "Kaisey Jiyun",
-        "artist": "The Local train",
-        "album": "Aalas Ka Pedh",
-        "url": "https://www.last.fm/music/The+Local+train/_/Kaisey+Jiyun",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cef649ca67f9ec1fa02eeb3518cab9c9.gif",
+        "name": "Judai",
+        "artist": "Pritam",
+        "album": "Jannat (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Judai",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
         "nowplaying": false,
-        "played_at": "Fri, 25 Dec 2026 05:51:00 -0000"
+        "played_at": "Sat, 26 Dec 2026 10:35:00 -0000"
       },
       {
-        "name": "Mujhe Tumse Mohabbat Hai - Remix",
-        "artist": "Shreya Ghoshal",
-        "album": "Tumsa Nahin Dekha A Love Story",
-        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Mujhe+Tumse+Mohabbat+Hai+-+Remix",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3e480c6ebe340fbab4856e5a27124a91.jpg",
+        "name": "Imaginary",
+        "artist": "Imran Khan",
+        "album": "Imaginary",
+        "url": "https://www.last.fm/music/Imran+Khan/_/Imaginary",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7781c8e85a8cd5b885982dca8926a332.jpg",
         "nowplaying": false,
-        "played_at": "Fri, 25 Dec 2026 05:31:00 -0000"
+        "played_at": "Sat, 26 Dec 2026 07:01:00 -0000"
+      },
+      {
+        "name": "Teri Dulhan Sajaungi (From \"Barsaat\")",
+        "artist": "Alka Yagnik",
+        "album": "Teri Dulhan Sajaungi (From \"Barsaat\")",
+        "url": "https://www.last.fm/music/Alka+Yagnik/_/Teri+Dulhan+Sajaungi+(From+%22Barsaat%22)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/46/5a/c4465a14-e2a9-5c3a-6941-61e776f18c0b/191773221508.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 26 Dec 2026 06:22:00 -0000"
+      },
+      {
+        "name": "Jo Bhi Kasmein",
+        "artist": "Alka Yagnik",
+        "album": "RAAZ",
+        "url": "https://www.last.fm/music/Alka+Yagnik/_/Jo+Bhi+Kasmein",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/8ea912a930b35149904e7743e98e0e3f.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 26 Dec 2026 06:17:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,9 +1070,9 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-26T05:32:53.455359+00:00",
+    "synced_at": "2026-12-26T12:47:59.010496+00:00",
     "stats": {
-      "movies_watched": 37,
+      "movies_watched": 36,
       "shows_watched": 5,
       "rated_count": 29,
       "avg_rating": 8.3,
@@ -1080,6 +1080,19 @@ window.__PORTFOLIO_DATA__ = {
       "minutes": 0
     },
     "movies": [
+      {
+        "type": "movie",
+        "title": "Avengers: Age of Ultron",
+        "year": "2015",
+        "subtitle": "2015",
+        "rating": 9,
+        "rated_at": "2026-12-26T07:41:20.000Z",
+        "watched_at": "2026-12-26T07:41:00.000Z",
+        "activity_at": "2026-12-26T07:41:20.000Z",
+        "plays": 1,
+        "url": "https://trakt.tv/movies/avengers-age-of-ultron-2015",
+        "poster": "https://media.trakt.tv/movies/71938/medium/poster.webp"
+      },
       {
         "type": "movie",
         "title": "The Avengers",
@@ -1407,19 +1420,6 @@ window.__PORTFOLIO_DATA__ = {
       },
       {
         "type": "movie",
-        "title": "The Shawshank Redemption",
-        "year": "1994",
-        "subtitle": "1994",
-        "rating": 8,
-        "rated_at": "2026-09-08T15:42:33.000Z",
-        "watched_at": "",
-        "activity_at": "2026-09-08T15:42:33.000Z",
-        "plays": 0,
-        "url": "https://trakt.tv/movies/the-shawshank-redemption-1994",
-        "poster": "https://media.trakt.tv/movies/234/medium/poster.webp"
-      },
-      {
-        "type": "movie",
         "title": "Laila Majnu",
         "year": "2018",
         "subtitle": "2018",
@@ -1547,19 +1547,6 @@ window.__PORTFOLIO_DATA__ = {
         "plays": 1,
         "url": "https://trakt.tv/movies/vivah-2006",
         "poster": "https://media.trakt.tv/movies/21225/medium/poster.webp"
-      },
-      {
-        "type": "movie",
-        "title": "Avatar: The Way of Water",
-        "year": "2022",
-        "subtitle": "2022",
-        "rating": null,
-        "rated_at": "",
-        "watched_at": "2024-06-04T10:16:00.000Z",
-        "activity_at": "2024-06-04T10:16:00.000Z",
-        "plays": 1,
-        "url": "https://trakt.tv/movies/avatar-the-way-of-water-2022",
-        "poster": "https://media.trakt.tv/movies/56580/medium/poster.webp"
       }
     ],
     "shows": [
@@ -1630,6 +1617,19 @@ window.__PORTFOLIO_DATA__ = {
       }
     ],
     "history": [
+      {
+        "type": "movie",
+        "title": "Avengers: Age of Ultron",
+        "year": "2015",
+        "subtitle": "2015",
+        "rating": 9,
+        "rated_at": "2026-12-26T07:41:20.000Z",
+        "watched_at": "2026-12-26T07:41:00.000Z",
+        "activity_at": "2026-12-26T07:41:20.000Z",
+        "plays": 1,
+        "url": "https://trakt.tv/movies/avengers-age-of-ultron-2015",
+        "poster": "https://media.trakt.tv/movies/71938/medium/poster.webp"
+      },
       {
         "type": "movie",
         "title": "The Avengers",
@@ -1720,19 +1720,6 @@ window.__PORTFOLIO_DATA__ = {
         "plays": 1,
         "url": "https://trakt.tv/movies/veer-zaara-2004",
         "poster": "https://media.trakt.tv/movies/2498/medium/poster.webp"
-      },
-      {
-        "type": "movie",
-        "title": "Kaho Naa... Pyaar Hai",
-        "year": "2000",
-        "subtitle": "2000",
-        "rating": 8,
-        "rated_at": "2026-10-16T17:39:30.000Z",
-        "watched_at": "",
-        "activity_at": "2026-10-16T17:39:30.000Z",
-        "plays": 0,
-        "url": "https://trakt.tv/movies/kaho-naa-pyaar-hai-2000",
-        "poster": "https://media.trakt.tv/movies/10388/medium/poster.webp"
       }
     ]
   },
@@ -1740,7 +1727,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-26T05:32:53.103839+00:00",
+    "synced_at": "2026-12-26T12:47:58.458420+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1776,7 +1763,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-26T05:32:54.038969+00:00",
+    "synced_at": "2026-12-26T12:47:59.423199+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1959,7 +1946,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-26T05:32:54.836055+00:00",
+    "synced_at": "2026-12-26T12:48:00.429641+00:00",
     "items": [
       {
         "category": "certification",

@@ -4,9 +4,9 @@
   "username": "rudrasarkar2006",
   "profile_url": "https://trakt.tv/users/rudrasarkar2006",
   "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-  "synced_at": "2026-12-26T05:32:53.455359+00:00",
+  "synced_at": "2026-12-26T12:47:59.010496+00:00",
   "stats": {
-    "movies_watched": 37,
+    "movies_watched": 36,
     "shows_watched": 5,
     "rated_count": 29,
     "avg_rating": 8.3,
@@ -14,6 +14,19 @@
     "minutes": 0
   },
   "movies": [
+    {
+      "type": "movie",
+      "title": "Avengers: Age of Ultron",
+      "year": "2015",
+      "subtitle": "2015",
+      "rating": 9,
+      "rated_at": "2026-12-26T07:41:20.000Z",
+      "watched_at": "2026-12-26T07:41:00.000Z",
+      "activity_at": "2026-12-26T07:41:20.000Z",
+      "plays": 1,
+      "url": "https://trakt.tv/movies/avengers-age-of-ultron-2015",
+      "poster": "https://media.trakt.tv/movies/71938/medium/poster.webp"
+    },
     {
       "type": "movie",
       "title": "The Avengers",
@@ -341,19 +354,6 @@
     },
     {
       "type": "movie",
-      "title": "The Shawshank Redemption",
-      "year": "1994",
-      "subtitle": "1994",
-      "rating": 8,
-      "rated_at": "2026-09-08T15:42:33.000Z",
-      "watched_at": "",
-      "activity_at": "2026-09-08T15:42:33.000Z",
-      "plays": 0,
-      "url": "https://trakt.tv/movies/the-shawshank-redemption-1994",
-      "poster": "https://media.trakt.tv/movies/234/medium/poster.webp"
-    },
-    {
-      "type": "movie",
       "title": "Laila Majnu",
       "year": "2018",
       "subtitle": "2018",
@@ -481,19 +481,6 @@
       "plays": 1,
       "url": "https://trakt.tv/movies/vivah-2006",
       "poster": "https://media.trakt.tv/movies/21225/medium/poster.webp"
-    },
-    {
-      "type": "movie",
-      "title": "Avatar: The Way of Water",
-      "year": "2022",
-      "subtitle": "2022",
-      "rating": null,
-      "rated_at": "",
-      "watched_at": "2024-06-04T10:16:00.000Z",
-      "activity_at": "2024-06-04T10:16:00.000Z",
-      "plays": 1,
-      "url": "https://trakt.tv/movies/avatar-the-way-of-water-2022",
-      "poster": "https://media.trakt.tv/movies/56580/medium/poster.webp"
     }
   ],
   "shows": [
@@ -564,6 +551,19 @@
     }
   ],
   "history": [
+    {
+      "type": "movie",
+      "title": "Avengers: Age of Ultron",
+      "year": "2015",
+      "subtitle": "2015",
+      "rating": 9,
+      "rated_at": "2026-12-26T07:41:20.000Z",
+      "watched_at": "2026-12-26T07:41:00.000Z",
+      "activity_at": "2026-12-26T07:41:20.000Z",
+      "plays": 1,
+      "url": "https://trakt.tv/movies/avengers-age-of-ultron-2015",
+      "poster": "https://media.trakt.tv/movies/71938/medium/poster.webp"
+    },
     {
       "type": "movie",
       "title": "The Avengers",
@@ -654,19 +654,6 @@
       "plays": 1,
       "url": "https://trakt.tv/movies/veer-zaara-2004",
       "poster": "https://media.trakt.tv/movies/2498/medium/poster.webp"
-    },
-    {
-      "type": "movie",
-      "title": "Kaho Naa... Pyaar Hai",
-      "year": "2000",
-      "subtitle": "2000",
-      "rating": 8,
-      "rated_at": "2026-10-16T17:39:30.000Z",
-      "watched_at": "",
-      "activity_at": "2026-10-16T17:39:30.000Z",
-      "plays": 0,
-      "url": "https://trakt.tv/movies/kaho-naa-pyaar-hai-2000",
-      "poster": "https://media.trakt.tv/movies/10388/medium/poster.webp"
     }
   ]
 }
