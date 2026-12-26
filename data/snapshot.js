@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-26T12:47:53.037760+00:00",
+    "synced_at": "2026-12-26T21:38:07.750169+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-26T05:32:55Z"
+        "pushed_at": "2026-12-26T12:48:01Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-26T12:47:53.353987+00:00",
+    "synced_at": "2026-12-26T21:38:08.072834+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-26T12:47:56.095787+00:00",
+    "synced_at": "2026-12-26T21:38:11.606950+00:00",
     "stats": {
-      "playcount": 4923
+      "playcount": 4945
     },
     "tracks": [
       {
-        "name": "Tennu Le",
-        "artist": "Omer Inayat",
-        "album": "Jai Veeru",
-        "url": "https://www.last.fm/music/Omer+Inayat/_/Tennu+Le",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/a67efae8b1b7f5e7988e3bdf1c7acf8b.jpg",
+        "name": "Tomake",
+        "artist": "Arindom",
+        "album": "Best of Arindom",
+        "url": "https://www.last.fm/music/Arindom/_/Tomake",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/dc6657177fec116da4a7f486b0da6af6.jpg",
         "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 10:52:00 -0000"
+        "played_at": "Sat, 26 Dec 2026 18:13:00 -0000"
       },
       {
-        "name": "Bakhuda Tumhi Ho (Remix)",
-        "artist": "Pritam Chakraborty",
-        "album": "Kismat Konnection (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam+Chakraborty/_/Bakhuda+Tumhi+Ho+(Remix)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/c8/e4/03c8e4d9-d521-09b2-610f-1ea075e5cae2/8901854001989.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 10:46:00 -0000"
-      },
-      {
-        "name": "Tujhe Sochta Hoon",
+        "name": "Bheegi Bheegi",
         "artist": "Pritam",
-        "album": "Jannat 2 (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam/_/Tujhe+Sochta+Hoon",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/33b682d4467f44e392525907bb30decc.jpg",
+        "album": "Gangster (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Bheegi+Bheegi",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/1bb86535818be05b6ee0115229547b6b.jpg",
         "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 10:42:00 -0000"
+        "played_at": "Sat, 26 Dec 2026 18:03:00 -0000"
       },
       {
-        "name": "Mahiya",
-        "artist": "Pritam",
-        "album": "Awarapan (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam/_/Mahiya",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/495a689746ea924ecb19e18e88871e2d.jpg",
+        "name": "Aaina Mon Bhanga",
+        "artist": "Zubeen Garg",
+        "album": "Bolo Na Tumi Amar",
+        "url": "https://www.last.fm/music/Zubeen+Garg/_/Aaina+Mon+Bhanga",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/0b/c5/df0bc5d9-e5e2-ac21-930e-715a080544b7/1941570503333.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 10:40:00 -0000"
+        "played_at": "Sat, 26 Dec 2026 17:59:00 -0000"
       },
       {
-        "name": "Judai",
-        "artist": "Pritam",
-        "album": "Jannat (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam/_/Judai",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
+        "name": "Janam Janam",
+        "artist": "Arijit Singh",
+        "album": "Desi Style Mix",
+        "url": "https://www.last.fm/music/Arijit+Singh/_/Janam+Janam",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/c8/ee/ddc8ee1d-baeb-0c8b-383f-1eb21bd172c2/886445593280.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 10:35:00 -0000"
+        "played_at": "Sat, 26 Dec 2026 17:48:00 -0000"
       },
       {
-        "name": "Imaginary",
-        "artist": "Imran Khan",
-        "album": "Imaginary",
-        "url": "https://www.last.fm/music/Imran+Khan/_/Imaginary",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7781c8e85a8cd5b885982dca8926a332.jpg",
+        "name": "Saiyaara (Movie: Saiyaara)",
+        "artist": "Faheem Abdullah",
+        "album": "SAIYAARA",
+        "url": "https://www.last.fm/music/Faheem+Abdullah/_/Saiyaara+(Movie:+Saiyaara)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cba4f70093dfb2141176c14347f86d34.jpg",
         "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 07:01:00 -0000"
+        "played_at": "Sat, 26 Dec 2026 17:42:00 -0000"
       },
       {
-        "name": "Teri Dulhan Sajaungi (From \"Barsaat\")",
-        "artist": "Alka Yagnik",
-        "album": "Teri Dulhan Sajaungi (From \"Barsaat\")",
-        "url": "https://www.last.fm/music/Alka+Yagnik/_/Teri+Dulhan+Sajaungi+(From+%22Barsaat%22)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/46/5a/c4465a14-e2a9-5c3a-6941-61e776f18c0b/191773221508.jpg/300x300bb.jpg",
+        "name": "Sharata Din",
+        "artist": "Arijit Singh , Anwesha Dutta Gupta",
+        "album": "Yoddha (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Arijit+Singh+,+Anwesha+Dutta+Gupta/_/Sharata+Din",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/7d/94/4a7d9436-49db-db3d-c62f-0c7fb77cd764/840123901828.png/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 06:22:00 -0000"
+        "played_at": "Sat, 26 Dec 2026 17:39:00 -0000"
       },
       {
-        "name": "Jo Bhi Kasmein",
-        "artist": "Alka Yagnik",
-        "album": "RAAZ",
-        "url": "https://www.last.fm/music/Alka+Yagnik/_/Jo+Bhi+Kasmein",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/8ea912a930b35149904e7743e98e0e3f.jpg",
+        "name": "Teri Meri Kahaani",
+        "artist": "Arijit Singh",
+        "album": "Gabbar Is Back (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Arijit+Singh/_/Teri+Meri+Kahaani",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/fa15d9cacb65d925843bd50be7a5725c.jpg",
         "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 06:17:00 -0000"
+        "played_at": "Sat, 26 Dec 2026 17:34:00 -0000"
+      },
+      {
+        "name": "Swapno Nil (Original)",
+        "artist": "Jeet Gannguli",
+        "album": "Poran Jaye Joliya Re (Original Motion Picture Soundtrack) (ORIGINAL)",
+        "url": "https://www.last.fm/music/Jeet+Gannguli/_/Swapno+Nil+(Original)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/28/3c/68/283c6855-20c4-7755-63e0-d9c4bf0a71d0/840123902146.png/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 26 Dec 2026 17:31:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-26T12:47:59.010496+00:00",
+    "synced_at": "2026-12-26T21:38:15.417222+00:00",
     "stats": {
       "movies_watched": 36,
       "shows_watched": 5,
@@ -1727,7 +1727,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-26T12:47:58.458420+00:00",
+    "synced_at": "2026-12-26T21:38:14.693224+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1763,7 +1763,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-26T12:47:59.423199+00:00",
+    "synced_at": "2026-12-26T21:38:15.870652+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1946,7 +1946,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-26T12:48:00.429641+00:00",
+    "synced_at": "2026-12-26T21:38:16.591084+00:00",
     "items": [
       {
         "category": "certification",
