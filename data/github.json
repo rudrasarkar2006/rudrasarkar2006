@@ -1,7 +1,7 @@
 {
   "source": "github",
   "configured": true,
-  "synced_at": "2026-12-26T21:38:07.750169+00:00",
+  "synced_at": "2026-12-27T05:22:55.815829+00:00",
   "profile": {
     "login": "rudrasarkar2006",
     "name": "Rudra Sarkar Surja",
@@ -98,7 +98,7 @@
       "forks_count": 0,
       "fork": false,
       "updated_at": "2026-12-17T10:43:03Z",
-      "pushed_at": "2026-12-26T12:48:01Z"
+      "pushed_at": "2026-12-26T21:38:17Z"
     },
     {
       "name": "RFID-Keypad-Smart-Door-Lock",
@@ -729,8 +729,8 @@
   "events": [
     {
       "type": "IssueCommentEvent",
-      "repo": "grapedjuice/ytm-rs",
-      "repo_url": "https://github.com/grapedjuice/ytm-rs",
+      "repo": "grapedjuice/aeri",
+      "repo_url": "https://github.com/grapedjuice/aeri",
       "summary": "IssueComment",
       "created_at": "2026-12-26T08:45:08Z"
     },
