@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-27T12:58:31.175386+00:00",
+    "synced_at": "2026-12-27T22:03:00.533735+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-27T05:23:03Z"
+        "pushed_at": "2026-12-27T12:58:38Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-27T12:58:31.708840+00:00",
+    "synced_at": "2026-12-27T22:03:00.869122+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-27T12:58:34.322207+00:00",
+    "synced_at": "2026-12-27T22:03:03.812673+00:00",
     "stats": {
-      "playcount": 4960
+      "playcount": 4981
     },
     "tracks": [
       {
-        "name": "Amplifier",
-        "artist": "Imran Khan",
-        "album": "Unforgettable",
-        "url": "https://www.last.fm/music/Imran+Khan/_/Amplifier",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/847c1748df0a47c99973bf6aee1e1561.jpg",
+        "name": "Tera Mera Rishta (Mashup - Old And New)",
+        "artist": "Emrose PERCUSSION",
+        "album": "Tera Mera Rishta (Mashup - Old And New)",
+        "url": "https://www.last.fm/music/Emrose+PERCUSSION/_/Tera+Mera+Rishta+(Mashup+-+Old+And+New)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/9b/4e/099b4ee4-f103-f568-e9a3-a084a7064402/797201543893.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 27 Dec 2026 10:29:00 -0000"
+        "played_at": "Sun, 27 Dec 2026 18:14:00 -0000"
       },
       {
-        "name": "Teri Yaadon Mein",
-        "artist": "K.K.",
-        "album": "The Killer",
-        "url": "https://www.last.fm/music/K.K./_/Teri+Yaadon+Mein",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/ae/03/5f/ae035ff8-6527-6ed0-160c-5a32033f3be4/8902894601504_cover.jpg/300x300bb.jpg",
+        "name": "reha",
+        "artist": "Vanshh",
+        "album": "sabr",
+        "url": "https://www.last.fm/music/Vanshh/_/reha",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/08/fb/ef08fba7-55b8-ec9c-5803-26d495f9e665/8721093156987.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 27 Dec 2026 10:14:00 -0000"
+        "played_at": "Sun, 27 Dec 2026 18:11:00 -0000"
       },
       {
-        "name": "Yeh Meri Zindagi (feat. Roxen)",
-        "artist": "Mustafa Zahid",
-        "album": "Yeh Meri Zindagi",
-        "url": "https://www.last.fm/music/Mustafa+Zahid/_/Yeh+Meri+Zindagi+(feat.+Roxen)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/300x300bb.jpg",
+        "name": "Interlinked (Slowed)",
+        "artist": "Lonely Lies",
+        "album": "Interlinked (Slowed)",
+        "url": "https://www.last.fm/music/Lonely+Lies/_/Interlinked+(Slowed)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/5b/f3/1b5bf309-226c-d3ae-3e1d-e3df4ef0e86c/7316475727025.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 27 Dec 2026 10:08:00 -0000"
+        "played_at": "Sun, 27 Dec 2026 18:08:00 -0000"
       },
       {
-        "name": "Haan Tu Hain",
-        "artist": "Pritam",
-        "album": "Jannat (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam/_/Haan+Tu+Hain",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
+        "name": "DADDY MUMMY",
+        "artist": "DEVI SRI PRASAD (DSP)",
+        "album": "Bhaag Johnny",
+        "url": "https://www.last.fm/music/DEVI+SRI+PRASAD+(DSP)/_/DADDY+MUMMY",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fb/2f/b5/fb2fb532-a775-5316-3703-b4e2db7e36fc/8904337274320.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 27 Dec 2026 06:22:00 -0000"
+        "played_at": "Sun, 27 Dec 2026 15:25:00 -0000"
       },
       {
-        "name": "Zara Sa",
-        "artist": "Pritam",
-        "album": "Jannat (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam/_/Zara+Sa",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
+        "name": "Tomar Dyakha Naai",
+        "artist": "Arijit Singh",
+        "album": "Best of Arindom",
+        "url": "https://www.last.fm/music/Arijit+Singh/_/Tomar+Dyakha+Naai",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/b9952c021a51b010bc1c54b12eaaf3ad.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 27 Dec 2026 06:19:00 -0000"
+        "played_at": "Sun, 27 Dec 2026 15:21:00 -0000"
       },
       {
-        "name": "Hua Hain Aaj Pehli Baar (From \"Sanam Re\") (feat. Armaan Malik & Palak Muchhal)",
-        "artist": "Amaal Mallik",
-        "album": "2016 Shining Star - Palak Muchhal",
-        "url": "https://www.last.fm/music/Amaal+Mallik/_/Hua+Hain+Aaj+Pehli+Baar+(From+%22Sanam+Re%22)+(feat.+Armaan+Malik+&+Palak+Muchhal)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/87/b4/b2/87b4b23a-9b5b-33eb-a2b5-09107456c36a/8903431634276_cover.jpg/300x300bb.jpg",
+        "name": "Bakhuda Tumhi Ho",
+        "artist": "Pritam Chakraborty",
+        "album": "Kismat Konnection (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam+Chakraborty/_/Bakhuda+Tumhi+Ho",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/c8/e4/03c8e4d9-d521-09b2-610f-1ea075e5cae2/8901854001989.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 27 Dec 2026 06:16:00 -0000"
+        "played_at": "Sun, 27 Dec 2026 15:16:00 -0000"
       },
       {
-        "name": "Hum Jee Lenge (Rock Version)",
-        "artist": "Roxen Band",
-        "album": "Murder 3 (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Roxen+Band/_/Hum+Jee+Lenge+(Rock+Version)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/d99803ed96ad28a0ce9239f4f3f45e41.jpg",
+        "name": "Chand Sifarish",
+        "artist": "Shaan",
+        "album": "Fanaa",
+        "url": "https://www.last.fm/music/Shaan/_/Chand+Sifarish",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3e9c783640ba833fdae5ed00c4043150.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 27 Dec 2026 06:13:00 -0000"
+        "played_at": "Sun, 27 Dec 2026 15:12:00 -0000"
       },
       {
-        "name": "Sun Saathiya",
-        "artist": "Priya Saraiya",
-        "album": "ABCD 2",
-        "url": "https://www.last.fm/music/Priya+Saraiya/_/Sun+Saathiya",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7c8a5b209193751a4f3c05a36c03c5dd.jpg",
+        "name": "Tera Ghata",
+        "artist": "Gajendra Verma",
+        "album": "Tera Ghata",
+        "url": "https://www.last.fm/music/Gajendra+Verma/_/Tera+Ghata",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/499eb0258628efd6c42b5f88ff3e052b.jpg",
         "nowplaying": false,
-        "played_at": "Sun, 27 Dec 2026 06:09:00 -0000"
+        "played_at": "Sun, 27 Dec 2026 15:06:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-27T12:58:36.904091+00:00",
+    "synced_at": "2026-12-27T22:03:08.346519+00:00",
     "stats": {
       "movies_watched": 37,
       "shows_watched": 5,
@@ -1740,7 +1740,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-27T12:58:36.423545+00:00",
+    "synced_at": "2026-12-27T22:03:07.987678+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1776,7 +1776,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-27T12:58:37.366551+00:00",
+    "synced_at": "2026-12-27T22:03:08.833617+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1959,7 +1959,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-27T12:58:38.017487+00:00",
+    "synced_at": "2026-12-27T22:03:09.725589+00:00",
     "items": [
       {
         "category": "certification",
