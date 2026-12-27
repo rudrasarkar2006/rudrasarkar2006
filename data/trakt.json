@@ -4,9 +4,9 @@
   "username": "rudrasarkar2006",
   "profile_url": "https://trakt.tv/users/rudrasarkar2006",
   "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-  "synced_at": "2026-12-27T05:23:01.415541+00:00",
+  "synced_at": "2026-12-27T12:58:36.904091+00:00",
   "stats": {
-    "movies_watched": 36,
+    "movies_watched": 37,
     "shows_watched": 5,
     "rated_count": 29,
     "avg_rating": 8.3,
@@ -14,6 +14,19 @@
     "minutes": 0
   },
   "movies": [
+    {
+      "type": "movie",
+      "title": "Ant-Man",
+      "year": "2015",
+      "subtitle": "2015",
+      "rating": 8,
+      "rated_at": "2026-12-27T09:16:45.000Z",
+      "watched_at": "2026-12-27T09:16:00.000Z",
+      "activity_at": "2026-12-27T09:16:45.000Z",
+      "plays": 1,
+      "url": "https://trakt.tv/movies/ant-man-2015",
+      "poster": "https://media.trakt.tv/movies/73582/medium/poster.webp"
+    },
     {
       "type": "movie",
       "title": "Avengers: Age of Ultron",
@@ -341,19 +354,6 @@
     },
     {
       "type": "movie",
-      "title": "Bodyguard",
-      "year": "2011",
-      "subtitle": "2011",
-      "rating": 9,
-      "rated_at": "2026-09-08T15:53:47.000Z",
-      "watched_at": "2026-07-31T21:08:00.000Z",
-      "activity_at": "2026-09-08T15:53:47.000Z",
-      "plays": 1,
-      "url": "https://trakt.tv/movies/bodyguard-2011",
-      "poster": "https://media.trakt.tv/movies/54078/medium/poster.webp"
-    },
-    {
-      "type": "movie",
       "title": "Laila Majnu",
       "year": "2018",
       "subtitle": "2018",
@@ -390,6 +390,19 @@
       "plays": 1,
       "url": "https://trakt.tv/movies/interstellar-2014",
       "poster": "https://media.trakt.tv/movies/102156/medium/poster.webp"
+    },
+    {
+      "type": "movie",
+      "title": "Bodyguard",
+      "year": "2011",
+      "subtitle": "2011",
+      "rating": null,
+      "rated_at": "",
+      "watched_at": "2026-07-31T21:08:00.000Z",
+      "activity_at": "2026-07-31T21:08:00.000Z",
+      "plays": 1,
+      "url": "https://trakt.tv/movies/bodyguard-2011",
+      "poster": "https://media.trakt.tv/movies/54078/medium/poster.webp"
     },
     {
       "type": "movie",
@@ -478,7 +491,7 @@
       "rated_at": "",
       "watched_at": "2024-08-22T10:16:00.000Z",
       "activity_at": "2024-08-22T10:16:00.000Z",
-      "plays": 1,
+      "plays": 0,
       "url": "https://trakt.tv/movies/vivah-2006",
       "poster": "https://media.trakt.tv/movies/21225/medium/poster.webp"
     }
@@ -551,6 +564,19 @@
     }
   ],
   "history": [
+    {
+      "type": "movie",
+      "title": "Ant-Man",
+      "year": "2015",
+      "subtitle": "2015",
+      "rating": 8,
+      "rated_at": "2026-12-27T09:16:45.000Z",
+      "watched_at": "2026-12-27T09:16:00.000Z",
+      "activity_at": "2026-12-27T09:16:45.000Z",
+      "plays": 1,
+      "url": "https://trakt.tv/movies/ant-man-2015",
+      "poster": "https://media.trakt.tv/movies/73582/medium/poster.webp"
+    },
     {
       "type": "movie",
       "title": "Avengers: Age of Ultron",
@@ -641,19 +667,6 @@
       "plays": 1,
       "url": "https://trakt.tv/movies/om-shanti-om-2007",
       "poster": "https://media.trakt.tv/movies/4046/medium/poster.webp"
-    },
-    {
-      "type": "movie",
-      "title": "Veer-Zaara",
-      "year": "2004",
-      "subtitle": "2004",
-      "rating": 10,
-      "rated_at": "2026-10-28T17:14:18.000Z",
-      "watched_at": "2026-10-28T17:14:00.000Z",
-      "activity_at": "2026-10-28T17:14:18.000Z",
-      "plays": 1,
-      "url": "https://trakt.tv/movies/veer-zaara-2004",
-      "poster": "https://media.trakt.tv/movies/2498/medium/poster.webp"
     }
   ]
 }

@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-27T05:22:55.815829+00:00",
+    "synced_at": "2026-12-27T12:58:31.175386+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-26T21:38:17Z"
+        "pushed_at": "2026-12-27T05:23:03Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-27T05:22:56.127601+00:00",
+    "synced_at": "2026-12-27T12:58:31.708840+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-27T05:22:59.416966+00:00",
+    "synced_at": "2026-12-27T12:58:34.322207+00:00",
     "stats": {
-      "playcount": 4945
+      "playcount": 4960
     },
     "tracks": [
       {
-        "name": "Tomake",
-        "artist": "Arindom",
-        "album": "Best of Arindom",
-        "url": "https://www.last.fm/music/Arindom/_/Tomake",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/dc6657177fec116da4a7f486b0da6af6.jpg",
+        "name": "Amplifier",
+        "artist": "Imran Khan",
+        "album": "Unforgettable",
+        "url": "https://www.last.fm/music/Imran+Khan/_/Amplifier",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/847c1748df0a47c99973bf6aee1e1561.jpg",
         "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 18:13:00 -0000"
+        "played_at": "Sun, 27 Dec 2026 10:29:00 -0000"
       },
       {
-        "name": "Bheegi Bheegi",
+        "name": "Teri Yaadon Mein",
+        "artist": "K.K.",
+        "album": "The Killer",
+        "url": "https://www.last.fm/music/K.K./_/Teri+Yaadon+Mein",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/ae/03/5f/ae035ff8-6527-6ed0-160c-5a32033f3be4/8902894601504_cover.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sun, 27 Dec 2026 10:14:00 -0000"
+      },
+      {
+        "name": "Yeh Meri Zindagi (feat. Roxen)",
+        "artist": "Mustafa Zahid",
+        "album": "Yeh Meri Zindagi",
+        "url": "https://www.last.fm/music/Mustafa+Zahid/_/Yeh+Meri+Zindagi+(feat.+Roxen)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sun, 27 Dec 2026 10:08:00 -0000"
+      },
+      {
+        "name": "Haan Tu Hain",
         "artist": "Pritam",
-        "album": "Gangster (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam/_/Bheegi+Bheegi",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/1bb86535818be05b6ee0115229547b6b.jpg",
+        "album": "Jannat (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Haan+Tu+Hain",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
         "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 18:03:00 -0000"
+        "played_at": "Sun, 27 Dec 2026 06:22:00 -0000"
       },
       {
-        "name": "Aaina Mon Bhanga",
-        "artist": "Zubeen Garg",
-        "album": "Bolo Na Tumi Amar",
-        "url": "https://www.last.fm/music/Zubeen+Garg/_/Aaina+Mon+Bhanga",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/0b/c5/df0bc5d9-e5e2-ac21-930e-715a080544b7/1941570503333.jpg/300x300bb.jpg",
+        "name": "Zara Sa",
+        "artist": "Pritam",
+        "album": "Jannat (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Zara+Sa",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
         "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 17:59:00 -0000"
+        "played_at": "Sun, 27 Dec 2026 06:19:00 -0000"
       },
       {
-        "name": "Janam Janam",
-        "artist": "Arijit Singh",
-        "album": "Desi Style Mix",
-        "url": "https://www.last.fm/music/Arijit+Singh/_/Janam+Janam",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/c8/ee/ddc8ee1d-baeb-0c8b-383f-1eb21bd172c2/886445593280.jpg/300x300bb.jpg",
+        "name": "Hua Hain Aaj Pehli Baar (From \"Sanam Re\") (feat. Armaan Malik & Palak Muchhal)",
+        "artist": "Amaal Mallik",
+        "album": "2016 Shining Star - Palak Muchhal",
+        "url": "https://www.last.fm/music/Amaal+Mallik/_/Hua+Hain+Aaj+Pehli+Baar+(From+%22Sanam+Re%22)+(feat.+Armaan+Malik+&+Palak+Muchhal)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/87/b4/b2/87b4b23a-9b5b-33eb-a2b5-09107456c36a/8903431634276_cover.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 17:48:00 -0000"
+        "played_at": "Sun, 27 Dec 2026 06:16:00 -0000"
       },
       {
-        "name": "Saiyaara (Movie: Saiyaara)",
-        "artist": "Faheem Abdullah",
-        "album": "SAIYAARA",
-        "url": "https://www.last.fm/music/Faheem+Abdullah/_/Saiyaara+(Movie:+Saiyaara)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cba4f70093dfb2141176c14347f86d34.jpg",
+        "name": "Hum Jee Lenge (Rock Version)",
+        "artist": "Roxen Band",
+        "album": "Murder 3 (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Roxen+Band/_/Hum+Jee+Lenge+(Rock+Version)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/d99803ed96ad28a0ce9239f4f3f45e41.jpg",
         "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 17:42:00 -0000"
+        "played_at": "Sun, 27 Dec 2026 06:13:00 -0000"
       },
       {
-        "name": "Sharata Din",
-        "artist": "Arijit Singh , Anwesha Dutta Gupta",
-        "album": "Yoddha (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Arijit+Singh+,+Anwesha+Dutta+Gupta/_/Sharata+Din",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/7d/94/4a7d9436-49db-db3d-c62f-0c7fb77cd764/840123901828.png/300x300bb.jpg",
+        "name": "Sun Saathiya",
+        "artist": "Priya Saraiya",
+        "album": "ABCD 2",
+        "url": "https://www.last.fm/music/Priya+Saraiya/_/Sun+Saathiya",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7c8a5b209193751a4f3c05a36c03c5dd.jpg",
         "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 17:39:00 -0000"
-      },
-      {
-        "name": "Teri Meri Kahaani",
-        "artist": "Arijit Singh",
-        "album": "Gabbar Is Back (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Arijit+Singh/_/Teri+Meri+Kahaani",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/fa15d9cacb65d925843bd50be7a5725c.jpg",
-        "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 17:34:00 -0000"
-      },
-      {
-        "name": "Swapno Nil (Original)",
-        "artist": "Jeet Gannguli",
-        "album": "Poran Jaye Joliya Re (Original Motion Picture Soundtrack) (ORIGINAL)",
-        "url": "https://www.last.fm/music/Jeet+Gannguli/_/Swapno+Nil+(Original)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/28/3c/68/283c6855-20c4-7755-63e0-d9c4bf0a71d0/840123902146.png/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Sat, 26 Dec 2026 17:31:00 -0000"
+        "played_at": "Sun, 27 Dec 2026 06:09:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,9 +1070,9 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-27T05:23:01.415541+00:00",
+    "synced_at": "2026-12-27T12:58:36.904091+00:00",
     "stats": {
-      "movies_watched": 36,
+      "movies_watched": 37,
       "shows_watched": 5,
       "rated_count": 29,
       "avg_rating": 8.3,
@@ -1080,6 +1080,19 @@ window.__PORTFOLIO_DATA__ = {
       "minutes": 0
     },
     "movies": [
+      {
+        "type": "movie",
+        "title": "Ant-Man",
+        "year": "2015",
+        "subtitle": "2015",
+        "rating": 8,
+        "rated_at": "2026-12-27T09:16:45.000Z",
+        "watched_at": "2026-12-27T09:16:00.000Z",
+        "activity_at": "2026-12-27T09:16:45.000Z",
+        "plays": 1,
+        "url": "https://trakt.tv/movies/ant-man-2015",
+        "poster": "https://media.trakt.tv/movies/73582/medium/poster.webp"
+      },
       {
         "type": "movie",
         "title": "Avengers: Age of Ultron",
@@ -1407,19 +1420,6 @@ window.__PORTFOLIO_DATA__ = {
       },
       {
         "type": "movie",
-        "title": "Bodyguard",
-        "year": "2011",
-        "subtitle": "2011",
-        "rating": 9,
-        "rated_at": "2026-09-08T15:53:47.000Z",
-        "watched_at": "2026-07-31T21:08:00.000Z",
-        "activity_at": "2026-09-08T15:53:47.000Z",
-        "plays": 1,
-        "url": "https://trakt.tv/movies/bodyguard-2011",
-        "poster": "https://media.trakt.tv/movies/54078/medium/poster.webp"
-      },
-      {
-        "type": "movie",
         "title": "Laila Majnu",
         "year": "2018",
         "subtitle": "2018",
@@ -1456,6 +1456,19 @@ window.__PORTFOLIO_DATA__ = {
         "plays": 1,
         "url": "https://trakt.tv/movies/interstellar-2014",
         "poster": "https://media.trakt.tv/movies/102156/medium/poster.webp"
+      },
+      {
+        "type": "movie",
+        "title": "Bodyguard",
+        "year": "2011",
+        "subtitle": "2011",
+        "rating": null,
+        "rated_at": "",
+        "watched_at": "2026-07-31T21:08:00.000Z",
+        "activity_at": "2026-07-31T21:08:00.000Z",
+        "plays": 1,
+        "url": "https://trakt.tv/movies/bodyguard-2011",
+        "poster": "https://media.trakt.tv/movies/54078/medium/poster.webp"
       },
       {
         "type": "movie",
@@ -1544,7 +1557,7 @@ window.__PORTFOLIO_DATA__ = {
         "rated_at": "",
         "watched_at": "2024-08-22T10:16:00.000Z",
         "activity_at": "2024-08-22T10:16:00.000Z",
-        "plays": 1,
+        "plays": 0,
         "url": "https://trakt.tv/movies/vivah-2006",
         "poster": "https://media.trakt.tv/movies/21225/medium/poster.webp"
       }
@@ -1617,6 +1630,19 @@ window.__PORTFOLIO_DATA__ = {
       }
     ],
     "history": [
+      {
+        "type": "movie",
+        "title": "Ant-Man",
+        "year": "2015",
+        "subtitle": "2015",
+        "rating": 8,
+        "rated_at": "2026-12-27T09:16:45.000Z",
+        "watched_at": "2026-12-27T09:16:00.000Z",
+        "activity_at": "2026-12-27T09:16:45.000Z",
+        "plays": 1,
+        "url": "https://trakt.tv/movies/ant-man-2015",
+        "poster": "https://media.trakt.tv/movies/73582/medium/poster.webp"
+      },
       {
         "type": "movie",
         "title": "Avengers: Age of Ultron",
@@ -1707,19 +1733,6 @@ window.__PORTFOLIO_DATA__ = {
         "plays": 1,
         "url": "https://trakt.tv/movies/om-shanti-om-2007",
         "poster": "https://media.trakt.tv/movies/4046/medium/poster.webp"
-      },
-      {
-        "type": "movie",
-        "title": "Veer-Zaara",
-        "year": "2004",
-        "subtitle": "2004",
-        "rating": 10,
-        "rated_at": "2026-10-28T17:14:18.000Z",
-        "watched_at": "2026-10-28T17:14:00.000Z",
-        "activity_at": "2026-10-28T17:14:18.000Z",
-        "plays": 1,
-        "url": "https://trakt.tv/movies/veer-zaara-2004",
-        "poster": "https://media.trakt.tv/movies/2498/medium/poster.webp"
       }
     ]
   },
@@ -1727,7 +1740,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-27T05:23:01.245310+00:00",
+    "synced_at": "2026-12-27T12:58:36.423545+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1763,7 +1776,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-27T05:23:01.923778+00:00",
+    "synced_at": "2026-12-27T12:58:37.366551+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1946,7 +1959,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-27T05:23:02.761997+00:00",
+    "synced_at": "2026-12-27T12:58:38.017487+00:00",
     "items": [
       {
         "category": "certification",
