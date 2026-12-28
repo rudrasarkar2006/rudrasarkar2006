@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-27T22:03:00.533735+00:00",
+    "synced_at": "2026-12-28T05:52:14.290245+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-27T12:58:38Z"
+        "pushed_at": "2026-12-27T22:03:10Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-27T22:03:00.869122+00:00",
+    "synced_at": "2026-12-28T05:52:14.645441+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,11 +984,20 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-27T22:03:03.812673+00:00",
+    "synced_at": "2026-12-28T05:52:17.208750+00:00",
     "stats": {
       "playcount": 4981
     },
     "tracks": [
+      {
+        "name": "Kangana",
+        "artist": "Abeer Arora",
+        "album": "Untruly Yours",
+        "url": "https://www.last.fm/music/Abeer+Arora/_/Kangana",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/76/88/7376886b-e300-5eff-2d9e-34a6bf46c0ee/823375563365_Cover.jpg/300x300bb.jpg",
+        "nowplaying": true,
+        "played_at": ""
+      },
       {
         "name": "Tera Mera Rishta (Mashup - Old And New)",
         "artist": "Emrose PERCUSSION",
@@ -1051,15 +1060,6 @@ window.__PORTFOLIO_DATA__ = {
         "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3e9c783640ba833fdae5ed00c4043150.jpg",
         "nowplaying": false,
         "played_at": "Sun, 27 Dec 2026 15:12:00 -0000"
-      },
-      {
-        "name": "Tera Ghata",
-        "artist": "Gajendra Verma",
-        "album": "Tera Ghata",
-        "url": "https://www.last.fm/music/Gajendra+Verma/_/Tera+Ghata",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/499eb0258628efd6c42b5f88ff3e052b.jpg",
-        "nowplaying": false,
-        "played_at": "Sun, 27 Dec 2026 15:06:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-27T22:03:08.346519+00:00",
+    "synced_at": "2026-12-28T05:52:19.633918+00:00",
     "stats": {
       "movies_watched": 37,
       "shows_watched": 5,
@@ -1740,7 +1740,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-27T22:03:07.987678+00:00",
+    "synced_at": "2026-12-28T05:52:19.378621+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1776,7 +1776,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-27T22:03:08.833617+00:00",
+    "synced_at": "2026-12-28T05:52:19.970123+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1959,7 +1959,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-27T22:03:09.725589+00:00",
+    "synced_at": "2026-12-28T05:52:20.548020+00:00",
     "items": [
       {
         "category": "certification",

@@ -3,11 +3,20 @@
   "configured": true,
   "username": "rudrasarkar2006",
   "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-  "synced_at": "2026-12-27T22:03:03.812673+00:00",
+  "synced_at": "2026-12-28T05:52:17.208750+00:00",
   "stats": {
     "playcount": 4981
   },
   "tracks": [
+    {
+      "name": "Kangana",
+      "artist": "Abeer Arora",
+      "album": "Untruly Yours",
+      "url": "https://www.last.fm/music/Abeer+Arora/_/Kangana",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/76/88/7376886b-e300-5eff-2d9e-34a6bf46c0ee/823375563365_Cover.jpg/300x300bb.jpg",
+      "nowplaying": true,
+      "played_at": ""
+    },
     {
       "name": "Tera Mera Rishta (Mashup - Old And New)",
       "artist": "Emrose PERCUSSION",
@@ -70,15 +79,6 @@
       "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3e9c783640ba833fdae5ed00c4043150.jpg",
       "nowplaying": false,
       "played_at": "Sun, 27 Dec 2026 15:12:00 -0000"
-    },
-    {
-      "name": "Tera Ghata",
-      "artist": "Gajendra Verma",
-      "album": "Tera Ghata",
-      "url": "https://www.last.fm/music/Gajendra+Verma/_/Tera+Ghata",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/499eb0258628efd6c42b5f88ff3e052b.jpg",
-      "nowplaying": false,
-      "played_at": "Sun, 27 Dec 2026 15:06:00 -0000"
     }
   ],
   "top_artists": []
