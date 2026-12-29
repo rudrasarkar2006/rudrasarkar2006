@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-28T16:10:48.687614+00:00",
+    "synced_at": "2026-12-29T01:43:03.184543+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-28T05:52:21Z"
+        "pushed_at": "2026-12-28T16:10:59Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -731,6 +731,27 @@ window.__PORTFOLIO_DATA__ = {
     ],
     "events": [
       {
+        "type": "IssuesEvent",
+        "repo": "grapedjuice/aeri-mobile",
+        "repo_url": "https://github.com/grapedjuice/aeri-mobile",
+        "summary": "Issues",
+        "created_at": "2026-12-28T16:15:37Z"
+      },
+      {
+        "type": "IssuesEvent",
+        "repo": "grapedjuice/aeri-mobile",
+        "repo_url": "https://github.com/grapedjuice/aeri-mobile",
+        "summary": "Issues",
+        "created_at": "2026-12-28T16:15:37Z"
+      },
+      {
+        "type": "WatchEvent",
+        "repo": "grapedjuice/aeri-mobile",
+        "repo_url": "https://github.com/grapedjuice/aeri-mobile",
+        "summary": "Starred repository",
+        "created_at": "2026-12-28T16:12:02Z"
+      },
+      {
         "type": "WatchEvent",
         "repo": "mornyeapp/Mornye",
         "repo_url": "https://github.com/mornyeapp/Mornye",
@@ -778,27 +799,6 @@ window.__PORTFOLIO_DATA__ = {
         "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
         "summary": "Issues",
         "created_at": "2026-12-24T12:04:12Z"
-      },
-      {
-        "type": "IssuesEvent",
-        "repo": "EchoMusicApp/Echo-Music",
-        "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
-        "summary": "Issues",
-        "created_at": "2026-12-24T12:04:12Z"
-      },
-      {
-        "type": "IssuesEvent",
-        "repo": "TeamBitChord/BitChord",
-        "repo_url": "https://github.com/TeamBitChord/BitChord",
-        "summary": "Issues",
-        "created_at": "2026-12-24T11:59:55Z"
-      },
-      {
-        "type": "IssuesEvent",
-        "repo": "EchoMusicApp/Echo-Music",
-        "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
-        "summary": "Issues",
-        "created_at": "2026-12-24T08:58:05Z"
       }
     ]
   },
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-28T16:10:49.121282+00:00",
+    "synced_at": "2026-12-29T01:43:03.634146+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,11 +984,56 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-28T16:10:52.543311+00:00",
+    "synced_at": "2026-12-29T01:43:06.353663+00:00",
     "stats": {
-      "playcount": 4994
+      "playcount": 4999
     },
     "tracks": [
+      {
+        "name": "all the things she said (sped up)",
+        "artist": "t.A.T.u.",
+        "album": "All The Things She Said (Sped Up)",
+        "url": "https://www.last.fm/music/t.A.T.u./_/all+the+things+she+said+(sped+up)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/d712bf3622dca626f082e0bb9c0b3bdf.jpg",
+        "nowplaying": false,
+        "played_at": "Mon, 28 Dec 2026 18:55:00 -0000"
+      },
+      {
+        "name": "Song for Denise (Wide Walking Version)",
+        "artist": "Piano Fantasia",
+        "album": "Song for Denise (The Original Wide Walking Themes)",
+        "url": "https://www.last.fm/music/Piano+Fantasia/_/Song+for+Denise+(Wide+Walking+Version)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3f754ee177bf99788e2440678f175bf1.jpg",
+        "nowplaying": false,
+        "played_at": "Mon, 28 Dec 2026 18:50:00 -0000"
+      },
+      {
+        "name": "Versatile (Super Slowed)",
+        "artist": "L.P. Rhythm",
+        "album": "Versatile (Slowed)",
+        "url": "https://www.last.fm/music/L.P.+Rhythm/_/Versatile+(Super+Slowed)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/78eddaaeddf45423beec275b4f76729c.jpg",
+        "nowplaying": false,
+        "played_at": "Mon, 28 Dec 2026 18:48:00 -0000"
+      },
+      {
+        "name": "Piya Aaye Na",
+        "artist": "Tulsi Kumar",
+        "album": "Aashiqui 2",
+        "url": "https://www.last.fm/music/Tulsi+Kumar/_/Piya+Aaye+Na",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/be41a26079e42e3a2d25905b5dfe659f.jpg",
+        "nowplaying": false,
+        "played_at": "Mon, 28 Dec 2026 16:14:00 -0000"
+      },
+      {
+        "name": "Mann Mera",
+        "artist": "Gajendra Verma",
+        "album": "Table No. 21 (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Gajendra+Verma/_/Mann+Mera",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5530069c89005e81874c11ed498c8769.jpg",
+        "nowplaying": false,
+        "played_at": "Mon, 28 Dec 2026 16:11:00 -0000"
+      },
       {
         "name": "Tu Hi Haqeeqat",
         "artist": "Pritam, Javed Ali, Irshan Ashraf, Shadab",
@@ -1015,51 +1060,6 @@ window.__PORTFOLIO_DATA__ = {
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cb/96/e3/cb96e349-fdec-3c20-09f0-73cb31e80d3e/8903431776105_cover.jpg/300x300bb.jpg",
         "nowplaying": false,
         "played_at": "Mon, 28 Dec 2026 14:24:00 -0000"
-      },
-      {
-        "name": "Beete Lamhein",
-        "artist": "K.K.",
-        "album": "The Train",
-        "url": "https://www.last.fm/music/K.K./_/Beete+Lamhein",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/b7/c5/24b7c575-6e67-e5ea-2419-7d8aebb9c90f/8902894621069_cover.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Mon, 28 Dec 2026 14:19:00 -0000"
-      },
-      {
-        "name": "Mon Hariye Beghorey (Original)",
-        "artist": "Mohit Chauhan",
-        "album": "Shedin Dekha Hoyechilo (Original Motion Picture Soundtrack) (ORIGINAL)",
-        "url": "https://www.last.fm/music/Mohit+Chauhan/_/Mon+Hariye+Beghorey+(Original)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8f/3b/9b/8f3b9b1a-bb25-92bb-4cd6-ec4163f66bd1/840123901811.png/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Mon, 28 Dec 2026 12:39:00 -0000"
-      },
-      {
-        "name": "Versatile (Super Slowed)",
-        "artist": "L.P. Rhythm",
-        "album": "Versatile (Slowed)",
-        "url": "https://www.last.fm/music/L.P.+Rhythm/_/Versatile+(Super+Slowed)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/78eddaaeddf45423beec275b4f76729c.jpg",
-        "nowplaying": false,
-        "played_at": "Mon, 28 Dec 2026 11:46:00 -0000"
-      },
-      {
-        "name": "reha",
-        "artist": "Vanshh",
-        "album": "sabr",
-        "url": "https://www.last.fm/music/Vanshh/_/reha",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/08/fb/ef08fba7-55b8-ec9c-5803-26d495f9e665/8721093156987.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Mon, 28 Dec 2026 06:09:00 -0000"
-      },
-      {
-        "name": "Doorie",
-        "artist": "Atif Aslam",
-        "album": "Doorie",
-        "url": "https://www.last.fm/music/Atif+Aslam/_/Doorie",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/442b26c087aea708e43797a94898169a.jpg",
-        "nowplaying": false,
-        "played_at": "Mon, 28 Dec 2026 06:05:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-28T16:10:54.897941+00:00",
+    "synced_at": "2026-12-29T01:43:09.390761+00:00",
     "stats": {
       "movies_watched": 37,
       "shows_watched": 5,
@@ -1740,7 +1740,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-28T16:10:54.690124+00:00",
+    "synced_at": "2026-12-29T01:43:08.982672+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1776,7 +1776,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-28T16:10:55.449289+00:00",
+    "synced_at": "2026-12-29T01:43:09.782665+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1959,7 +1959,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-28T16:10:56.328499+00:00",
+    "synced_at": "2026-12-29T01:43:10.391610+00:00",
     "items": [
       {
         "category": "certification",

@@ -1,7 +1,7 @@
 {
   "source": "github",
   "configured": true,
-  "synced_at": "2026-12-28T16:10:48.687614+00:00",
+  "synced_at": "2026-12-29T01:43:03.184543+00:00",
   "profile": {
     "login": "rudrasarkar2006",
     "name": "Rudra Sarkar Surja",
@@ -98,7 +98,7 @@
       "forks_count": 0,
       "fork": false,
       "updated_at": "2026-12-17T10:43:03Z",
-      "pushed_at": "2026-12-28T05:52:21Z"
+      "pushed_at": "2026-12-28T16:10:59Z"
     },
     {
       "name": "RFID-Keypad-Smart-Door-Lock",
@@ -728,6 +728,27 @@
   ],
   "events": [
     {
+      "type": "IssuesEvent",
+      "repo": "grapedjuice/aeri-mobile",
+      "repo_url": "https://github.com/grapedjuice/aeri-mobile",
+      "summary": "Issues",
+      "created_at": "2026-12-28T16:15:37Z"
+    },
+    {
+      "type": "IssuesEvent",
+      "repo": "grapedjuice/aeri-mobile",
+      "repo_url": "https://github.com/grapedjuice/aeri-mobile",
+      "summary": "Issues",
+      "created_at": "2026-12-28T16:15:37Z"
+    },
+    {
+      "type": "WatchEvent",
+      "repo": "grapedjuice/aeri-mobile",
+      "repo_url": "https://github.com/grapedjuice/aeri-mobile",
+      "summary": "Starred repository",
+      "created_at": "2026-12-28T16:12:02Z"
+    },
+    {
       "type": "WatchEvent",
       "repo": "mornyeapp/Mornye",
       "repo_url": "https://github.com/mornyeapp/Mornye",
@@ -775,27 +796,6 @@
       "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
       "summary": "Issues",
       "created_at": "2026-12-24T12:04:12Z"
-    },
-    {
-      "type": "IssuesEvent",
-      "repo": "EchoMusicApp/Echo-Music",
-      "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
-      "summary": "Issues",
-      "created_at": "2026-12-24T12:04:12Z"
-    },
-    {
-      "type": "IssuesEvent",
-      "repo": "TeamBitChord/BitChord",
-      "repo_url": "https://github.com/TeamBitChord/BitChord",
-      "summary": "Issues",
-      "created_at": "2026-12-24T11:59:55Z"
-    },
-    {
-      "type": "IssuesEvent",
-      "repo": "EchoMusicApp/Echo-Music",
-      "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
-      "summary": "Issues",
-      "created_at": "2026-12-24T08:58:05Z"
     }
   ]
 }
