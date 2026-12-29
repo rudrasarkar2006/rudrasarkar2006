@@ -3,82 +3,82 @@
   "configured": true,
   "username": "rudrasarkar2006",
   "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-  "synced_at": "2026-12-29T14:51:47.553495+00:00",
+  "synced_at": "2026-12-29T23:23:13.407029+00:00",
   "stats": {
-    "playcount": 5014
+    "playcount": 5031
   },
   "tracks": [
     {
-      "name": "Bhalobasha Chayna (Club Mix)",
-      "artist": "Sayera Reza",
-      "album": "Ak Nimishe",
-      "url": "https://www.last.fm/music/Sayera+Reza/_/Bhalobasha+Chayna+(Club+Mix)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/741e2a2a07d4b305433c62c0438c7545.jpg",
+      "name": "Pure Love (feat. Helena)",
+      "artist": "Arash",
+      "album": "Donya (Always Version)",
+      "url": "https://www.last.fm/music/Arash/_/Pure+Love+(feat.+Helena)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6e87a6f4a598309a350d597fc5e063d9.jpg",
       "nowplaying": false,
-      "played_at": "Tue, 29 Dec 2026 11:21:00 -0000"
+      "played_at": "Tue, 29 Dec 2026 21:27:00 -0000"
     },
     {
-      "name": "Asbar Kale",
-      "artist": "James",
-      "album": "Moner Sathe Juddho (Original Motion Picture Soundtrack)",
-      "url": "https://www.last.fm/music/James/_/Asbar+Kale",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6d/3c/db/6d3cdb51-845b-07b3-fced-a67e0e8c5770/cover.jpg/300x300bb.jpg",
+      "name": "Beete Lamhein",
+      "artist": "K.K.",
+      "album": "The Train",
+      "url": "https://www.last.fm/music/K.K./_/Beete+Lamhein",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/b7/c5/24b7c575-6e67-e5ea-2419-7d8aebb9c90f/8902894621069_cover.jpg/300x300bb.jpg",
       "nowplaying": false,
-      "played_at": "Tue, 29 Dec 2026 11:16:00 -0000"
+      "played_at": "Tue, 29 Dec 2026 21:22:00 -0000"
     },
     {
-      "name": "Guru",
-      "artist": "James",
-      "album": "Jontrona",
-      "url": "https://www.last.fm/music/James/_/Guru",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3c/cb/f1/3ccbf1b4-08f6-615a-1ff4-c8c5a58c6992/cover.jpg/300x300bb.jpg",
+      "name": "Broken Angel - Feat. Helena (feat. Helena)",
+      "artist": "Arash",
+      "album": "Superman",
+      "url": "https://www.last.fm/music/Arash/_/Broken+Angel+-+Feat.+Helena+(feat.+Helena)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/398c89fac82a4edaadfd414810d10532.jpg",
       "nowplaying": false,
-      "played_at": "Tue, 29 Dec 2026 11:13:00 -0000"
+      "played_at": "Tue, 29 Dec 2026 21:19:00 -0000"
     },
     {
-      "name": "Kodom",
-      "artist": "Blue Jeans",
-      "album": "Bondhu",
-      "url": "https://www.last.fm/music/Blue+Jeans/_/Kodom",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6d58d36b223f9cd315b45a0e578ae239.png",
+      "name": "Kaisey Jiyun",
+      "artist": "The Local train",
+      "album": "Aalas Ka Pedh",
+      "url": "https://www.last.fm/music/The+Local+train/_/Kaisey+Jiyun",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cef649ca67f9ec1fa02eeb3518cab9c9.gif",
       "nowplaying": false,
-      "played_at": "Tue, 29 Dec 2026 11:10:00 -0000"
+      "played_at": "Tue, 29 Dec 2026 18:23:00 -0000"
     },
     {
-      "name": "Judai",
+      "name": "Toh Phir Aao",
+      "artist": "Mustafa Zahid",
+      "album": "Bhuj Hai Gaya",
+      "url": "https://www.last.fm/music/Mustafa+Zahid/_/Toh+Phir+Aao",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/259d1331aa0cc9c820a3f7f8c13322e2.jpg",
+      "nowplaying": false,
+      "played_at": "Tue, 29 Dec 2026 18:19:00 -0000"
+    },
+    {
+      "name": "Zara Sa (Power Ballad)",
       "artist": "Pritam",
       "album": "Jannat (Original Motion Picture Soundtrack)",
-      "url": "https://www.last.fm/music/Pritam/_/Judai",
+      "url": "https://www.last.fm/music/Pritam/_/Zara+Sa+(Power+Ballad)",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
       "nowplaying": false,
-      "played_at": "Tue, 29 Dec 2026 11:00:00 -0000"
+      "played_at": "Tue, 29 Dec 2026 18:13:00 -0000"
     },
     {
-      "name": "Tujhe Sochta Hoon",
-      "artist": "Pritam",
-      "album": "Jannat 2 (Original Motion Picture Soundtrack)",
-      "url": "https://www.last.fm/music/Pritam/_/Tujhe+Sochta+Hoon",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/33b682d4467f44e392525907bb30decc.jpg",
+      "name": "Tera Mera Rishta -  New Version (From \"Awarapan 2\")",
+      "artist": "Mithoon",
+      "album": "Tera Mera Rishta - New Version (From \"Awarapan 2\")",
+      "url": "https://www.last.fm/music/Mithoon/_/Tera+Mera+Rishta+-++New+Version+(From+%22Awarapan+2%22)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/243786cd95a787e17744c0e7283ce556.png",
       "nowplaying": false,
-      "played_at": "Tue, 29 Dec 2026 10:51:00 -0000"
+      "played_at": "Tue, 29 Dec 2026 18:07:00 -0000"
     },
     {
-      "name": "Lambi Judai",
-      "artist": "Pritam",
-      "album": "Jannat (Original Motion Picture Soundtrack)",
-      "url": "https://www.last.fm/music/Pritam/_/Lambi+Judai",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
+      "name": "Aap Ki Kashish",
+      "artist": "Himesh Reshammiya",
+      "album": "Aashiq Banaya Aapne",
+      "url": "https://www.last.fm/music/Himesh+Reshammiya/_/Aap+Ki+Kashish",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/8cf887f7428d3cc0ead7dbeac4d4a5e5.jpg",
       "nowplaying": false,
-      "played_at": "Tue, 29 Dec 2026 10:47:00 -0000"
-    },
-    {
-      "name": "Haan Tu Hain",
-      "artist": "Pritam",
-      "album": "Jannat (Original Motion Picture Soundtrack)",
-      "url": "https://www.last.fm/music/Pritam/_/Haan+Tu+Hain",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
-      "nowplaying": false,
-      "played_at": "Tue, 29 Dec 2026 10:41:00 -0000"
+      "played_at": "Tue, 29 Dec 2026 16:03:00 -0000"
     }
   ],
   "top_artists": []
