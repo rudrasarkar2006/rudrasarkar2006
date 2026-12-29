@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-29T01:43:03.184543+00:00",
+    "synced_at": "2026-12-29T14:51:45.142369+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-28T16:10:59Z"
+        "pushed_at": "2026-12-29T01:43:11Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -732,6 +732,20 @@ window.__PORTFOLIO_DATA__ = {
     "events": [
       {
         "type": "IssuesEvent",
+        "repo": "grapedjuice/aeri",
+        "repo_url": "https://github.com/grapedjuice/aeri",
+        "summary": "Issues",
+        "created_at": "2026-12-29T11:16:40Z"
+      },
+      {
+        "type": "IssuesEvent",
+        "repo": "grapedjuice/aeri",
+        "repo_url": "https://github.com/grapedjuice/aeri",
+        "summary": "Issues",
+        "created_at": "2026-12-29T11:16:39Z"
+      },
+      {
+        "type": "IssuesEvent",
         "repo": "grapedjuice/aeri-mobile",
         "repo_url": "https://github.com/grapedjuice/aeri-mobile",
         "summary": "Issues",
@@ -785,20 +799,6 @@ window.__PORTFOLIO_DATA__ = {
         "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
         "summary": "Issues",
         "created_at": "2026-12-24T15:16:28Z"
-      },
-      {
-        "type": "IssuesEvent",
-        "repo": "EchoMusicApp/Echo-Music",
-        "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
-        "summary": "Issues",
-        "created_at": "2026-12-24T15:16:28Z"
-      },
-      {
-        "type": "IssuesEvent",
-        "repo": "EchoMusicApp/Echo-Music",
-        "repo_url": "https://github.com/EchoMusicApp/Echo-Music",
-        "summary": "Issues",
-        "created_at": "2026-12-24T12:04:12Z"
       }
     ]
   },
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-29T01:43:03.634146+00:00",
+    "synced_at": "2026-12-29T14:51:45.462209+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-29T01:43:06.353663+00:00",
+    "synced_at": "2026-12-29T14:51:47.553495+00:00",
     "stats": {
-      "playcount": 4999
+      "playcount": 5014
     },
     "tracks": [
       {
-        "name": "all the things she said (sped up)",
-        "artist": "t.A.T.u.",
-        "album": "All The Things She Said (Sped Up)",
-        "url": "https://www.last.fm/music/t.A.T.u./_/all+the+things+she+said+(sped+up)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/d712bf3622dca626f082e0bb9c0b3bdf.jpg",
+        "name": "Bhalobasha Chayna (Club Mix)",
+        "artist": "Sayera Reza",
+        "album": "Ak Nimishe",
+        "url": "https://www.last.fm/music/Sayera+Reza/_/Bhalobasha+Chayna+(Club+Mix)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/741e2a2a07d4b305433c62c0438c7545.jpg",
         "nowplaying": false,
-        "played_at": "Mon, 28 Dec 2026 18:55:00 -0000"
+        "played_at": "Tue, 29 Dec 2026 11:21:00 -0000"
       },
       {
-        "name": "Song for Denise (Wide Walking Version)",
-        "artist": "Piano Fantasia",
-        "album": "Song for Denise (The Original Wide Walking Themes)",
-        "url": "https://www.last.fm/music/Piano+Fantasia/_/Song+for+Denise+(Wide+Walking+Version)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3f754ee177bf99788e2440678f175bf1.jpg",
+        "name": "Asbar Kale",
+        "artist": "James",
+        "album": "Moner Sathe Juddho (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/James/_/Asbar+Kale",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6d/3c/db/6d3cdb51-845b-07b3-fced-a67e0e8c5770/cover.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Mon, 28 Dec 2026 18:50:00 -0000"
+        "played_at": "Tue, 29 Dec 2026 11:16:00 -0000"
       },
       {
-        "name": "Versatile (Super Slowed)",
-        "artist": "L.P. Rhythm",
-        "album": "Versatile (Slowed)",
-        "url": "https://www.last.fm/music/L.P.+Rhythm/_/Versatile+(Super+Slowed)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/78eddaaeddf45423beec275b4f76729c.jpg",
+        "name": "Guru",
+        "artist": "James",
+        "album": "Jontrona",
+        "url": "https://www.last.fm/music/James/_/Guru",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3c/cb/f1/3ccbf1b4-08f6-615a-1ff4-c8c5a58c6992/cover.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Mon, 28 Dec 2026 18:48:00 -0000"
+        "played_at": "Tue, 29 Dec 2026 11:13:00 -0000"
       },
       {
-        "name": "Piya Aaye Na",
-        "artist": "Tulsi Kumar",
-        "album": "Aashiqui 2",
-        "url": "https://www.last.fm/music/Tulsi+Kumar/_/Piya+Aaye+Na",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/be41a26079e42e3a2d25905b5dfe659f.jpg",
+        "name": "Kodom",
+        "artist": "Blue Jeans",
+        "album": "Bondhu",
+        "url": "https://www.last.fm/music/Blue+Jeans/_/Kodom",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6d58d36b223f9cd315b45a0e578ae239.png",
         "nowplaying": false,
-        "played_at": "Mon, 28 Dec 2026 16:14:00 -0000"
+        "played_at": "Tue, 29 Dec 2026 11:10:00 -0000"
       },
       {
-        "name": "Mann Mera",
-        "artist": "Gajendra Verma",
-        "album": "Table No. 21 (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Gajendra+Verma/_/Mann+Mera",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5530069c89005e81874c11ed498c8769.jpg",
+        "name": "Judai",
+        "artist": "Pritam",
+        "album": "Jannat (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Judai",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
         "nowplaying": false,
-        "played_at": "Mon, 28 Dec 2026 16:11:00 -0000"
+        "played_at": "Tue, 29 Dec 2026 11:00:00 -0000"
       },
       {
-        "name": "Tu Hi Haqeeqat",
-        "artist": "Pritam, Javed Ali, Irshan Ashraf, Shadab",
-        "album": "Tum Mile (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam,+Javed+Ali,+Irshan+Ashraf,+Shadab/_/Tu+Hi+Haqeeqat",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/b4/e3/a7b4e3c0-5407-bb18-09fa-f43e6367ddf5/884977348316.jpg/300x300bb.jpg",
+        "name": "Tujhe Sochta Hoon",
+        "artist": "Pritam",
+        "album": "Jannat 2 (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Tujhe+Sochta+Hoon",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/33b682d4467f44e392525907bb30decc.jpg",
         "nowplaying": false,
-        "played_at": "Mon, 28 Dec 2026 14:32:00 -0000"
+        "played_at": "Tue, 29 Dec 2026 10:51:00 -0000"
       },
       {
-        "name": "Mann Mera",
-        "artist": "Gajendra Verma",
-        "album": "Table No. 21 (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Gajendra+Verma/_/Mann+Mera",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5530069c89005e81874c11ed498c8769.jpg",
+        "name": "Lambi Judai",
+        "artist": "Pritam",
+        "album": "Jannat (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Lambi+Judai",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
         "nowplaying": false,
-        "played_at": "Mon, 28 Dec 2026 14:28:00 -0000"
+        "played_at": "Tue, 29 Dec 2026 10:47:00 -0000"
       },
       {
-        "name": "Dekhte Dekhte (From \"Batti Gul Meter Chalu\")",
-        "artist": "Atif Aslam, Nusrat Fateh Ali Khan, Rochak Kohli",
-        "album": "Dekhte Dekhte (From \"Batti Gul Meter Chalu\")",
-        "url": "https://www.last.fm/music/Atif+Aslam,+Nusrat+Fateh+Ali+Khan,+Rochak+Kohli/_/Dekhte+Dekhte+(From+%22Batti+Gul+Meter+Chalu%22)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cb/96/e3/cb96e349-fdec-3c20-09f0-73cb31e80d3e/8903431776105_cover.jpg/300x300bb.jpg",
+        "name": "Haan Tu Hain",
+        "artist": "Pritam",
+        "album": "Jannat (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Haan+Tu+Hain",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
         "nowplaying": false,
-        "played_at": "Mon, 28 Dec 2026 14:24:00 -0000"
+        "played_at": "Tue, 29 Dec 2026 10:41:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,9 +1070,9 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-29T01:43:09.390761+00:00",
+    "synced_at": "2026-12-29T14:51:49.902307+00:00",
     "stats": {
-      "movies_watched": 37,
+      "movies_watched": 35,
       "shows_watched": 5,
       "rated_count": 29,
       "avg_rating": 8.3,
@@ -1080,6 +1080,19 @@ window.__PORTFOLIO_DATA__ = {
       "minutes": 0
     },
     "movies": [
+      {
+        "type": "movie",
+        "title": "Jannat",
+        "year": "2008",
+        "subtitle": "2008",
+        "rating": 9,
+        "rated_at": "2026-12-29T10:35:07.000Z",
+        "watched_at": "2026-12-29T10:35:00.000Z",
+        "activity_at": "2026-12-29T10:35:07.000Z",
+        "plays": 1,
+        "url": "https://trakt.tv/movies/jannat-2008",
+        "poster": "https://media.trakt.tv/movies/15416/medium/poster.webp"
+      },
       {
         "type": "movie",
         "title": "Ant-Man",
@@ -1407,19 +1420,6 @@ window.__PORTFOLIO_DATA__ = {
       },
       {
         "type": "movie",
-        "title": "Dhurandhar",
-        "year": "2025",
-        "subtitle": "2025",
-        "rating": 10,
-        "rated_at": "2026-09-08T15:55:41.000Z",
-        "watched_at": "",
-        "activity_at": "2026-09-08T15:55:41.000Z",
-        "plays": 0,
-        "url": "https://trakt.tv/movies/dhurandhar-2025",
-        "poster": "https://media.trakt.tv/movies/1051128/medium/poster.webp"
-      },
-      {
-        "type": "movie",
         "title": "Laila Majnu",
         "year": "2018",
         "subtitle": "2018",
@@ -1534,32 +1534,6 @@ window.__PORTFOLIO_DATA__ = {
         "plays": 1,
         "url": "https://trakt.tv/movies/stuart-little-1999",
         "poster": "https://media.trakt.tv/movies/5354/medium/poster.webp"
-      },
-      {
-        "type": "movie",
-        "title": "Doctor G",
-        "year": "2022",
-        "subtitle": "2022",
-        "rating": null,
-        "rated_at": "",
-        "watched_at": "2024-08-22T10:16:00.000Z",
-        "activity_at": "2024-08-22T10:16:00.000Z",
-        "plays": 1,
-        "url": "https://trakt.tv/movies/doctor-g-2022",
-        "poster": "https://media.trakt.tv/movies/616200/medium/poster.webp"
-      },
-      {
-        "type": "movie",
-        "title": "Vivah",
-        "year": "2006",
-        "subtitle": "2006",
-        "rating": null,
-        "rated_at": "",
-        "watched_at": "2024-08-22T10:16:00.000Z",
-        "activity_at": "2024-08-22T10:16:00.000Z",
-        "plays": 0,
-        "url": "https://trakt.tv/movies/vivah-2006",
-        "poster": "https://media.trakt.tv/movies/21225/medium/poster.webp"
       }
     ],
     "shows": [
@@ -1630,6 +1604,19 @@ window.__PORTFOLIO_DATA__ = {
       }
     ],
     "history": [
+      {
+        "type": "movie",
+        "title": "Jannat",
+        "year": "2008",
+        "subtitle": "2008",
+        "rating": 9,
+        "rated_at": "2026-12-29T10:35:07.000Z",
+        "watched_at": "2026-12-29T10:35:00.000Z",
+        "activity_at": "2026-12-29T10:35:07.000Z",
+        "plays": 1,
+        "url": "https://trakt.tv/movies/jannat-2008",
+        "poster": "https://media.trakt.tv/movies/15416/medium/poster.webp"
+      },
       {
         "type": "movie",
         "title": "Ant-Man",
@@ -1720,19 +1707,6 @@ window.__PORTFOLIO_DATA__ = {
         "plays": 1,
         "url": "https://trakt.tv/movies/harry-potter-and-the-goblet-of-fire-2005",
         "poster": "https://media.trakt.tv/movies/548/medium/poster.webp"
-      },
-      {
-        "type": "movie",
-        "title": "Om Shanti Om",
-        "year": "2007",
-        "subtitle": "2007",
-        "rating": 8,
-        "rated_at": "2026-10-28T17:18:05.000Z",
-        "watched_at": "2024-08-25T01:36:00.000Z",
-        "activity_at": "2026-10-28T17:18:05.000Z",
-        "plays": 1,
-        "url": "https://trakt.tv/movies/om-shanti-om-2007",
-        "poster": "https://media.trakt.tv/movies/4046/medium/poster.webp"
       }
     ]
   },
@@ -1740,7 +1714,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-29T01:43:08.982672+00:00",
+    "synced_at": "2026-12-29T14:51:49.715238+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1776,7 +1750,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-29T01:43:09.782665+00:00",
+    "synced_at": "2026-12-29T14:51:50.201628+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1959,7 +1933,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-29T01:43:10.391610+00:00",
+    "synced_at": "2026-12-29T14:51:50.714472+00:00",
     "items": [
       {
         "category": "certification",

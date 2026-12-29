@@ -4,9 +4,9 @@
   "username": "rudrasarkar2006",
   "profile_url": "https://trakt.tv/users/rudrasarkar2006",
   "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-  "synced_at": "2026-12-29T01:43:09.390761+00:00",
+  "synced_at": "2026-12-29T14:51:49.902307+00:00",
   "stats": {
-    "movies_watched": 37,
+    "movies_watched": 35,
     "shows_watched": 5,
     "rated_count": 29,
     "avg_rating": 8.3,
@@ -14,6 +14,19 @@
     "minutes": 0
   },
   "movies": [
+    {
+      "type": "movie",
+      "title": "Jannat",
+      "year": "2008",
+      "subtitle": "2008",
+      "rating": 9,
+      "rated_at": "2026-12-29T10:35:07.000Z",
+      "watched_at": "2026-12-29T10:35:00.000Z",
+      "activity_at": "2026-12-29T10:35:07.000Z",
+      "plays": 1,
+      "url": "https://trakt.tv/movies/jannat-2008",
+      "poster": "https://media.trakt.tv/movies/15416/medium/poster.webp"
+    },
     {
       "type": "movie",
       "title": "Ant-Man",
@@ -341,19 +354,6 @@
     },
     {
       "type": "movie",
-      "title": "Dhurandhar",
-      "year": "2025",
-      "subtitle": "2025",
-      "rating": 10,
-      "rated_at": "2026-09-08T15:55:41.000Z",
-      "watched_at": "",
-      "activity_at": "2026-09-08T15:55:41.000Z",
-      "plays": 0,
-      "url": "https://trakt.tv/movies/dhurandhar-2025",
-      "poster": "https://media.trakt.tv/movies/1051128/medium/poster.webp"
-    },
-    {
-      "type": "movie",
       "title": "Laila Majnu",
       "year": "2018",
       "subtitle": "2018",
@@ -468,32 +468,6 @@
       "plays": 1,
       "url": "https://trakt.tv/movies/stuart-little-1999",
       "poster": "https://media.trakt.tv/movies/5354/medium/poster.webp"
-    },
-    {
-      "type": "movie",
-      "title": "Doctor G",
-      "year": "2022",
-      "subtitle": "2022",
-      "rating": null,
-      "rated_at": "",
-      "watched_at": "2024-08-22T10:16:00.000Z",
-      "activity_at": "2024-08-22T10:16:00.000Z",
-      "plays": 1,
-      "url": "https://trakt.tv/movies/doctor-g-2022",
-      "poster": "https://media.trakt.tv/movies/616200/medium/poster.webp"
-    },
-    {
-      "type": "movie",
-      "title": "Vivah",
-      "year": "2006",
-      "subtitle": "2006",
-      "rating": null,
-      "rated_at": "",
-      "watched_at": "2024-08-22T10:16:00.000Z",
-      "activity_at": "2024-08-22T10:16:00.000Z",
-      "plays": 0,
-      "url": "https://trakt.tv/movies/vivah-2006",
-      "poster": "https://media.trakt.tv/movies/21225/medium/poster.webp"
     }
   ],
   "shows": [
@@ -564,6 +538,19 @@
     }
   ],
   "history": [
+    {
+      "type": "movie",
+      "title": "Jannat",
+      "year": "2008",
+      "subtitle": "2008",
+      "rating": 9,
+      "rated_at": "2026-12-29T10:35:07.000Z",
+      "watched_at": "2026-12-29T10:35:00.000Z",
+      "activity_at": "2026-12-29T10:35:07.000Z",
+      "plays": 1,
+      "url": "https://trakt.tv/movies/jannat-2008",
+      "poster": "https://media.trakt.tv/movies/15416/medium/poster.webp"
+    },
     {
       "type": "movie",
       "title": "Ant-Man",
@@ -654,19 +641,6 @@
       "plays": 1,
       "url": "https://trakt.tv/movies/harry-potter-and-the-goblet-of-fire-2005",
       "poster": "https://media.trakt.tv/movies/548/medium/poster.webp"
-    },
-    {
-      "type": "movie",
-      "title": "Om Shanti Om",
-      "year": "2007",
-      "subtitle": "2007",
-      "rating": 8,
-      "rated_at": "2026-10-28T17:18:05.000Z",
-      "watched_at": "2024-08-25T01:36:00.000Z",
-      "activity_at": "2026-10-28T17:18:05.000Z",
-      "plays": 1,
-      "url": "https://trakt.tv/movies/om-shanti-om-2007",
-      "poster": "https://media.trakt.tv/movies/4046/medium/poster.webp"
     }
   ]
 }
