@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-30T05:54:39.827141+00:00",
+    "synced_at": "2026-12-30T13:59:05.639908+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-29T23:23:17Z"
+        "pushed_at": "2026-12-30T05:54:46Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-30T05:54:40.155211+00:00",
+    "synced_at": "2026-12-30T13:59:05.867208+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,11 +984,20 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-30T05:54:42.070013+00:00",
+    "synced_at": "2026-12-30T13:59:08.087203+00:00",
     "stats": {
-      "playcount": 5031
+      "playcount": 5032
     },
     "tracks": [
+      {
+        "name": "Zara Sa (Power Ballad)",
+        "artist": "Pritam, K.K. | Suchitra",
+        "album": "Jannat (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam,+K.K.+%7C+Suchitra/_/Zara+Sa+(Power+Ballad)",
+        "image": "",
+        "nowplaying": false,
+        "played_at": "Wed, 30 Dec 2026 12:35:00 -0000"
+      },
       {
         "name": "Pure Love (feat. Helena)",
         "artist": "Arash",
@@ -1051,15 +1060,6 @@ window.__PORTFOLIO_DATA__ = {
         "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/243786cd95a787e17744c0e7283ce556.png",
         "nowplaying": false,
         "played_at": "Tue, 29 Dec 2026 18:07:00 -0000"
-      },
-      {
-        "name": "Aap Ki Kashish",
-        "artist": "Himesh Reshammiya",
-        "album": "Aashiq Banaya Aapne",
-        "url": "https://www.last.fm/music/Himesh+Reshammiya/_/Aap+Ki+Kashish",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/8cf887f7428d3cc0ead7dbeac4d4a5e5.jpg",
-        "nowplaying": false,
-        "played_at": "Tue, 29 Dec 2026 16:03:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-30T05:54:44.302589+00:00",
+    "synced_at": "2026-12-30T13:59:10.493286+00:00",
     "stats": {
       "movies_watched": 35,
       "shows_watched": 5,
@@ -1714,7 +1714,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-30T05:54:44.159846+00:00",
+    "synced_at": "2026-12-30T13:59:10.362163+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1750,7 +1750,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-30T05:54:44.764515+00:00",
+    "synced_at": "2026-12-30T13:59:10.979491+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1933,7 +1933,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-30T05:54:45.386863+00:00",
+    "synced_at": "2026-12-30T13:59:11.566965+00:00",
     "items": [
       {
         "category": "certification",
