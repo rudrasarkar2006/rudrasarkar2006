@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-30T13:59:05.639908+00:00",
+    "synced_at": "2026-12-30T23:28:46.546587+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-30T05:54:46Z"
+        "pushed_at": "2026-12-30T13:59:12Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-30T13:59:05.867208+00:00",
+    "synced_at": "2026-12-30T23:28:46.888766+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-30T13:59:08.087203+00:00",
+    "synced_at": "2026-12-30T23:28:49.666262+00:00",
     "stats": {
-      "playcount": 5032
+      "playcount": 5058
     },
     "tracks": [
       {
-        "name": "Zara Sa (Power Ballad)",
-        "artist": "Pritam, K.K. | Suchitra",
-        "album": "Jannat (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam,+K.K.+%7C+Suchitra/_/Zara+Sa+(Power+Ballad)",
-        "image": "",
+        "name": "Sanam Re",
+        "artist": "Arijit Singh",
+        "album": "Film Hits",
+        "url": "https://www.last.fm/music/Arijit+Singh/_/Sanam+Re",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2d/11/b9/2d11b994-b4fa-19eb-953d-70b472165e95/8903431566911_cover.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Wed, 30 Dec 2026 12:35:00 -0000"
+        "played_at": "Wed, 30 Dec 2026 18:25:00 -0000"
       },
       {
-        "name": "Pure Love (feat. Helena)",
-        "artist": "Arash",
-        "album": "Donya (Always Version)",
-        "url": "https://www.last.fm/music/Arash/_/Pure+Love+(feat.+Helena)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6e87a6f4a598309a350d597fc5e063d9.jpg",
+        "name": "Sunn Raha Hai",
+        "artist": "Ankit Tiwari",
+        "album": "Aashiqui 2",
+        "url": "https://www.last.fm/music/Ankit+Tiwari/_/Sunn+Raha+Hai",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/0a5f814d79853b592bbb6283a8a5ebc5.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 29 Dec 2026 21:27:00 -0000"
+        "played_at": "Wed, 30 Dec 2026 18:18:00 -0000"
       },
       {
-        "name": "Beete Lamhein",
-        "artist": "K.K.",
-        "album": "The Train",
-        "url": "https://www.last.fm/music/K.K./_/Beete+Lamhein",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/b7/c5/24b7c575-6e67-e5ea-2419-7d8aebb9c90f/8902894621069_cover.jpg/300x300bb.jpg",
+        "name": "Humnava Mere",
+        "artist": "Jubin Nautiyal",
+        "album": "Humnava Mere",
+        "url": "https://www.last.fm/music/Jubin+Nautiyal/_/Humnava+Mere",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/255ac217ec7e21fb65e9aafdfc3b1b26.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 29 Dec 2026 21:22:00 -0000"
+        "played_at": "Wed, 30 Dec 2026 18:13:00 -0000"
       },
       {
-        "name": "Broken Angel - Feat. Helena (feat. Helena)",
-        "artist": "Arash",
-        "album": "Superman",
-        "url": "https://www.last.fm/music/Arash/_/Broken+Angel+-+Feat.+Helena+(feat.+Helena)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/398c89fac82a4edaadfd414810d10532.jpg",
-        "nowplaying": false,
-        "played_at": "Tue, 29 Dec 2026 21:19:00 -0000"
-      },
-      {
-        "name": "Kaisey Jiyun",
-        "artist": "The Local train",
-        "album": "Aalas Ka Pedh",
-        "url": "https://www.last.fm/music/The+Local+train/_/Kaisey+Jiyun",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cef649ca67f9ec1fa02eeb3518cab9c9.gif",
-        "nowplaying": false,
-        "played_at": "Tue, 29 Dec 2026 18:23:00 -0000"
-      },
-      {
-        "name": "Toh Phir Aao",
+        "name": "Yeh Meri Zindagi (feat. Roxen)",
         "artist": "Mustafa Zahid",
-        "album": "Bhuj Hai Gaya",
-        "url": "https://www.last.fm/music/Mustafa+Zahid/_/Toh+Phir+Aao",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/259d1331aa0cc9c820a3f7f8c13322e2.jpg",
+        "album": "Yeh Meri Zindagi",
+        "url": "https://www.last.fm/music/Mustafa+Zahid/_/Yeh+Meri+Zindagi+(feat.+Roxen)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 29 Dec 2026 18:19:00 -0000"
+        "played_at": "Wed, 30 Dec 2026 16:15:00 -0000"
       },
       {
-        "name": "Zara Sa (Power Ballad)",
+        "name": "Tera Mera Rishta",
         "artist": "Pritam",
-        "album": "Jannat (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam/_/Zara+Sa+(Power+Ballad)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
+        "album": "Awarapan (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Tera+Mera+Rishta",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/495a689746ea924ecb19e18e88871e2d.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 29 Dec 2026 18:13:00 -0000"
+        "played_at": "Wed, 30 Dec 2026 16:10:00 -0000"
       },
       {
-        "name": "Tera Mera Rishta -  New Version (From \"Awarapan 2\")",
-        "artist": "Mithoon",
-        "album": "Tera Mera Rishta - New Version (From \"Awarapan 2\")",
-        "url": "https://www.last.fm/music/Mithoon/_/Tera+Mera+Rishta+-++New+Version+(From+%22Awarapan+2%22)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/243786cd95a787e17744c0e7283ce556.png",
+        "name": "Pyaar Tune Kya Kiya",
+        "artist": "Jubin Nautiyal",
+        "album": "Pyaar Tune Kya Kiya",
+        "url": "https://www.last.fm/music/Jubin+Nautiyal/_/Pyaar+Tune+Kya+Kiya",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/eb/a1/67eba1b9-757c-9334-cf8e-807ec8cd1086/8718857702085.png/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Tue, 29 Dec 2026 18:07:00 -0000"
+        "played_at": "Wed, 30 Dec 2026 16:07:00 -0000"
+      },
+      {
+        "name": "Tera Mera Rishta 2.0",
+        "artist": "Mustafa Zahid",
+        "album": "Tera Mera Rishta 2.0",
+        "url": "https://www.last.fm/music/Mustafa+Zahid/_/Tera+Mera+Rishta+2.0",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/d67f8846b87de718c5cd33cccd44a2a8.jpg",
+        "nowplaying": false,
+        "played_at": "Wed, 30 Dec 2026 16:04:00 -0000"
+      },
+      {
+        "name": "Bhool Na Jaana (From “MEMORIES ARE FOREVER”)",
+        "artist": "Tanveer Evan",
+        "album": "Bhool Na Jaana (From “MEMORIES ARE FOREVER”)",
+        "url": "https://www.last.fm/music/Tanveer+Evan/_/Bhool+Na+Jaana+(From+%E2%80%9CMEMORIES+ARE+FOREVER%E2%80%9D)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/02/ee/bb02ee08-d63c-f7a7-2a91-406fbd4ac9b3/48851c68-99ca-4b7a-93e2-cbf54779d77b.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Wed, 30 Dec 2026 16:01:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-30T13:59:10.493286+00:00",
+    "synced_at": "2026-12-30T23:28:53.162346+00:00",
     "stats": {
       "movies_watched": 35,
       "shows_watched": 5,
@@ -1714,7 +1714,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-30T13:59:10.362163+00:00",
+    "synced_at": "2026-12-30T23:28:52.814187+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1750,7 +1750,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-30T13:59:10.979491+00:00",
+    "synced_at": "2026-12-30T23:28:53.573003+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1933,7 +1933,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-30T13:59:11.566965+00:00",
+    "synced_at": "2026-12-30T23:28:54.027667+00:00",
     "items": [
       {
         "category": "certification",
