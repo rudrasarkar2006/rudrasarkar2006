@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-30T23:28:46.546587+00:00",
+    "synced_at": "2026-12-31T05:56:05.445653+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-30T13:59:12Z"
+        "pushed_at": "2026-12-30T23:28:55Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-30T23:28:46.888766+00:00",
+    "synced_at": "2026-12-31T05:56:05.677193+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,11 +984,65 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-30T23:28:49.666262+00:00",
+    "synced_at": "2026-12-31T05:56:07.725554+00:00",
     "stats": {
-      "playcount": 5058
+      "playcount": 5064
     },
     "tracks": [
+      {
+        "name": "Sanam Re",
+        "artist": "Arijit Singh",
+        "album": "Greatest Hits 3",
+        "url": "https://www.last.fm/music/Arijit+Singh/_/Sanam+Re",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2d/11/b9/2d11b994-b4fa-19eb-953d-70b472165e95/8903431566911_cover.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 31 Dec 2026 05:39:00 -0000"
+      },
+      {
+        "name": "Vaaste",
+        "artist": "Dhvani Bhanushali",
+        "album": "Vaaste",
+        "url": "https://www.last.fm/music/Dhvani+Bhanushali/_/Vaaste",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/a1bbf6676ea8ec12ccad482c70a92a9e.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 31 Dec 2026 05:37:00 -0000"
+      },
+      {
+        "name": "Mat Aazma Re (From \"Murder 3\")",
+        "artist": "Pritam",
+        "album": "Yours Truly Pritam",
+        "url": "https://www.last.fm/music/Pritam/_/Mat+Aazma+Re+(From+%22Murder+3%22)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/1d7badd28016ddc607b319eae87ce6c1.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 31 Dec 2026 05:33:00 -0000"
+      },
+      {
+        "name": "Musafir (From \"Sweetiee Weds Nri\") (feat. Palak Muchhal & Atif Aslam)",
+        "artist": "Palash Muchhal",
+        "album": "Musafir (From \"Sweetiee Weds Nri\")",
+        "url": "https://www.last.fm/music/Palash+Muchhal/_/Musafir+(From+%22Sweetiee+Weds+Nri%22)+(feat.+Palak+Muchhal+&+Atif+Aslam)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/7d/77/e2/7d77e266-c8b7-caec-d7e0-f419b4371079/8903431777133_cover.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 31 Dec 2026 05:29:00 -0000"
+      },
+      {
+        "name": "Baarish",
+        "artist": "Mohammed Irfan",
+        "album": "Yaariyan",
+        "url": "https://www.last.fm/music/Mohammed+Irfan/_/Baarish",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/112426641d78851a963f60811ab7ccb0.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 31 Dec 2026 05:26:00 -0000"
+      },
+      {
+        "name": "Humnava Mere",
+        "artist": "Jubin Nautiyal",
+        "album": "Humnava Mere",
+        "url": "https://www.last.fm/music/Jubin+Nautiyal/_/Humnava+Mere",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/255ac217ec7e21fb65e9aafdfc3b1b26.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 31 Dec 2026 05:22:00 -0000"
+      },
       {
         "name": "Sanam Re",
         "artist": "Arijit Singh",
@@ -1006,60 +1060,6 @@ window.__PORTFOLIO_DATA__ = {
         "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/0a5f814d79853b592bbb6283a8a5ebc5.jpg",
         "nowplaying": false,
         "played_at": "Wed, 30 Dec 2026 18:18:00 -0000"
-      },
-      {
-        "name": "Humnava Mere",
-        "artist": "Jubin Nautiyal",
-        "album": "Humnava Mere",
-        "url": "https://www.last.fm/music/Jubin+Nautiyal/_/Humnava+Mere",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/255ac217ec7e21fb65e9aafdfc3b1b26.jpg",
-        "nowplaying": false,
-        "played_at": "Wed, 30 Dec 2026 18:13:00 -0000"
-      },
-      {
-        "name": "Yeh Meri Zindagi (feat. Roxen)",
-        "artist": "Mustafa Zahid",
-        "album": "Yeh Meri Zindagi",
-        "url": "https://www.last.fm/music/Mustafa+Zahid/_/Yeh+Meri+Zindagi+(feat.+Roxen)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/e5/30/9de5309c-695d-860b-86aa-98d79800d6bb/5054197132803.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Wed, 30 Dec 2026 16:15:00 -0000"
-      },
-      {
-        "name": "Tera Mera Rishta",
-        "artist": "Pritam",
-        "album": "Awarapan (Original Motion Picture Soundtrack)",
-        "url": "https://www.last.fm/music/Pritam/_/Tera+Mera+Rishta",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/495a689746ea924ecb19e18e88871e2d.jpg",
-        "nowplaying": false,
-        "played_at": "Wed, 30 Dec 2026 16:10:00 -0000"
-      },
-      {
-        "name": "Pyaar Tune Kya Kiya",
-        "artist": "Jubin Nautiyal",
-        "album": "Pyaar Tune Kya Kiya",
-        "url": "https://www.last.fm/music/Jubin+Nautiyal/_/Pyaar+Tune+Kya+Kiya",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/eb/a1/67eba1b9-757c-9334-cf8e-807ec8cd1086/8718857702085.png/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Wed, 30 Dec 2026 16:07:00 -0000"
-      },
-      {
-        "name": "Tera Mera Rishta 2.0",
-        "artist": "Mustafa Zahid",
-        "album": "Tera Mera Rishta 2.0",
-        "url": "https://www.last.fm/music/Mustafa+Zahid/_/Tera+Mera+Rishta+2.0",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/d67f8846b87de718c5cd33cccd44a2a8.jpg",
-        "nowplaying": false,
-        "played_at": "Wed, 30 Dec 2026 16:04:00 -0000"
-      },
-      {
-        "name": "Bhool Na Jaana (From “MEMORIES ARE FOREVER”)",
-        "artist": "Tanveer Evan",
-        "album": "Bhool Na Jaana (From “MEMORIES ARE FOREVER”)",
-        "url": "https://www.last.fm/music/Tanveer+Evan/_/Bhool+Na+Jaana+(From+%E2%80%9CMEMORIES+ARE+FOREVER%E2%80%9D)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/02/ee/bb02ee08-d63c-f7a7-2a91-406fbd4ac9b3/48851c68-99ca-4b7a-93e2-cbf54779d77b.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Wed, 30 Dec 2026 16:01:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-30T23:28:53.162346+00:00",
+    "synced_at": "2026-12-31T05:56:09.807427+00:00",
     "stats": {
       "movies_watched": 35,
       "shows_watched": 5,
@@ -1714,7 +1714,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-30T23:28:52.814187+00:00",
+    "synced_at": "2026-12-31T05:56:09.674522+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1750,7 +1750,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-30T23:28:53.573003+00:00",
+    "synced_at": "2026-12-31T05:56:10.053496+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1933,7 +1933,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-30T23:28:54.027667+00:00",
+    "synced_at": "2026-12-31T05:56:10.748099+00:00",
     "items": [
       {
         "category": "certification",
