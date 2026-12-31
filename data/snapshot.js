@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2026-12-31T05:56:05.445653+00:00",
+    "synced_at": "2026-12-31T14:17:20.335586+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-30T23:28:55Z"
+        "pushed_at": "2026-12-31T05:56:11Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2026-12-31T05:56:05.677193+00:00",
+    "synced_at": "2026-12-31T14:17:20.716146+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2026-12-31T05:56:07.725554+00:00",
+    "synced_at": "2026-12-31T14:17:23.103318+00:00",
     "stats": {
-      "playcount": 5064
+      "playcount": 5095
     },
     "tracks": [
       {
-        "name": "Sanam Re",
+        "name": "Main Yahaan Hoon",
+        "artist": "Udit Narayan",
+        "album": "Veer-Zaara",
+        "url": "https://www.last.fm/music/Udit+Narayan/_/Main+Yahaan+Hoon",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/c1ff6d4e9311cfc803441bcc377ba665.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 31 Dec 2026 13:23:00 -0000"
+      },
+      {
+        "name": "Balo Pran Sakhi Re",
+        "artist": "Amar Pal",
+        "album": "Pravati Vol-2",
+        "url": "https://www.last.fm/music/Amar+Pal/_/Balo+Pran+Sakhi+Re",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/ad54fb4f004dd4ded8de45d56bb62ded.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 31 Dec 2026 11:36:00 -0000"
+      },
+      {
+        "name": "Tum Hi Ho",
         "artist": "Arijit Singh",
-        "album": "Greatest Hits 3",
-        "url": "https://www.last.fm/music/Arijit+Singh/_/Sanam+Re",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2d/11/b9/2d11b994-b4fa-19eb-953d-70b472165e95/8903431566911_cover.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 31 Dec 2026 05:39:00 -0000"
-      },
-      {
-        "name": "Vaaste",
-        "artist": "Dhvani Bhanushali",
-        "album": "Vaaste",
-        "url": "https://www.last.fm/music/Dhvani+Bhanushali/_/Vaaste",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/a1bbf6676ea8ec12ccad482c70a92a9e.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 31 Dec 2026 05:37:00 -0000"
-      },
-      {
-        "name": "Mat Aazma Re (From \"Murder 3\")",
-        "artist": "Pritam",
-        "album": "Yours Truly Pritam",
-        "url": "https://www.last.fm/music/Pritam/_/Mat+Aazma+Re+(From+%22Murder+3%22)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/1d7badd28016ddc607b319eae87ce6c1.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 31 Dec 2026 05:33:00 -0000"
-      },
-      {
-        "name": "Musafir (From \"Sweetiee Weds Nri\") (feat. Palak Muchhal & Atif Aslam)",
-        "artist": "Palash Muchhal",
-        "album": "Musafir (From \"Sweetiee Weds Nri\")",
-        "url": "https://www.last.fm/music/Palash+Muchhal/_/Musafir+(From+%22Sweetiee+Weds+Nri%22)+(feat.+Palak+Muchhal+&+Atif+Aslam)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/7d/77/e2/7d77e266-c8b7-caec-d7e0-f419b4371079/8903431777133_cover.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 31 Dec 2026 05:29:00 -0000"
-      },
-      {
-        "name": "Baarish",
-        "artist": "Mohammed Irfan",
-        "album": "Yaariyan",
-        "url": "https://www.last.fm/music/Mohammed+Irfan/_/Baarish",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/112426641d78851a963f60811ab7ccb0.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 31 Dec 2026 05:26:00 -0000"
-      },
-      {
-        "name": "Humnava Mere",
-        "artist": "Jubin Nautiyal",
-        "album": "Humnava Mere",
-        "url": "https://www.last.fm/music/Jubin+Nautiyal/_/Humnava+Mere",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/255ac217ec7e21fb65e9aafdfc3b1b26.jpg",
-        "nowplaying": false,
-        "played_at": "Thu, 31 Dec 2026 05:22:00 -0000"
-      },
-      {
-        "name": "Sanam Re",
-        "artist": "Arijit Singh",
-        "album": "Film Hits",
-        "url": "https://www.last.fm/music/Arijit+Singh/_/Sanam+Re",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2d/11/b9/2d11b994-b4fa-19eb-953d-70b472165e95/8903431566911_cover.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Wed, 30 Dec 2026 18:25:00 -0000"
-      },
-      {
-        "name": "Sunn Raha Hai",
-        "artist": "Ankit Tiwari",
         "album": "Aashiqui 2",
-        "url": "https://www.last.fm/music/Ankit+Tiwari/_/Sunn+Raha+Hai",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/0a5f814d79853b592bbb6283a8a5ebc5.jpg",
+        "url": "https://www.last.fm/music/Arijit+Singh/_/Tum+Hi+Ho",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/23b690a01e7711b0f67d23199f17561b.jpg",
         "nowplaying": false,
-        "played_at": "Wed, 30 Dec 2026 18:18:00 -0000"
+        "played_at": "Thu, 31 Dec 2026 11:30:00 -0000"
+      },
+      {
+        "name": "Espresso",
+        "artist": "Sabrina Carpenter",
+        "album": "Short n' Sweet",
+        "url": "https://www.last.fm/music/Sabrina+Carpenter/_/Espresso",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/f817fe31f52285b35b6a6a229fcbb675.png",
+        "nowplaying": false,
+        "played_at": "Thu, 31 Dec 2026 11:29:00 -0000"
+      },
+      {
+        "name": "Porinita",
+        "artist": "Conclusion",
+        "album": "Porinita",
+        "url": "https://www.last.fm/music/Conclusion/_/Porinita",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/4ed2006e7541cbb503537cd53eba10c8.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 31 Dec 2026 11:24:00 -0000"
+      },
+      {
+        "name": "Nadaan Parinde",
+        "artist": "Mohit Chauhan, A.R. Rahman",
+        "album": "Rockstar",
+        "url": "https://www.last.fm/music/Mohit+Chauhan,+A.R.+Rahman/_/Nadaan+Parinde",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/56/ac/41/56ac41f7-99f3-3eae-3b07-443167292c4e/8902894697408_cover.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 31 Dec 2026 11:18:00 -0000"
+      },
+      {
+        "name": "reha",
+        "artist": "Vanshh",
+        "album": "sabr",
+        "url": "https://www.last.fm/music/Vanshh/_/reha",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/08/fb/ef08fba7-55b8-ec9c-5803-26d495f9e665/8721093156987.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 31 Dec 2026 11:13:00 -0000"
+      },
+      {
+        "name": "Tujh Mein Rab Dikhta Hai - Ii",
+        "artist": "Shreya Ghoshal",
+        "album": "Rab Ne Bana Di Jodi - Tujh Mein Rab Dikhta Hai - II",
+        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Tujh+Mein+Rab+Dikhta+Hai+-+Ii",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/7a/8b/e57a8bb7-8513-3bf9-8268-cc3062ae00df/849486008052_cover.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Thu, 31 Dec 2026 11:10:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2026-12-31T05:56:09.807427+00:00",
+    "synced_at": "2026-12-31T14:17:26.040164+00:00",
     "stats": {
       "movies_watched": 35,
       "shows_watched": 5,
@@ -1714,7 +1714,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2026-12-31T05:56:09.674522+00:00",
+    "synced_at": "2026-12-31T14:17:25.776585+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1750,7 +1750,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2026-12-31T05:56:10.053496+00:00",
+    "synced_at": "2026-12-31T14:17:26.326922+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1933,7 +1933,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2026-12-31T05:56:10.748099+00:00",
+    "synced_at": "2026-12-31T14:17:27.022662+00:00",
     "items": [
       {
         "category": "certification",
