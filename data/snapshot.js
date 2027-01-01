@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2027-01-01T06:23:25.907075+00:00",
+    "synced_at": "2027-01-01T19:42:13.860670+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2026-12-31T23:23:46Z"
+        "pushed_at": "2027-01-01T06:23:35Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2027-01-01T06:23:26.356662+00:00",
+    "synced_at": "2027-01-01T19:42:14.109908+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2027-01-01T06:23:30.317998+00:00",
+    "synced_at": "2027-01-01T19:42:16.627675+00:00",
     "stats": {
-      "playcount": 5095
+      "playcount": 5128
     },
     "tracks": [
       {
-        "name": "Main Yahaan Hoon",
-        "artist": "Udit Narayan",
-        "album": "Veer-Zaara",
-        "url": "https://www.last.fm/music/Udit+Narayan/_/Main+Yahaan+Hoon",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/c1ff6d4e9311cfc803441bcc377ba665.jpg",
+        "name": "FUNK POWER (Super Slowed)",
+        "artist": "yatashi",
+        "album": "FUNK POWER",
+        "url": "https://www.last.fm/music/yatashi/_/FUNK+POWER+(Super+Slowed)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/ae/96/24ae964e-5807-71a5-eba3-2488c20c7353/cover.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 31 Dec 2026 13:23:00 -0000"
+        "played_at": "Fri, 01 Jan 2027 18:09:00 -0000"
       },
       {
-        "name": "Balo Pran Sakhi Re",
-        "artist": "Amar Pal",
-        "album": "Pravati Vol-2",
-        "url": "https://www.last.fm/music/Amar+Pal/_/Balo+Pran+Sakhi+Re",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/ad54fb4f004dd4ded8de45d56bb62ded.jpg",
+        "name": "MONTAGEM ZORA (Ultra Slowed)",
+        "artist": "WUYS",
+        "album": "MONTAGEM ZORA",
+        "url": "https://www.last.fm/music/WUYS/_/MONTAGEM+ZORA+(Ultra+Slowed)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/91f6db7f3165dc54af3dd66d6409b75e.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 31 Dec 2026 11:36:00 -0000"
+        "played_at": "Fri, 01 Jan 2027 18:06:00 -0000"
       },
       {
-        "name": "Tum Hi Ho",
-        "artist": "Arijit Singh",
-        "album": "Aashiqui 2",
-        "url": "https://www.last.fm/music/Arijit+Singh/_/Tum+Hi+Ho",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/23b690a01e7711b0f67d23199f17561b.jpg",
+        "name": "FUNK MANDALA (SLOWED)",
+        "artist": "dj samir",
+        "album": "FUNK MANDALA",
+        "url": "https://www.last.fm/music/dj+samir/_/FUNK+MANDALA+(SLOWED)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/e2/a2/1ee2a245-c549-ec36-605a-e00bff4ad8db/885288379020.jpg/300x300bb.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 31 Dec 2026 11:30:00 -0000"
+        "played_at": "Fri, 01 Jan 2027 18:05:00 -0000"
       },
       {
-        "name": "Espresso",
-        "artist": "Sabrina Carpenter",
-        "album": "Short n' Sweet",
-        "url": "https://www.last.fm/music/Sabrina+Carpenter/_/Espresso",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/f817fe31f52285b35b6a6a229fcbb675.png",
+        "name": "Versatile (Super Slowed)",
+        "artist": "L.P. Rhythm",
+        "album": "Versatile (Slowed)",
+        "url": "https://www.last.fm/music/L.P.+Rhythm/_/Versatile+(Super+Slowed)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/78eddaaeddf45423beec275b4f76729c.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 31 Dec 2026 11:29:00 -0000"
+        "played_at": "Fri, 01 Jan 2027 18:02:00 -0000"
       },
       {
-        "name": "Porinita",
-        "artist": "Conclusion",
-        "album": "Porinita",
-        "url": "https://www.last.fm/music/Conclusion/_/Porinita",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/4ed2006e7541cbb503537cd53eba10c8.jpg",
+        "name": "Right Now (Na Na Na)",
+        "artist": "Akon",
+        "album": "Freedom",
+        "url": "https://www.last.fm/music/Akon/_/Right+Now+(Na+Na+Na)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/fe76e235d72a77281bec2f7ddea87c48.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 31 Dec 2026 11:24:00 -0000"
+        "played_at": "Fri, 01 Jan 2027 16:31:00 -0000"
       },
       {
-        "name": "Nadaan Parinde",
-        "artist": "Mohit Chauhan, A.R. Rahman",
-        "album": "Rockstar",
-        "url": "https://www.last.fm/music/Mohit+Chauhan,+A.R.+Rahman/_/Nadaan+Parinde",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/56/ac/41/56ac41f7-99f3-3eae-3b07-443167292c4e/8902894697408_cover.jpg/300x300bb.jpg",
+        "name": "Bilionera",
+        "artist": "Otilia",
+        "album": "Bilionera",
+        "url": "https://www.last.fm/music/Otilia/_/Bilionera",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/9fdae788ef8102f20e2ef0c0c73fba3a.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 31 Dec 2026 11:18:00 -0000"
+        "played_at": "Fri, 01 Jan 2027 16:27:00 -0000"
       },
       {
-        "name": "reha",
-        "artist": "Vanshh",
-        "album": "sabr",
-        "url": "https://www.last.fm/music/Vanshh/_/reha",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/08/fb/ef08fba7-55b8-ec9c-5803-26d495f9e665/8721093156987.jpg/300x300bb.jpg",
+        "name": "Tha Kar Ke",
+        "artist": "Pritam",
+        "album": "Golmaal Returns",
+        "url": "https://www.last.fm/music/Pritam/_/Tha+Kar+Ke",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/87d76635fc4210a5cba61bec0b404712.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 31 Dec 2026 11:13:00 -0000"
+        "played_at": "Fri, 01 Jan 2027 16:20:00 -0000"
       },
       {
-        "name": "Tujh Mein Rab Dikhta Hai - Ii",
-        "artist": "Shreya Ghoshal",
-        "album": "Rab Ne Bana Di Jodi - Tujh Mein Rab Dikhta Hai - II",
-        "url": "https://www.last.fm/music/Shreya+Ghoshal/_/Tujh+Mein+Rab+Dikhta+Hai+-+Ii",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/7a/8b/e57a8bb7-8513-3bf9-8268-cc3062ae00df/849486008052_cover.jpg/300x300bb.jpg",
+        "name": "Vaaste",
+        "artist": "Dhvani Bhanushali",
+        "album": "Vaaste",
+        "url": "https://www.last.fm/music/Dhvani+Bhanushali/_/Vaaste",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/a1bbf6676ea8ec12ccad482c70a92a9e.jpg",
         "nowplaying": false,
-        "played_at": "Thu, 31 Dec 2026 11:10:00 -0000"
+        "played_at": "Fri, 01 Jan 2027 16:14:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2027-01-01T06:23:33.016621+00:00",
+    "synced_at": "2027-01-01T19:42:20.061621+00:00",
     "stats": {
       "movies_watched": 35,
       "shows_watched": 5,
@@ -1714,7 +1714,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2027-01-01T06:23:32.862604+00:00",
+    "synced_at": "2027-01-01T19:42:19.660191+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1750,7 +1750,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2027-01-01T06:23:33.611189+00:00",
+    "synced_at": "2027-01-01T19:42:20.406277+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1933,7 +1933,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2027-01-01T06:23:34.177274+00:00",
+    "synced_at": "2027-01-01T19:42:20.741947+00:00",
     "items": [
       {
         "category": "certification",
