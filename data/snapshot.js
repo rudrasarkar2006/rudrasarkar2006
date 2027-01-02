@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2027-01-02T05:47:02.661524+00:00",
+    "synced_at": "2027-01-02T13:26:35.792755+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2027-01-01T19:42:21Z"
+        "pushed_at": "2027-01-02T05:47:10Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2027-01-02T05:47:02.955279+00:00",
+    "synced_at": "2027-01-02T13:26:36.163908+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,82 +984,82 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2027-01-02T05:47:05.845888+00:00",
+    "synced_at": "2027-01-02T13:26:37.922097+00:00",
     "stats": {
-      "playcount": 5128
+      "playcount": 5143
     },
     "tracks": [
       {
-        "name": "FUNK POWER (Super Slowed)",
-        "artist": "yatashi",
-        "album": "FUNK POWER",
-        "url": "https://www.last.fm/music/yatashi/_/FUNK+POWER+(Super+Slowed)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/ae/96/24ae964e-5807-71a5-eba3-2488c20c7353/cover.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Fri, 01 Jan 2027 18:09:00 -0000"
-      },
-      {
-        "name": "MONTAGEM ZORA (Ultra Slowed)",
-        "artist": "WUYS",
-        "album": "MONTAGEM ZORA",
-        "url": "https://www.last.fm/music/WUYS/_/MONTAGEM+ZORA+(Ultra+Slowed)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/91f6db7f3165dc54af3dd66d6409b75e.jpg",
-        "nowplaying": false,
-        "played_at": "Fri, 01 Jan 2027 18:06:00 -0000"
-      },
-      {
-        "name": "FUNK MANDALA (SLOWED)",
-        "artist": "dj samir",
-        "album": "FUNK MANDALA",
-        "url": "https://www.last.fm/music/dj+samir/_/FUNK+MANDALA+(SLOWED)",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/e2/a2/1ee2a245-c549-ec36-605a-e00bff4ad8db/885288379020.jpg/300x300bb.jpg",
-        "nowplaying": false,
-        "played_at": "Fri, 01 Jan 2027 18:05:00 -0000"
-      },
-      {
-        "name": "Versatile (Super Slowed)",
-        "artist": "L.P. Rhythm",
-        "album": "Versatile (Slowed)",
-        "url": "https://www.last.fm/music/L.P.+Rhythm/_/Versatile+(Super+Slowed)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/78eddaaeddf45423beec275b4f76729c.jpg",
-        "nowplaying": false,
-        "played_at": "Fri, 01 Jan 2027 18:02:00 -0000"
-      },
-      {
-        "name": "Right Now (Na Na Na)",
-        "artist": "Akon",
-        "album": "Freedom",
-        "url": "https://www.last.fm/music/Akon/_/Right+Now+(Na+Na+Na)",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/fe76e235d72a77281bec2f7ddea87c48.jpg",
-        "nowplaying": false,
-        "played_at": "Fri, 01 Jan 2027 16:31:00 -0000"
-      },
-      {
-        "name": "Bilionera",
-        "artist": "Otilia",
-        "album": "Bilionera",
-        "url": "https://www.last.fm/music/Otilia/_/Bilionera",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/9fdae788ef8102f20e2ef0c0c73fba3a.jpg",
-        "nowplaying": false,
-        "played_at": "Fri, 01 Jan 2027 16:27:00 -0000"
-      },
-      {
-        "name": "Tha Kar Ke",
+        "name": "Zara Sa (Power Ballad)",
         "artist": "Pritam",
-        "album": "Golmaal Returns",
-        "url": "https://www.last.fm/music/Pritam/_/Tha+Kar+Ke",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/87d76635fc4210a5cba61bec0b404712.jpg",
+        "album": "Jannat (Original Motion Picture Soundtrack)",
+        "url": "https://www.last.fm/music/Pritam/_/Zara+Sa+(Power+Ballad)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/40442ef410a9f94a54db2e6afb804641.jpg",
         "nowplaying": false,
-        "played_at": "Fri, 01 Jan 2027 16:20:00 -0000"
+        "played_at": "Sat, 02 Jan 2027 11:18:00 -0000"
       },
       {
-        "name": "Vaaste",
-        "artist": "Dhvani Bhanushali",
-        "album": "Vaaste",
-        "url": "https://www.last.fm/music/Dhvani+Bhanushali/_/Vaaste",
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/a1bbf6676ea8ec12ccad482c70a92a9e.jpg",
+        "name": "Judai (From \"Jannat\")",
+        "artist": "Pritam",
+        "album": "Yours Truly Pritam",
+        "url": "https://www.last.fm/music/Pritam/_/Judai+(From+%22Jannat%22)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/1d7badd28016ddc607b319eae87ce6c1.jpg",
         "nowplaying": false,
-        "played_at": "Fri, 01 Jan 2027 16:14:00 -0000"
+        "played_at": "Sat, 02 Jan 2027 11:15:00 -0000"
+      },
+      {
+        "name": "Guru",
+        "artist": "James",
+        "album": "Jontrona",
+        "url": "https://www.last.fm/music/James/_/Guru",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3c/cb/f1/3ccbf1b4-08f6-615a-1ff4-c8c5a58c6992/cover.jpg/300x300bb.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 02 Jan 2027 11:11:00 -0000"
+      },
+      {
+        "name": "Beat It",
+        "artist": "Michael Jackson",
+        "album": "HIStory: Past, Present and Future, Book I",
+        "url": "https://www.last.fm/music/Michael+Jackson/_/Beat+It",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/cbca641259f048f5e114fdcf2d01d8ea.png",
+        "nowplaying": false,
+        "played_at": "Sat, 02 Jan 2027 11:08:00 -0000"
+      },
+      {
+        "name": "Cheri Cheri Lady (New Version)",
+        "artist": "Modern Talking",
+        "album": "Back for Good",
+        "url": "https://www.last.fm/music/Modern+Talking/_/Cheri+Cheri+Lady+(New+Version)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/b663e1c165327b911441e38363483107.png",
+        "nowplaying": false,
+        "played_at": "Sat, 02 Jan 2027 11:05:00 -0000"
+      },
+      {
+        "name": "Self Control (Edit)",
+        "artist": "Laura Branigan",
+        "album": "Self Control (Expanded)",
+        "url": "https://www.last.fm/music/Laura+Branigan/_/Self+Control+(Edit)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/47b968a21a4caa46df7c83ac8429aafb.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 02 Jan 2027 10:58:00 -0000"
+      },
+      {
+        "name": "Whenever, Wherever",
+        "artist": "Shakira",
+        "album": "Laundry Service",
+        "url": "https://www.last.fm/music/Shakira/_/Whenever,+Wherever",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/c13a86cdbedc5f2a337169544cf86f76.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 02 Jan 2027 10:53:00 -0000"
+      },
+      {
+        "name": "Brother Louie Mix '98 (Radio Edit) (feat. Eric Singleton)",
+        "artist": "Modern Talking",
+        "album": "Back For Good/2nd",
+        "url": "https://www.last.fm/music/Modern+Talking/_/Brother+Louie+Mix+%2798+(Radio+Edit)+(feat.+Eric+Singleton)",
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/208700b253c3475f826702ba8b37590a.jpg",
+        "nowplaying": false,
+        "played_at": "Sat, 02 Jan 2027 10:50:00 -0000"
       }
     ],
     "top_artists": []
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2027-01-02T05:47:08.583913+00:00",
+    "synced_at": "2027-01-02T13:26:40.411943+00:00",
     "stats": {
       "movies_watched": 35,
       "shows_watched": 5,
@@ -1714,7 +1714,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2027-01-02T05:47:08.209464+00:00",
+    "synced_at": "2027-01-02T13:26:40.265607+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1750,7 +1750,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2027-01-02T05:47:09.021654+00:00",
+    "synced_at": "2027-01-02T13:26:40.816384+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1933,7 +1933,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2027-01-02T05:47:09.897153+00:00",
+    "synced_at": "2027-01-02T13:26:41.935523+00:00",
     "items": [
       {
         "category": "certification",
