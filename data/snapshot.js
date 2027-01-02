@@ -4,7 +4,7 @@ window.__PORTFOLIO_DATA__ = {
   "github": {
     "source": "github",
     "configured": true,
-    "synced_at": "2027-01-01T19:42:13.860670+00:00",
+    "synced_at": "2027-01-02T05:47:02.661524+00:00",
     "profile": {
       "login": "rudrasarkar2006",
       "name": "Rudra Sarkar Surja",
@@ -101,7 +101,7 @@ window.__PORTFOLIO_DATA__ = {
         "forks_count": 0,
         "fork": false,
         "updated_at": "2026-12-17T10:43:03Z",
-        "pushed_at": "2027-01-01T06:23:35Z"
+        "pushed_at": "2027-01-01T19:42:21Z"
       },
       {
         "name": "RFID-Keypad-Smart-Door-Lock",
@@ -807,7 +807,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.pinterest.com/rudrasarkar2006/",
-    "synced_at": "2027-01-01T19:42:14.109908+00:00",
+    "synced_at": "2027-01-02T05:47:02.955279+00:00",
     "pins": [
       {
         "title": "16.04.2024",
@@ -984,7 +984,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://www.last.fm/user/rudrasarkar2006",
-    "synced_at": "2027-01-01T19:42:16.627675+00:00",
+    "synced_at": "2027-01-02T05:47:05.845888+00:00",
     "stats": {
       "playcount": 5128
     },
@@ -1070,7 +1070,7 @@ window.__PORTFOLIO_DATA__ = {
     "username": "rudrasarkar2006",
     "profile_url": "https://trakt.tv/users/rudrasarkar2006",
     "history_url": "https://app.trakt.tv/profile/rudrasarkar2006/history?mode=movie",
-    "synced_at": "2027-01-01T19:42:20.061621+00:00",
+    "synced_at": "2027-01-02T05:47:08.583913+00:00",
     "stats": {
       "movies_watched": 35,
       "shows_watched": 5,
@@ -1714,7 +1714,7 @@ window.__PORTFOLIO_DATA__ = {
     "source": "spotify",
     "configured": true,
     "profile_url": "https://open.spotify.com/user/31ujigexrj3mhdubdz7xvi76d66e",
-    "synced_at": "2027-01-01T19:42:19.660191+00:00",
+    "synced_at": "2027-01-02T05:47:08.209464+00:00",
     "embeds": [
       {
         "id": "1fmaKrtjvXERnGZaOn3v0Y",
@@ -1750,7 +1750,7 @@ window.__PORTFOLIO_DATA__ = {
     "configured": true,
     "username": "rudrasarkar2006",
     "profile_url": "https://hardcover.app/@rudrasarkar2006",
-    "synced_at": "2027-01-01T19:42:20.406277+00:00",
+    "synced_at": "2027-01-02T05:47:09.021654+00:00",
     "stats": {
       "total": 12,
       "reading": 2,
@@ -1933,7 +1933,7 @@ window.__PORTFOLIO_DATA__ = {
   "activities": {
     "source": "google-sheet-csv",
     "configured": true,
-    "synced_at": "2027-01-01T19:42:20.741947+00:00",
+    "synced_at": "2027-01-02T05:47:09.897153+00:00",
     "items": [
       {
         "category": "certification",
